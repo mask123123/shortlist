@@ -1,0 +1,253 @@
+# Shortlist — team handoff
+
+Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-12, end of
+day 1** of the build week. Keep this file current: add to the log at the bottom whenever you ship.
+
+---
+
+## 1. The competition
+
+- **Event:** Merry Shipmas 2026, an online hackathon run by NERDCONF. Site: https://app.merryshipmas.com
+  (sign in, then **Project**, **Feedback**, **Challenges** and **Team** in the bottom nav).
+- **Build week:** Dec 12–19, 2026. **Submissions close Sat Dec 19, 23:59 Pacific** (= Dec 20, 07:59 GMT,
+  = Dec 20, 15:59 Beijing time).
+- **Teams:** solo or 2 people. Project page shows "1/2 · One spot open" until the second member joins
+  (Project → Manage team).
+- **Our entry:** Main challenge **Linq "One Text Away"** (USD 2,000: 1st 1,500, 2nd 500) + Power-up
+  **Nebius "Run it on open models"** (Token Factory credits: 1st 1,000, 2nd 500). One more Power-up slot is free
+  (Shelled AI or Luxor); not added. The Main can still be switched until the deadline, but don't.
+- **Scoring (as we understand it):**
+  - progress, i.e. versions shipped on the site: 40%;
+  - it works: 20%;
+  - real users: 20%;
+  - memorable: 20%.
+
+  **Shipping small versions often and logging each one counts most.**
+- The five sponsor playbooks were saved from the site; ask the project owner for copies (they are in the
+  owner's local folder, not in this repo). The key rules from them are summarised in section 3.
+
+### Gates still open before we can submit
+The submit page says "Not yet. Feedback first." Status now:
+
+| Requirement | Status |
+|---|---|
+| 2 qualifying reviews **given** by us (≥45 s testing + ≥80 chars) | **2/2 done** |
+| 2 reviews **received** from other builders | **0/2** |
+| 1 **linked change**: ship a version that fixes something a reviewer said, and press "Link to feedback" on that update | **0/1** |
+| Submission form: "What it does" ✅, "Live link" ✅, **"What Feedback taught you" (≥40 chars)**: empty | |
+| Optional: 60-second video, traction | not done |
+| Nebius needs the **public GitHub repo URL** in the submission answers | add at submit time |
+
+Use **Ask for feedback** on the project page to get reviews. Do **not** press "Link to feedback" on an update that
+wasn't driven by real feedback (v2 and v3 below were not), so the one linked change is genuine.
+
+---
+
+## 2. The product
+
+**Shortlist: your AI admissions agent, by text.** It works like a study-abroad agency (留学中介), done by AI, for
+master's programs in any field. A student texts their background over iMessage. Shortlist replies in about 1–2 s
+with a reach / target / safety list of programs, each with:
+- the next real deadline;
+- tuition;
+- class profile, when published;
+- the official link.
+
+It can also:
+- show details for a program (reply 1–5);
+- show more options (MORE);
+- watch the shortlist and text reminders 14 and 3 days before each deadline (REMIND).
+
+- **Text it:** send `START` to **+1 (415) 294-6302** (Linq number, iMessage).
+- **Live companion page:** https://shortlist-production-646f479d.up.railway.app. It has:
+  - the "Text START" button;
+  - "No iPhone? Try it here", a web chat that uses the same brain;
+  - a live, redacted mirror of the last 5 iMessage turns;
+  - live Nebius badges.
+- **Repo:** https://github.com/mask123123/shortlist (public; required by Nebius).
+
+### Core design rule
+**The LLM never states program facts.** It does one JSON call per message to read the student's
+profile and intent. Every number shown (deadlines, tuition, GPA, rates) comes from `data/programs.db`, which
+was built from official program websites with the source quote kept. If the LLM is down or unset, the bot still
+works on rules alone. This is how we avoid the "thin Q&A wrapper" disqualifier and hallucinated facts.
+
+### Honest gaps (say "I don't have verified X" rather than guess)
+- Catalog covers 80 programs in 3 fields: Quantitative Finance 53, Computer Science 18, Data Science 9.
+  Other fields get an honest "not covered yet" reply.
+- UK/HK schools don't publish class GPAs, so their tier is **estimated** and marked `≈`. The estimate uses the
+  published entry requirement (First ≈ 3.8, 2:1 ≈ 3.55, 2:2 ≈ 3.25, "GPA ≥ X" → X + 0.25) and a hand-made
+  school-selectivity table in `catalog.py` (top ≈ 3.8, strong ≈ 3.6, other 3.4), taking the higher of the two.
+  The selectivity table is our judgement, not official data, and the UI says it's an estimate.
+- About 1 in 10 auto-extracted values were wrong in review. The bad ones found were fixed by hand; each
+  fix has a note "manual review 2026-12-12: removed a wrong value".
+- 14 program URLs in the lists return 404 (outdated) and 8 sites block bots (403). The 403 sites are skipped on
+  purpose (see the rules).
+- "Live lookup" of programs not in the catalog is **not built** (needs a search API).
+
+---
+
+## 3. Rules we follow (hard constraints; breaking these can disqualify us)
+
+1. **No synthetic telemetry or fake users.** The Merry Shipmas user counter (`telemetry.py`) only fires for
+   real inbound iMessages. Never send test pings, never script fake senders, never seed fake turns into the
+   mirror. The web "Try it here" chat is **not** counted and not shown in the mirror (only the `linq` channel is).
+   The reply-time badge only counts real AI replies.
+2. **No faked Nebius badges.** Model, latency and tok/s come from real API responses (`llm_calls` table), and
+   reply times from real webhooks (`replies` table). Never hardcode them.
+3. **Privacy.**
+   - Phone numbers are never stored. Senders become `u_` + HMAC(APP_HASH_SECRET, phone).
+   - The public mirror redacts emails, phone numbers, links and names in user messages.
+   - The Merry Shipmas ID is computed exactly as their snippet does.
+4. **Scraping etiquette.**
+   - Only official program sites, with an honest user agent ("ShortlistBot").
+   - **Never bypass 403 / Cloudflare / bot blocks.**
+   - Never scrape login-gated sites (一亩三分地, 小红书, etc.). Reddit and GradCafe are off-limits too.
+   - QuantNet's robots.txt says `ai-train=no`, so its Tracker data is not bulk-copied.
+5. **Prior-work disclosure.** The 53 quant-finance programs were collected Dec 1–12 (before kickoff). This is
+   disclosed in README and must be disclosed in the submission. All application code was written during the event.
+6. **Linq specifics.**
+   - Respect opt-out (STOP/UNSUBSCRIBE/…): the bot goes silent and never retries error 2024.
+   - Users must text first (error 2008), hence the START button.
+   - `/` and `/api/health` must return 200; no login wall.
+7. **Secrets** never go into git, chat logs, screenshots or issues. They live in `.env` (local, git-ignored) and
+   Railway Variables. Share them only through a one-time secret link or account invites, never plain WeChat/email.
+8. Ask the project owner before spending money, changing accounts, or posting anything public on the site.
+
+---
+
+## 4. Architecture
+
+```
+iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app (this repo, Dockerfile)
+                                          │  verify Standard-Webhooks signature, dedupe event_id,
+                                          │  answer 200 at once, handle in background
+                                          ▼
+                                    brain.respond()
+                         commands (START/HELP/RESET/1-9/MORE/REMIND) → no LLM
+                         else: rules extract + ONE Nebius JSON call (profile + intent)
+                         → catalog.shortlist / by_slug over data/programs.db
+                         → templated bubbles (LLM text only for free-form answers)
+                                          │
+                     Linq API: typing… then one message per bubble ──► iPhone
+```
+
+| Piece | Where |
+|---|---|
+| Hosting | Railway project "content-adventure", service `shortlist`, environment `production`, region iad. **Pushing to `main` auto-deploys.** A volume is mounted at `/data` (SQLite lives at `/data/advisor.db`, so it survives redeploys). |
+| Public URL | `https://shortlist-production-646f479d.up.railway.app` |
+| iMessage | Linq Partner API v3 (`https://api.linqapp.com/api/partner/v3`). The webhook subscription points to `/webhooks/linq?version=2026-02-03` for `message.received` on our number only. |
+| LLM | Nebius Token Factory, `https://api.tokenfactory.nebius.com/v1`, OpenAI-compatible. Chat (hot path): `openai/gpt-oss-120b` (~1.0–1.3 s, ~200–300 tok/s). Catalog extraction (batch): `Qwen/Qwen3-30B-A3B-Instruct-2507`. **The account is pay-as-you-go with about $5 balance:** watch usage before big extraction runs. |
+| Telemetry | `POST https://app.merryshipmas.com/api/v1/public/users`, header `X-MS-Ingest-Key`, body `{project_id, channel:"linq", hashed_person_id}` |
+
+### Code map (`src/advisor/`)
+
+| File | What it does |
+|---|---|
+| `main.py` | Routes. `GET /` companion page, `GET /api/health`, `POST /webhooks/linq`, `GET /api/turns` (5-turn redacted mirror), `POST /api/brain` (web chat), `GET /api/runtime` (Nebius badge data + iMessage reply timing), `POST /api/jobs/reminders` (Bearer `JOBS_TOKEN`). Opt-out handling. Times each reply from webhook receipt to first bubble accepted by Linq. |
+| `brain.py` | Conversation logic: commands, merging rule + LLM profile, intents, formatting (shortlist / program details), honest gap messages, REMIND. `SYSTEM_PROMPT` lives here. New countries replace old ones unless the text says also/too/add/也/另外. |
+| `profile.py` | `Profile` dataclass and the regex extractor: 17 fields incl. Chinese aliases, 10 countries, GPA on any scale (e.g. 88/100 → 4.0 scale), GRE, English test, budget. |
+| `catalog.py` | Read-only program catalog (cached), next deadline, filters, `typical_gpa` estimate, `tier()` (Reach/Target/Safety), `shortlist(k=5)` with 2/2/1 quota. |
+| `llm.py` | `chat_json()`: one JSON-mode call, no retries, returns None on any failure, logs latency + tok/s. |
+| `linq.py` | Webhook signature check (HMAC-SHA256 over `id.timestamp.body`, 5-min replay window), inbound parsing (1:1 text only), send/typing. **Send payload is `{"message": {"parts": [{"type":"text","value":...}]}}`**: the docs' quickstart shape without `message` is rejected (error 1005). |
+| `store.py` | SQLite tables: `users`, `turns`, `seen_events`, `watchlist`, `llm_calls`, `replies`. |
+| `privacy.py` | HMAC user ids, Merry Shipmas id, redaction (`user=False` for bot text so official links stay). |
+| `telemetry.py` | Fire-and-forget user ping. |
+| `reminders.py` | Finds watchlist deadlines 14 and 3 days out and texts them (idempotent per date+window). |
+| `ingest.py` | Catalog builder: `check` URLs, `extract` with the LLM, validate, write `data/seed_<field>.json`. |
+| `static/index.html` | Companion page. |
+
+Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
+ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
+`var/webhook.env`, never prints it), `tests/` (23 tests, all passing).
+
+---
+
+## 5. Getting set up
+
+Network note for mainland China: GitHub, Railway, Linq, Nebius and merryshipmas.com may need a VPN to load reliably.
+
+```bash
+git clone https://github.com/mask123123/shortlist && cd shortlist
+# install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
+uv sync
+cp .env.example .env      # then fill in values from the project owner (shared securely)
+uv run pytest -q          # 23 passed
+uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
+```
+
+- Everything in `.env` is optional locally. Without `NEBIUS_API_KEY` the bot runs rules-only. Without Linq keys the
+  web chat still works.
+- Variable names: `NEBIUS_BASE_URL`, `NEBIUS_API_KEY`, `NEBIUS_MODEL_ID`, `INGEST_MODEL`, `LINQ_API_KEY`,
+  `LINQ_WEBHOOK_SECRET`, `LINQ_PHONE`, `APP_HASH_SECRET`, `MS_PROJECT_ID`, `MS_PROJECT_SLUG`, `MS_INGEST_KEY`,
+  `DB_PATH`, `CATALOG_DB`, `JOBS_TOKEN`. On Railway the LLM ones are set under their older aliases
+  `LLM_BASE_URL` / `LLM_API_KEY` / `LLM_MODEL`, which still work.
+- **Never** change `APP_HASH_SECRET` in production: it would re-key every user id.
+- Railway CLI: `brew install railway`, `railway login`, `railway link` (project content-adventure → production →
+  shortlist). Useful: `railway logs --service shortlist`, `railway variables`, `railway deployment list --service shortlist`.
+
+### Working together
+- **`main` deploys to production on every push.** Work on a branch, run `uv run pytest -q`, then merge.
+  Tell each other before merging.
+- Test end to end by texting the number from a real iPhone. Each real new sender counts as a real user,
+  which is good. Never automate senders.
+- After each shipped improvement: Project page → **+ New update** (what changed ≤200 chars, why it's better
+  ≤500). It becomes the next version (v4, v5…).
+
+### Adding a field to the catalog
+```bash
+# 1. write data/lists/<field>.csv  (slug,school,program_name,degree,field,country,city,url; official URLs only)
+uv run python -m advisor.ingest check   data/lists/<field>.csv   # free: which URLs open
+uv run python -m advisor.ingest extract data/lists/<field>.csv   # Nebius Qwen → data/seed_<field>.json
+# 2. review the JSON by hand: wrong scholarship/PhD deadlines and odd tuition are the usual errors
+python3 data/load_seed.py                                         # rebuild data/programs.db
+uv run pytest -q && git add data && git commit && git push        # deploys
+```
+Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they're missing.
+
+---
+
+## 6. Log of what was done
+
+**Before kickoff (Dec 1–12):**
+- Researched the idea: classmates said admissions info is what they need.
+- Found QuantNet Compass already covers quant-only fit, so we widened to all fields.
+- Hand-collected 53 quant-finance master's programs from official sites. This is prior work and is disclosed.
+
+**Day 1, Dec 12:**
+- Picked Linq as Main. Read and saved all five playbooks.
+- Built the app skeleton (FastAPI + SQLite + Linq + rules/LLM brain, companion page, privacy, telemetry,
+  reminders, tests).
+- Chose Nebius as LLM provider. The organizers give no free tokens, so usage is self-paid.
+- Benchmarked models:
+  - `gpt-oss-120b` won for chat (fast, valid JSON);
+  - Qwen3-30B won for extraction;
+  - DeepSeek-V4.1-Flash and Nemotron-3-Nano failed by running out of tokens.
+- Built the ingest pipeline. Added 18 CS and 9 DS programs, and hand-fixed bad values (Stanford, Cornell, UCSD).
+- Deployed to Railway (Docker, `/data` volume, domain) and created the Linq webhook.
+- First real iMessage test found replies rejected with error 1005. Fixed the send payload, added a test.
+- Fixed mirror redaction: it hid the bot's own "I'm Shortlist" and masked dates as phone numbers.
+- **Site updates posted:**
+  - **v1:** launch.
+  - **v2:** estimated fit for UK/HK instead of "Fit unknown"; fixed "first degree" being read as First-class.
+  - **v3:** end-to-end iMessage reply timing (first real reply 1.4 s), shown on the page; newly named countries
+    replace old ones.
+- Added the Nebius power-up on the Challenges page. The project dropdown there must be set to Shortlist, not
+  the empty "New project" draft.
+- Gave 2 reviews to other builders.
+
+---
+
+## 7. Next steps (pick from the top)
+
+1. **Get 2 reviews**, then ship one fix that answers a reviewer and press **Link to feedback** on it. Then fill
+   "What Feedback taught you". This unblocks submission.
+2. **Daily reminders cron:** `POST /api/jobs/reminders` with `Authorization: Bearer $JOBS_TOKEN` once a day (Railway
+   cron service or any external scheduler). Without it, REMIND never sends.
+3. **More fields:** Business Analytics, Finance (MSF), Electrical Engineering, Management (MiM), Economics.
+   Each is a CSV + extract + review. Ship one version per field.
+4. Fix the 14 outdated program URLs (find the current official pages).
+5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
+6. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
+7. Demo: 60-second screen recording of a real iMessage conversation + the companion page badges.
+8. Submission: description, live link, repo URL (for Nebius), prior-work note, real user count.
