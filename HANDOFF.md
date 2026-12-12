@@ -23,8 +23,11 @@ day 1** of the build week. Keep this file current: add to the log at the bottom 
   - memorable: 20%.
 
   **Shipping small versions often and logging each one counts most.**
-- The five sponsor playbooks were saved from the site; ask the project owner for copies (they are in the
-  owner's local folder, not in this repo). The key rules from them are summarised in section 3.
+- Each challenge has a **Playbook →** button on the Challenges page (Linq, Nebius, Fetch.ai, Shelled AI, Luxor):
+  read the Linq and Nebius ones. The key rules from them are summarised in section 3.
+- The organizers also run a Merry Shipmas MCP server (https://app.merryshipmas.com/mcp) with an `ms_next_step`
+  tool that tells you the next required step; connecting a coding agent to it is optional.
+- Help channels are on Alook (the event community, linked in the site header), e.g. `#help-nebius`.
 
 ### Gates still open before we can submit
 The submit page says "Not yet. Feedback first." Status now:
@@ -36,7 +39,11 @@ The submit page says "Not yet. Feedback first." Status now:
 | 1 **linked change**: ship a version that fixes something a reviewer said, and press "Link to feedback" on that update | **0/1** |
 | Submission form: "What it does" ✅, "Live link" ✅, **"What Feedback taught you" (≥40 chars)**: empty | |
 | Optional: 60-second video, traction | not done |
-| Nebius needs the **public GitHub repo URL** in the submission answers | add at submit time |
+| **Sponsor proof** (submit page → Version and challenge proof): Linq = companion page + iMessage number; Nebius = public repo URL | **both saved**, "awaiting review" by staff |
+
+The submit page (Project → Review submission, or `?tab=submit`) also has **Version for judges**: currently
+**Follow latest**, so judges always open the newest version. Near the deadline, pin a known-good version if the
+latest is shaky. **Don't press "Continue to final submit"** until the feedback gates are done and both of us agree.
 
 Use **Ask for feedback** on the project page to get reviews. Do **not** press "Link to feedback" on an update that
 wasn't driven by real feedback (v2 and v3 below were not), so the one linked change is genuine.
@@ -116,7 +123,20 @@ works on rules alone. This is how we avoid the "thin Q&A wrapper" disqualifier a
 
 ---
 
-## 4. Architecture
+## 4. Accounts and access
+
+| Service | What it's for | Owner | Teammate access |
+|---|---|---|---|
+| Merry Shipmas site | team, updates, feedback, submission | project owner | invite via Project → **Manage team** (pending) |
+| GitHub `mask123123/shortlist` | code; Railway deploys from `main` | project owner | invited as collaborator, **write** (the max for a personal-account repo). Accept at github.com/mask123123/shortlist/invitations |
+| Railway project `content-adventure` | hosting, env vars, logs | project owner (Trial plan) | invited as member. **Production secrets are readable in shortlist → Variables**, so nothing needs to be sent over chat |
+| Linq (linqapp.com) | the iMessage number and API key | project owner | via the owner. The account also has a default sandbox webhook (`chat.created` → webhook.linqapp.com) that we leave alone |
+| Nebius Token Factory | LLM API key, billing (~$5 balance, self-paid) | project owner | via the owner; check usage before large runs |
+
+For local development, copy secrets from Railway Variables into your own `.env`, or ask the owner for a one-time
+secret link. Never paste them into WeChat, email, issues or commits.
+
+## 5. Architecture
 
 ```
 iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app (this repo, Dockerfile)
@@ -163,7 +183,7 @@ ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signi
 
 ---
 
-## 5. Getting set up
+## 6. Getting set up
 
 Network note for mainland China: GitHub, Railway, Linq, Nebius and merryshipmas.com may need a VPN to load reliably.
 
@@ -207,7 +227,26 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 
 ---
 
-## 6. Log of what was done
+### Gotchas we already hit (save yourself the time)
+- **Linq send payload** must be `{"message": {"parts": [...]}}`. Without the `message` wrapper Linq answers
+  400 / error 1005 "at least one message part is required". There is a test for this (`test_linq_send_payload_shape`).
+- **Linq webhook secret** is shown only once when the subscription is created. `scripts/linq_subscribe.py` writes it to
+  `.env` and `var/webhook.env`. Load it with `railway variables --set "$(cat var/webhook.env)"`. If lost, delete the
+  subscription and create a new one.
+- **Site proof form wants E.164 numbers** (`+14152946302`, no spaces). With spaces it says "This proof doesn't look right".
+- **Challenges page project dropdown** (top left) can show an empty draft called "New project". Power-up buttons are
+  greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
+- **Ship-update form**: after shipping, the page jumps to a celebration view; reopen **+ New update** for the next one.
+  Updates are numbered automatically (v4 next).
+- **Redaction**: names and links are hidden only in *user* messages. Bot messages keep official links, and only phone
+  numbers with 10+ digits are masked, so dates survive.
+- **GPA parsing**: regex alternation order matters ("88/100" was once read as 0.32). Tests cover it.
+- **Railway CLI** `railway volume add` crashed (CLI bug). The volume was added in the web UI instead.
+- Local Docker isn't needed. Railway builds the Dockerfile.
+- Health check after a deploy: `curl -s https://shortlist-production-646f479d.up.railway.app/api/health` should show
+  `"linq":true`, the model name, and `"programs":80`.
+
+## 7. Log of what was done
 
 **Before kickoff (Dec 1–12):**
 - Researched the idea: classmates said admissions info is what they need.
@@ -235,10 +274,12 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - Added the Nebius power-up on the Challenges page. The project dropdown there must be set to Shortlist, not
   the empty "New project" draft.
 - Gave 2 reviews to other builders.
+- Saved sponsor proof for Linq (companion page + `+14152946302`) and Nebius (repo URL).
+- Added this HANDOFF.md and CLAUDE.md. Invited the teammate to GitHub and Railway.
 
 ---
 
-## 7. Next steps (pick from the top)
+## 8. Next steps (pick from the top)
 
 1. **Get 2 reviews**, then ship one fix that answers a reviewer and press **Link to feedback** on it. Then fill
    "What Feedback taught you". This unblocks submission.
