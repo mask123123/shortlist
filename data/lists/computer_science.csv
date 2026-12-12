@@ -1,0 +1,26 @@
+slug,school,program_name,degree,field,country,city,url
+cmu-mscs,Carnegie Mellon University,MS in Computer Science,MS,Computer Science,USA,Pittsburgh,https://csd.cmu.edu/academics/masters/overview
+stanford-mscs,Stanford University,MS in Computer Science,MS,Computer Science,USA,Stanford,https://www.cs.stanford.edu/admissions-graduate-application-deadlines
+columbia-mscs,Columbia University,MS in Computer Science,MS,Computer Science,USA,New York,https://www.cs.columbia.edu/education/ms/
+cornell-meng-cs,Cornell University,MEng in Computer Science,MEng,Computer Science,USA,Ithaca,https://www.cs.cornell.edu/masters
+ucsd-mscs,UC San Diego,MS in Computer Science,MS,Computer Science,USA,San Diego,https://cse.ucsd.edu/graduate/admissions
+uiuc-mcs,University of Illinois Urbana-Champaign,Master of Computer Science (MCS),MCS,Computer Science,USA,Urbana-Champaign,https://siebelschool.illinois.edu/academics/graduate/professional-mcs
+gatech-mscs,Georgia Institute of Technology,MS in Computer Science,MS,Computer Science,USA,Atlanta,https://www.cc.gatech.edu/degree-programs/master-science-computer-science
+umich-mscse,University of Michigan,MS in Computer Science and Engineering,MS,Computer Science,USA,Ann Arbor,https://cse.engin.umich.edu/academics/graduate/masters-programs/
+uw-msaii,University of Washington,MS in Computer Science (Professional Master's),MS,Computer Science,USA,Seattle,https://www.cs.washington.edu/academics/pmp
+usc-mscs,University of Southern California,MS in Computer Science,MS,Computer Science,USA,Los Angeles,https://www.cs.usc.edu/academic-programs/masters/
+nyu-mscs,New York University (Courant),MS in Computer Science,MS,Computer Science,USA,New York,https://cs.nyu.edu/home/master/index.html
+utaustin-mscs,University of Texas at Austin,MS in Computer Science,MS,Computer Science,USA,Austin,https://www.cs.utexas.edu/graduate-program/masters-program
+upenn-mcit,University of Pennsylvania,MCIT (Computer and Information Technology),MCIT,Computer Science,USA,Philadelphia,https://www.cis.upenn.edu/graduate/program-offerings/mcit/
+northeastern-mscs,Northeastern University,MS in Computer Science,MS,Computer Science,USA,Boston,https://www.khoury.northeastern.edu/programs/computer-science-ms/
+umass-mscs,University of Massachusetts Amherst,MS in Computer Science,MS,Computer Science,USA,Amherst,https://www.cics.umass.edu/academics/ms-computer-science
+oxford-msc-cs,University of Oxford,MSc in Advanced Computer Science,MSc,Computer Science,UK,Oxford,https://www.ox.ac.uk/admissions/graduate/courses/msc-advanced-computer-science
+cambridge-mphil-acs,University of Cambridge,MPhil in Advanced Computer Science,MPhil,Computer Science,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs
+imperial-msc-computing,Imperial College London,MSc Computing,MSc,Computer Science,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/
+ucl-msc-cs,University College London,MSc Computer Science,MSc,Computer Science,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/computer-science-msc
+edinburgh-msc-cs,University of Edinburgh,MSc Computer Science,MSc,Computer Science,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/2-computer-science
+toronto-mscac,University of Toronto,Master of Science in Applied Computing (MScAC),MScAC,Computer Science,Canada,Toronto,https://mscac.utoronto.ca/
+ubc-mcs,University of British Columbia,Master of Computer Science,MSc,Computer Science,Canada,Vancouver,https://www.cs.ubc.ca/students/grad/prospective-grads
+eth-msc-cs,ETH Zurich,MSc Computer Science,MSc,Computer Science,Switzerland,Zurich,https://inf.ethz.ch/studies/master/master-cs.html
+nus-mcomp,National University of Singapore,Master of Computing,MComp,Computer Science,Singapore,Singapore,https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/
+hku-mscs,University of Hong Kong,MSc in Computer Science,MSc,Computer Science,Hong Kong,Hong Kong,https://www.msc-cs.hku.hk/

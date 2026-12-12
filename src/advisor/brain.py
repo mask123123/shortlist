@@ -1,0 +1,234 @@
+"""The advisor: one inbound message in, 1-3 reply bubbles out.
+
+Flow per message (target: < 5 s with an LLM, instant without):
+  1. Commands first (START, a number, MORE, REMIND, RESET): deterministic, no LLM.
+  2. Understand: rule extraction + one LLM call (JSON) -> profile updates + intent.
+  3. Act: catalog lookups and matching are plain code, so facts are never invented.
+  4. Write: short iMessage bubbles from templates; the LLM only writes free-form answers.
+"""
+from __future__ import annotations
+
+import json
+import re
+from dataclasses import dataclass
+
+from . import catalog, llm, store
+from .catalog import Program
+from .profile import COUNTRY_ALIASES, Profile, extract, match_alias, normalize_field
+
+WELCOME = (
+    "Hi! I'm Shortlist, your AI admissions advisor for master's programs 🎓\n\n"
+    "Text me in one message: what you want to study, your undergrad major + GPA, "
+    "where you'd like to go, and a rough budget.\n\n"
+    "e.g. \"Data science in the US or UK, econ major, GPA 3.6, budget $60k\""
+)
+HELP = (
+    "Things you can text me:\n"
+    "• your background (field, GPA, GRE, countries, budget)\n"
+    "• a number (1-5) for details on a program\n"
+    "• MORE for more options\n"
+    "• REMIND to get deadline reminders\n"
+    "• RESET to start over"
+)
+
+SYSTEM_PROMPT = """You are Shortlist, an expert master's admissions advisor texting over iMessage.
+Read the student's latest message and return JSON only:
+{
+ "profile": {"target_field": str|null, "undergrad_major": str|null, "gpa": number|null (4.0 scale; convert),
+             "gre_quant": int|null, "english_test": str|null, "countries": [str], "budget_usd": int|null (total tuition),
+             "intake": str|null, "goal": str|null},
+ "intent": "profile" | "shortlist" | "more" | "program_question" | "general_question" | "remind" | "chitchat",
+ "program": str|null,      // program the student asks about, as they named it
+ "answer": str|null        // ONLY for general_question/chitchat: <= 320 chars, plain text, concrete
+}
+Rules: fill only what the student actually said. Countries as English names (USA, UK, Hong Kong, Canada...).
+Never state specific numbers about a program (deadlines, tuition, stats) in "answer"; the app adds verified data.
+Reply in the student's language."""
+
+
+@dataclass
+class Reply:
+    bubbles: list[str]
+
+
+# ---- formatting ---------------------------------------------------------
+
+def _money(x: float | None) -> str | None:
+    return f"${x / 1000:,.0f}k" if x else None
+
+
+def _deadline(p: Program) -> str:
+    nd = p.next_deadline()
+    return f"{nd[1]:%b %-d, %Y} ({nd[0]})" if nd else "check site"
+
+
+def _line(i: int, p: Program, tier: str) -> str:
+    facts = [f"next deadline {_deadline(p)}"]
+    if p.tuition_usd:
+        facts.append(f"tuition ~{_money(p.tuition_usd)}")
+    if p.avg_gpa:
+        facts.append(f"avg GPA {p.avg_gpa:g}")
+    return f"{i}. {p.school} — {p.name} [{tier}]\n   " + " · ".join(facts)
+
+
+def format_shortlist(profile: Profile, picks: list[tuple[Program, str]]) -> list[str]:
+    head = f"Your shortlist ({profile.summary()}):" if profile.summary() else "Your shortlist:"
+    body = "\n".join(_line(i + 1, p, t) for i, (p, t) in enumerate(picks))
+    nudge = "Reply 1-%d for details, MORE for other options, or REMIND for deadline texts." % len(picks)
+    if profile.gpa is None:
+        nudge += " Send your GPA and I'll sort these into reach/target/safety."
+    return [f"{head}\n\n{body}", nudge]
+
+
+def format_program(p: Program) -> str:
+    rows = [f"{p.school} — {p.name}", f"📍 {', '.join(x for x in [p.city, p.country] if x)}"]
+    if p.class_size or p.avg_gpa or p.avg_gre_q:
+        prof = [p.class_size and f"class of {p.class_size}", p.avg_gpa and f"avg GPA {p.avg_gpa:g}",
+                p.avg_gre_q and f"GRE Q {p.avg_gre_q:g}",
+                p.acceptance_rate and f"admit rate {p.acceptance_rate:.0%}"]
+        rows.append("👥 " + " · ".join(x for x in prof if x))
+    if p.tuition_usd or p.tuition_original:
+        rows.append(f"💰 tuition {p.tuition_original or _money(p.tuition_usd)}")
+    dl = [f"{d.get('round')}: {d.get('date')}" for d in p.deadlines if d.get("date")]
+    if dl:
+        rows.append("📅 " + "; ".join(dl))
+    if p.test_policy:
+        rows.append(f"📝 tests: {p.test_policy[:120]}")
+    if p.employed_rate or p.median_salary or p.mean_salary:
+        job = [p.employed_rate and f"{p.employed_rate:.0%} employed",
+               (p.median_salary and f"median base {_money(p.median_salary)}")
+               or (p.mean_salary and f"mean base {_money(p.mean_salary)}")]
+        rows.append("💼 " + " · ".join(x for x in job if x))
+    if p.url:
+        rows.append(f"🔗 {p.url}")
+    return "\n".join(rows)
+
+
+# ---- the turn -----------------------------------------------------------
+
+def _next_question(profile: Profile) -> str | None:
+    if not profile.target_field:
+        return "What do you want to study? (e.g. CS, data science, finance, public health)"
+    if not (profile.gpa or profile.undergrad_major):
+        return "What was your undergrad major and GPA?"
+    return None
+
+
+def _gap_message(profile: Profile) -> str:
+    covered = ", ".join(catalog.fields_covered())
+    where = f" in {'/'.join(profile.countries)}" if profile.countries else ""
+    return (
+        f"I don't have verified {profile.target_field} programs{where} in my database yet "
+        f"(right now: {covered}). I'm adding fields every day and I'll text you when "
+        f"{profile.target_field} is in. Meanwhile, ask me anything about applying."
+    )
+
+
+def _show_shortlist(uid: str, profile: Profile, more: bool = False) -> Reply:
+    exclude = set(profile.shown) if more else set()
+    picks = catalog.shortlist(profile, exclude=exclude)
+    if not picks:
+        if more and profile.shown:
+            return Reply(["That's everything I have that fits. Change a filter (countries, budget) to widen it."])
+        return Reply([_gap_message(profile)])
+    profile.shortlist = [p.slug for p, _ in picks]
+    profile.shown = sorted(set(profile.shown) | set(profile.shortlist))
+    store.save_profile(uid, profile.to_dict())
+    return Reply(format_shortlist(profile, picks))
+
+
+async def respond(uid: str, text: str) -> Reply:
+    user = store.get_user(uid)
+    profile = Profile.from_dict(json.loads(user["profile"]) if user else {})
+    cmd = text.strip().lower()
+
+    # 1. commands
+    if cmd in {"start", "hi", "hello", "hey", "你好"} and not profile.target_field:
+        return Reply([WELCOME])
+    if cmd in {"help", "?"}:
+        return Reply([HELP])
+    if cmd in {"reset", "restart", "start over"}:
+        store.save_profile(uid, {})
+        return Reply(["Fresh start. " + WELCOME])
+    if re.fullmatch(r"[1-9]", cmd) and profile.shortlist:
+        i = int(cmd) - 1
+        if i < len(profile.shortlist) and (p := catalog.by_slug(profile.shortlist[i])):
+            return Reply([format_program(p), "Want reminders for this one? Reply REMIND."])
+    if cmd in {"more", "more options", "next"}:
+        return _show_shortlist(uid, profile, more=True)
+    if cmd in {"remind", "remind me", "reminders"}:
+        return _remind(uid, profile)
+
+    # 2. understand
+    updates = extract(text)
+    history = [{"role": "assistant" if t["role"] == "advisor" else "user", "content": t["text"]}
+               for t in store.recent_turns(uid, 6)]
+    llm_out = await llm.chat_json(
+        SYSTEM_PROMPT + f"\nCurrent profile: {profile.summary() or 'empty'}",
+        history + [{"role": "user", "content": text}],
+    )
+    intent = "profile" if updates else "chitchat"
+    if llm_out:
+        llm_profile = {k: v for k, v in (llm_out.get("profile") or {}).items() if v not in (None, "", [])}
+        if "target_field" in llm_profile:
+            llm_profile["target_field"] = normalize_field(llm_profile["target_field"])
+        if "countries" in llm_profile:  # "United Kingdom" -> "UK", matching the catalog
+            llm_profile["countries"] = sorted({c for x in llm_profile["countries"]
+                                               for c in match_alias(str(x), COUNTRY_ALIASES)})
+        updates = {**updates, **llm_profile}
+        intent = llm_out.get("intent") or intent
+
+    changed = profile.merge(updates)
+    store.save_profile(uid, profile.to_dict())
+
+    # 3. act
+    if intent == "remind":
+        return _remind(uid, profile)
+    if intent == "more":
+        return _show_shortlist(uid, profile, more=True)
+    if intent == "program_question" or (profile.shortlist and _mentions_shortlist(profile, text)):
+        ref = (llm_out or {}).get("program") or text
+        p = _from_shortlist(profile, ref) or catalog.find_by_name(ref) or catalog.find_by_name(text)
+        if p:
+            return Reply([format_program(p)])
+    if changed or intent in {"profile", "shortlist"}:
+        if q := _next_question(profile):
+            return Reply([("Got it. " if changed else "") + q])
+        return _show_shortlist(uid, profile)
+    if llm_out and llm_out.get("answer"):
+        return Reply([llm_out["answer"]])
+    if q := _next_question(profile):
+        return Reply([q])
+    return Reply(["I can help with program choices, deadlines and requirements. Text HELP to see what I can do."])
+
+
+_STOP = {"university", "college", "of", "the", "in", "and", "school", "institute", "technology", "ms", "msc", "master"}
+
+
+def _words(s: str) -> set[str]:
+    return {w for w in re.findall(r"[a-z]+", s.lower()) if len(w) > 2 and w not in _STOP}
+
+
+def _from_shortlist(profile: Profile, ref: str) -> Program | None:
+    """'the imperial one' -> the Imperial program the user was just shown."""
+    want = _words(ref)
+    best, best_hits = None, 0
+    for slug in profile.shortlist:
+        p = catalog.by_slug(slug)
+        hits = len(want & _words(f"{p.school} {p.name} {slug.replace('-', ' ')}")) if p else 0
+        if hits > best_hits:
+            best, best_hits = p, hits
+    return best
+
+
+def _mentions_shortlist(profile: Profile, text: str) -> bool:
+    return bool(re.search(r"(?i)\b(tell me|more about|details?|what about|how about)\b", text)) and \
+        _from_shortlist(profile, text) is not None
+
+
+def _remind(uid: str, profile: Profile) -> Reply:
+    if not profile.shortlist:
+        return Reply(["Let's build your shortlist first, then I'll watch the deadlines. " + (_next_question(profile) or "")])
+    store.watch(uid, profile.shortlist, reminders=True)
+    return Reply([f"Done ✅ I'll text you 14 days and 3 days before each deadline on your list "
+                  f"({len(profile.shortlist)} programs). Text STOP anytime to stop messages."])

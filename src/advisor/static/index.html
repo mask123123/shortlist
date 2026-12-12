@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shortlist — your AI admissions agent, by text</title>
+<meta name="description" content="Text your background, get a reach/target/safety list of master's programs with real deadlines, tuition and official links.">
+<script defer src="https://app.merryshipmas.com/u.js" data-project="{{MS_SLUG}}"></script>
+<style>
+  :root { --ink:#14213d; --muted:#5c677d; --bg:#f7f5f0; --card:#fff; --accent:#1d4ed8; --ok:#15803d; --line:#e5e1d8; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif; color:var(--ink); background:var(--bg); }
+  main { max-width:720px; margin:0 auto; padding:24px 20px 64px; }
+  .brand { font-weight:800; letter-spacing:-.02em; font-size:20px; }
+  .brand span { color:var(--accent); }
+  h1 { font-size:clamp(30px,6vw,44px); line-height:1.1; letter-spacing:-.03em; margin:28px 0 12px; }
+  .sub { color:var(--muted); font-size:18px; margin:0 0 24px; }
+  .cta { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:18px; border-radius:16px;
+         background:var(--accent); color:#fff; font-size:20px; font-weight:700; text-decoration:none; box-shadow:0 8px 24px #1d4ed833; }
+  .cta:active { transform:scale(.99); }
+  .num { text-align:center; color:var(--muted); font-size:14px; margin:8px 0 0; }
+  section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin-top:20px; }
+  h2 { font-size:15px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 12px; }
+  ol.steps { margin:0; padding-left:20px; } ol.steps li { margin:6px 0; }
+  .chat { display:flex; flex-direction:column; gap:8px; min-height:60px; }
+  .b { max-width:85%; padding:9px 13px; border-radius:18px; white-space:pre-wrap; font-size:15px; }
+  .b.user { align-self:flex-end; background:var(--accent); color:#fff; border-bottom-right-radius:4px; }
+  .b.advisor { align-self:flex-start; background:#ecebe6; border-bottom-left-radius:4px; }
+  .meta { font-size:12px; color:var(--muted); }
+  form { display:flex; gap:8px; margin-top:12px; }
+  input { flex:1; padding:12px 14px; border:1px solid var(--line); border-radius:12px; font-size:16px; }
+  button { padding:12px 16px; border:0; border-radius:12px; background:var(--ink); color:#fff; font-weight:600; font-size:15px; cursor:pointer; }
+  .badge { display:inline-flex; gap:6px; align-items:center; font:12px ui-monospace,monospace; background:#eef2ff; color:#3730a3;
+           padding:4px 8px; border-radius:999px; }
+  .dot { width:8px; height:8px; border-radius:50%; background:var(--ok); }
+  footer { color:var(--muted); font-size:13px; margin-top:28px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand">Short<span>list</span></div>
+
+  <h1>Your AI admissions agent.<br>Just text it.</h1>
+  <p class="sub">Send your major, GPA and goals. Get a reach / target / safety list of master's programs with real deadlines,
+    tuition and official links, then reminders before each deadline. Free, no app, no sign-up.</p>
+
+  <a class="cta" id="cta" href="sms:{{PHONE}}?&body=START">💬 Text START</a>
+  <p class="num">or text <b>START</b> to {{PHONE_PRETTY}} from iMessage</p>
+
+  <section>
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Text <b>START</b>, then your background in one message.</li>
+      <li>Get 5 programs matched to you: every number comes from the program's official site.</li>
+      <li>Reply a number for details, or <b>REMIND</b> to get deadline texts.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>No iPhone? Try it here</h2>
+    <div class="chat" id="try"></div>
+    <form id="tryForm">
+      <input id="tryInput" autocomplete="off" placeholder="e.g. quant finance in the US, math major, GPA 3.7">
+      <button>Send</button>
+    </form>
+    <p class="meta" id="badge"></p>
+  </section>
+
+  <section>
+    <h2>Live from iMessage <span class="meta">(last 5 messages, personal details hidden)</span></h2>
+    <div class="chat" id="mirror"><span class="meta">No messages yet. Be the first.</span></div>
+  </section>
+
+  <footer>
+    Program data is collected from official program websites and shown with its source link; always confirm on the official page before applying.
+    Phone numbers are hashed on our server and never shown or shared. Text STOP to stop messages anytime.
+  </footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const bubble = (role, text, extra) => {
+  const d = document.createElement("div");
+  d.className = "b " + role; d.textContent = text;
+  if (extra) d.title = extra;
+  return d;
+};
+
+async function loadMirror() {
+  try {
+    const r = await fetch("/api/turns"); const { turns } = await r.json();
+    if (!turns.length) return;
+    const box = $("mirror"); box.replaceChildren(...turns.map(t => bubble(t.role, t.text, t.user)));
+  } catch (_) {}
+}
+
+function showBadge(rt) {
+  if (!rt) { $("badge").textContent = ""; return; }
+  $("badge").innerHTML = "";
+  const b = document.createElement("span"); b.className = "badge";
+  b.innerHTML = '<span class="dot"></span>';
+  b.append(`${rt.model} | ${rt.latency_ms} ms` + (rt.tokens_per_sec ? ` | ${rt.tokens_per_sec} tok/s` : ""));
+  $("badge").append(b);
+}
+
+let session = sessionStorage.getItem("sl_session");
+$("tryForm").addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const text = $("tryInput").value.trim(); if (!text) return;
+  $("tryInput").value = "";
+  $("try").append(bubble("user", text));
+  const r = await fetch("/api/brain", { method: "POST", headers: { "Content-Type": "application/json" },
+                                         body: JSON.stringify({ text, session }) });
+  const data = await r.json();
+  session = data.session; sessionStorage.setItem("sl_session", session);
+  data.replies.forEach(t => $("try").append(bubble("advisor", t)));
+  showBadge(data.runtime);
+});
+
+$("try").append(bubble("advisor", "Hi! Tell me what you want to study, your GPA, and where you'd like to go."));
+loadMirror(); setInterval(loadMirror, 5000);
+fetch("/api/runtime").then(r => r.json()).then(d => showBadge(d.last)).catch(() => {});
+</script>
+</body>
+</html>

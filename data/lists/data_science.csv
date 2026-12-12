@@ -1,0 +1,25 @@
+slug,school,program_name,degree,field,country,city,url
+harvard-mds,Harvard University,Master in Data Science,SM,Data Science,USA,Cambridge,https://seas.harvard.edu/applied-computation/masters-data-science
+columbia-msds,Columbia University,MS in Data Science,MS,Data Science,USA,New York,https://datascience.columbia.edu/education/programs/m-s-in-data-science/
+nyu-msds,New York University,MS in Data Science,MS,Data Science,USA,New York,https://cds.nyu.edu/masters-in-data-science/
+berkeley-mids,UC Berkeley,Master of Information and Data Science (MIDS),MIDS,Data Science,USA,Online,https://ischool.berkeley.edu/programs/mids
+cmu-mcds,Carnegie Mellon University,MS in Computational Data Science (MCDS),MS,Data Science,USA,Pittsburgh,https://mcds.cs.cmu.edu/
+uchicago-msads,University of Chicago,MS in Applied Data Science,MS,Data Science,USA,Chicago,https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/
+uw-msds,University of Washington,MS in Data Science,MS,Data Science,USA,Seattle,https://www.datasciencemasters.uw.edu/
+umich-msds,University of Michigan,MS in Data Science,MS,Data Science,USA,Ann Arbor,https://lsa.umich.edu/stats/masters_students/mastersprograms/data-science-masters-program.html
+ucsd-msds,UC San Diego,MS in Data Science,MS,Data Science,USA,San Diego,https://datascience.ucsd.edu/graduate/ms-program/
+upenn-msds,University of Pennsylvania,MSE in Data Science,MSE,Data Science,USA,Philadelphia,https://dats.seas.upenn.edu/
+jhu-msds,Johns Hopkins University,MSE in Data Science,MSE,Data Science,USA,Baltimore,https://engineering.jhu.edu/ams/academics/graduate-studies/masters-programs/master-of-science-in-engineering-in-data-science/
+usc-msds,University of Southern California,MS in Applied Data Science,MS,Data Science,USA,Los Angeles,https://www.cs.usc.edu/academic-programs/masters/applied-data-science/
+northwestern-msds,Northwestern University,MS in Data Science,MS,Data Science,USA,Evanston,https://sps.northwestern.edu/masters/data-science/
+rice-mds,Rice University,Master of Data Science,MDS,Data Science,USA,Houston,https://csweb.rice.edu/academics/graduate-programs/online-mds
+brown-msds,Brown University,Master's in Data Science,ScM,Data Science,USA,Providence,https://datascience.brown.edu/masters
+lse-msc-ds,London School of Economics,MSc Data Science,MSc,Data Science,UK,London,https://www.lse.ac.uk/study-at-lse/Graduate/degree-programmes-2026/MSc-Data-Science
+imperial-msc-ml-ds,Imperial College London,MSc Machine Learning and Data Science,MSc,Data Science,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/machine-learning-data-science/
+ucl-msc-dsml,University College London,MSc Data Science and Machine Learning,MSc,Data Science,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/data-science-machine-learning-msc
+edinburgh-msc-ds,University of Edinburgh,MSc Data Science,MSc,Data Science,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/933-data-science
+warwick-msc-ds,University of Warwick,MSc Data Analytics,MSc,Data Science,UK,Coventry,https://warwick.ac.uk/fac/sci/statistics/postgrad/msc/datanalytics/
+toronto-msc-ds,University of Toronto,Master of Science in Applied Computing (Data Science concentration),MScAC,Data Science,Canada,Toronto,https://mscac.utoronto.ca/data-science
+ubc-mds,University of British Columbia,Master of Data Science,MDS,Data Science,Canada,Vancouver,https://masterdatascience.ubc.ca/
+hku-msc-ds,University of Hong Kong,MSc in Data Science,MSc,Data Science,Hong Kong,Hong Kong,https://saasweb.hku.hk/programme/mds-index.php
+nus-msc-dsml,National University of Singapore,MSc in Data Science and Machine Learning,MSc,Data Science,Singapore,Singapore,https://www.stat.nus.edu.sg/prospective-students/graduate-programme/msc-in-data-science-and-machine-learning/

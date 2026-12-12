@@ -1,0 +1,315 @@
+[
+ {
+  "slug": "berkeley-mids",
+  "school": "UC Berkeley",
+  "program_name": "Master of Information and Data Science (MIDS)",
+  "degree": "MIDS",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "Online",
+  "official_url": "https://ischool.berkeley.edu/programs/mids",
+  "duration_months": 20,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": null,
+   "deadlines": [],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": "TOEFL or IELTS required for applicants from countries where English is not the primary language used in daily life and academic instruction",
+   "prerequisites": "Bachelor’s degree",
+   "application_fee_usd": 135,
+   "source_url": "https://www.ischool.berkeley.edu/programs/mids",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Application deadline: \", \"tuition\": \"What is the total cost of tuition and fees? Students can find a full breakdown on the program\\u2019s official tuition page.\"}"
+  },
+  "admissions": {
+   "class_size": 50,
+   "avg_gpa": null,
+   "acceptance_rate": null,
+   "source_url": "https://www.ischool.berkeley.edu/programs/mids"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": 112590,
+   "top_employers": null,
+   "source_url": "https://www.ischool.berkeley.edu/programs/mids"
+  }
+ },
+ {
+  "slug": "cmu-mcds",
+  "school": "Carnegie Mellon University",
+  "program_name": "MS in Computational Data Science (MCDS)",
+  "degree": "MS",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "Pittsburgh",
+  "official_url": "https://mcds.cs.cmu.edu/",
+  "duration_months": 16,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Early",
+     "date": "2026-11-18"
+    },
+    {
+     "round": "Final",
+     "date": "2026-12-09"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE required",
+   "english_test_policy": "TOEFL (preferred), IELTS, or Duolingo",
+   "prerequisites": "GPA of 3.0 or higher; GRE scores less than five years old; unofficial transcripts from each university attended",
+   "application_fee_usd": 80,
+   "source_url": "https://www.lti.cs.cmu.edu/academics/masters-programs/mcds.html",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Early Deadline: November 18, 2026 (3:00 PM EST) Final Deadline: December 9, 2026 (3:00 PM EST)\", \"tuition\": null}"
+  }
+ },
+ {
+  "slug": "uchicago-msads",
+  "school": "University of Chicago",
+  "program_name": "MS in Applied Data Science",
+  "degree": "MS",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "Chicago",
+  "official_url": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/",
+  "duration_months": 24,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": "Autumn 2026 entry",
+   "deadlines": [
+    {
+     "round": "First Priority",
+     "date": "2026-11-09"
+    },
+    {
+     "round": "Second Priority",
+     "date": "2026-12-07"
+    },
+    {
+     "round": "International",
+     "date": "2027-01-26"
+    },
+    {
+     "round": "Third Priority",
+     "date": "2027-01-26"
+    },
+    {
+     "round": "Fourth Priority",
+     "date": "2027-05-06"
+    },
+    {
+     "round": "Final",
+     "date": "2027-06-23"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": null,
+   "english_test_policy": "TOEFL 102 or IELTS 7",
+   "prerequisites": "Bachelor’s degree; 2+ years of full-time professional experience",
+   "application_fee_usd": 90,
+   "source_url": "https://datascience.uchicago.edu/education/masters-programs/ms-in-applied-data-science/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Next Application Deadlines: November 9, 2026 \\u2013 First Priority Application Deadline; December 7, 2026 \\u2013 Second Priority Application Deadline; January 26, 2027 \\u2013 International Application Deadline (requiring visa sponsorship from UChicago); March 4, 2027 \\u2013 Third Priority Application Deadline; May 6, 2027 \\u2013 Fourth Priority Application Deadline; June 23, 2027 \\u2013 Final Application Deadline\", \"tuition\": \"The program awards merit-based scholarships. Read more about Tuition, Fees, & Aid.\"}"
+  }
+ },
+ {
+  "slug": "ucsd-msds",
+  "school": "UC San Diego",
+  "program_name": "MS in Data Science",
+  "degree": "MS",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "San Diego",
+  "official_url": "https://datascience.ucsd.edu/graduate/ms-program/",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Fall 2027",
+     "date": "2027-01-15"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "numerical linear algebra, probability/statistics, programming languages",
+   "application_fee_usd": 155,
+   "source_url": "https://datascience.ucsd.edu/graduate/ms-program/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Dates and Deadlines: Fall 2027 Cohort\", \"tuition\": \"The tuition and fees breakdown for the in-person MS and PhD programs can be found on the UCSD Graduate Division Tuition & Fees webpage.\"} | manual review 2026-12-12: removed a wrong value"
+  }
+ },
+ {
+  "slug": "upenn-msds",
+  "school": "University of Pennsylvania",
+  "program_name": "MSE in Data Science",
+  "degree": "MSE",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "Philadelphia",
+  "official_url": "https://dats.seas.upenn.edu/",
+  "duration_months": 12,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [],
+   "tuition_total_usd": 78000,
+   "tuition_original": "$78,000",
+   "gre_gmat_policy": "not accepted",
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "undergraduate degree in any discipline, with equivalent coursework to a minor in computer science (programming, discrete math, data structures and algorithms) and demonstrated strong mathematical and statistical proficiency",
+   "application_fee_usd": 100,
+   "source_url": "https://dats.seas.upenn.edu/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"The Data Science Program will review applications following these deadlines: December 15th (Spring Matriculation) June 1st (Fall matriculation).\", \"tuition\": \"$78,000\"}"
+  }
+ },
+ {
+  "slug": "northwestern-msds",
+  "school": "Northwestern University",
+  "program_name": "MS in Data Science",
+  "degree": "MS",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "Evanston",
+  "official_url": "https://sps.northwestern.edu/masters/data-science/",
+  "duration_months": 12,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "International",
+     "date": "2027-01-15"
+    }
+   ],
+   "tuition_total_usd": 62796,
+   "tuition_original": "estimated program total of $62,796 in the 2026-2027 academic year",
+   "gre_gmat_policy": null,
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "four-year U.S. bachelor's degree from a regionally accredited institution or foreign equivalent; strong quantitative reasoning skills preferred but not required",
+   "application_fee_usd": null,
+   "source_url": "https://sps.northwestern.edu/masters/data-science/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Next application deadline: January 15\", \"tuition\": \"estimated program total of $62,796 in the 2026-2027 academic year\"}"
+  }
+ },
+ {
+  "slug": "rice-mds",
+  "school": "Rice University",
+  "program_name": "Master of Data Science",
+  "degree": "MDS",
+  "field": "Data Science",
+  "country": "USA",
+  "city": "Houston",
+  "official_url": "https://csweb.rice.edu/academics/graduate-programs/online-mds",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Summer 2027 entry",
+   "deadlines": [
+    {
+     "round": "Early application deadline (scholarship eligibility)",
+     "date": "2027-03-01"
+    },
+    {
+     "round": "Application deadline",
+     "date": "2027-03-01"
+    }
+   ],
+   "tuition_total_usd": 52700,
+   "tuition_original": "$1,700.00 per credit hour. The program requires a minimum of 31 credit hours to satisfy degree requirements.",
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": "TOEFL/IELTS score if your native language is not English",
+   "prerequisites": "3.0+ GPA (for exceptions criteria, see Admissions); strong math skills and relative work experience as indicated by the resume and letters of recommendation",
+   "application_fee_usd": 85,
+   "source_url": "https://csweb.rice.edu/academics/graduate-programs/online-mds",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"For Summer 2027, the application deadline (including the scholarship deadline) to submit all materials is March 1, 2027.\", \"tuition\": \"Students in the Online Master of Data Science program will pay the standard Rice University part-time rate of $1,700.00 per credit hour. The program requires a minimum of 31 credit hours to satisfy degree requirements.\"}"
+  },
+  "admissions": {
+   "class_size": null,
+   "avg_gpa": 3.0,
+   "acceptance_rate": null,
+   "source_url": "https://csweb.rice.edu/academics/graduate-programs/online-mds"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": 108600,
+   "top_employers": "leading companies in tech, energy, healthcare, professional services and more",
+   "source_url": "https://csweb.rice.edu/academics/graduate-programs/online-mds"
+  }
+ },
+ {
+  "slug": "imperial-msc-ml-ds",
+  "school": "Imperial College London",
+  "program_name": "MSc Machine Learning and Data Science",
+  "degree": "MSc",
+  "field": "Data Science",
+  "country": "UK",
+  "city": "London",
+  "official_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/machine-learning-data-science/",
+  "duration_months": 12,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "2027 entry",
+   "deadlines": [
+    {
+     "round": "Round 2",
+     "date": "2027-01-06"
+    }
+   ],
+   "tuition_total_usd": 56896,
+   "tuition_original": "2027 entry £44,800 total fee",
+   "gre_gmat_policy": null,
+   "english_test_policy": null,
+   "prerequisites": null,
+   "application_fee_usd": 115.5,
+   "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/machine-learning-data-science/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Application deadlines \\u2013 Round 2 closes on Wednesday 6 January 2027\", \"tuition\": \"2027 entry \\u00a344,800 total fee\"}"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": null,
+   "top_employers": "Quantitative Analyst, Quantitative Researcher, Commodities Trader, Data Scientist, Data Analyst, Business Intelligence Developer, Engineering Analyst, Credit Risk Analyst, Management Trainee, Civil Servant",
+   "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/machine-learning-data-science/"
+  }
+ },
+ {
+  "slug": "ubc-mds",
+  "school": "University of British Columbia",
+  "program_name": "Master of Data Science",
+  "degree": "MDS",
+  "field": "Data Science",
+  "country": "Canada",
+  "city": "Vancouver",
+  "official_url": "https://masterdatascience.ubc.ca/",
+  "duration_months": 10,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Early Round (MDS Computational Linguistics only)",
+     "date": "2026-12-15"
+    },
+    {
+     "round": "Final Deadline (all programs)",
+     "date": "2027-01-31"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "not accepted",
+   "english_test_policy": "English proficiency required if last degree was not from an English-speaking university",
+   "prerequisites": "One course in Programming (3 credits), one course in Probability and/or Statistics (3 credits), one course in Calculus (3 credits) OR Linear Algebra (3 credits)",
+   "application_fee_usd": null,
+   "source_url": "https://masterdatascience.ubc.ca/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Applications for September 2027 are now open. Deadline is January 31, 2027.\", \"tuition\": null}"
+  }
+ }
+]

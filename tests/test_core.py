@@ -1,0 +1,190 @@
+import base64
+import hashlib
+import hmac
+import json
+import time
+from datetime import date
+
+from fastapi.testclient import TestClient
+
+from advisor import brain, catalog, main, reminders, store
+from advisor.config import settings
+from advisor.linq import parse_inbound, verify_webhook
+from advisor.privacy import redact, user_id
+from advisor.profile import Profile, extract
+
+SECRET = "whsec_" + base64.b64encode(b"k" * 32).decode()
+
+
+def sign(body: bytes, ts: int | None = None, msg_id: str = "msg_1") -> dict:
+    ts = ts or int(time.time())
+    sig = base64.b64encode(hmac.new(b"k" * 32, f"{msg_id}.{ts}.".encode() + body, hashlib.sha256).digest()).decode()
+    return {"webhook-id": msg_id, "webhook-timestamp": str(ts), "webhook-signature": f"v1,{sig}"}
+
+
+def inbound(text: str, event_id: str = "evt_1") -> dict:
+    return {
+        "event_type": "message.received", "event_id": event_id,
+        "data": {"chat": {"id": "chat_1", "is_group": False},
+                 "sender_handle": {"handle": "+15551234567"},
+                 "parts": [{"type": "text", "value": text}]},
+    }
+
+
+# ---- webhook security ----------------------------------------------------
+
+def test_signature_valid_and_tampered():
+    body = b'{"a":1}'
+    assert verify_webhook(SECRET, body, sign(body))
+    assert not verify_webhook(SECRET, b'{"a":2}', sign(body))
+
+
+def test_signature_replay_rejected():
+    body = b"{}"
+    assert not verify_webhook(SECRET, body, sign(body, ts=int(time.time()) - 400))
+
+
+def test_parse_inbound_ignores_groups_and_non_text():
+    assert parse_inbound(inbound("hi"))["text"] == "hi"
+    ev = inbound("hi"); ev["data"]["chat"]["is_group"] = True
+    assert parse_inbound(ev) is None
+    assert parse_inbound({"event_type": "message.sent"}) is None
+
+
+# ---- privacy -------------------------------------------------------------
+
+def test_user_id_is_hashed_and_stable():
+    uid = user_id("+15551234567")
+    assert uid.startswith("u_") and len(uid) == 26 and "555" not in uid
+    assert uid == user_id("+15551234567")
+
+
+def test_redact():
+    out = redact("I'm Alice Wang, email a@b.com, call +1 555 123 4567")
+    assert "Alice" not in out and "a@b.com" not in out and "4567" not in out
+
+
+# ---- understanding -------------------------------------------------------
+
+def test_extract_full_background():
+    got = extract("Quant finance in the US or UK, math major, GPA 3.7, GRE 168, budget $80k, fall 2027")
+    assert got["target_field"] == "Quantitative Finance"
+    assert set(got["countries"]) == {"USA", "UK"}
+    assert got["gpa"] == 3.7 and got["gre_quant"] == 168
+    assert got["budget_usd"] == 80000 and got["intake"] == "Fall 2027"
+
+
+def test_extract_gpa_scales():
+    assert extract("GPA 88/100")["gpa"] == 3.52
+    assert extract("my gpa is 3.9/4.3")["gpa"] == round(3.9 / 4.3 * 4, 2)
+
+
+# ---- matching ------------------------------------------------------------
+
+def test_shortlist_filters_and_tiers():
+    p = Profile(target_field="Quantitative Finance", gpa=3.7, countries=["UK"])
+    picks = catalog.shortlist(p)
+    assert 0 < len(picks) <= 5
+    assert all(prog.country == "UK" for prog, _ in picks)
+
+
+# ---- conversation (rules only, no LLM) ------------------------------------
+
+async def test_two_message_flow_gives_shortlist():
+    uid = "u_test"
+    store.upsert_user(uid, "web")
+    first = await brain.respond(uid, "START")
+    assert "Shortlist" in first.bubbles[0]
+    second = await brain.respond(uid, "quant finance in the US, math major, GPA 3.8")
+    assert "Your shortlist" in second.bubbles[0]
+    detail = await brain.respond(uid, "1")
+    assert "🔗" in detail.bubbles[0]
+    remind = await brain.respond(uid, "REMIND")
+    assert "remind" in remind.bubbles[0].lower() or "✅" in remind.bubbles[0]
+    assert store.watchlist(uid)
+
+
+async def test_uncovered_field_is_honest():
+    uid = "u_gap"
+    store.upsert_user(uid, "web")
+    r = await brain.respond(uid, "public health in the UK, biology major, GPA 3.5")
+    assert "don't have verified" in r.bubbles[0]
+
+
+# ---- reminders -----------------------------------------------------------
+
+def test_reminder_due_window():
+    uid = "u_rem"
+    store.upsert_user(uid, "linq", "chat_9")
+    prog = next(p for p in catalog.all_programs() if p.deadlines)
+    store.watch(uid, [prog.slug], reminders=True)
+    nd = prog.next_deadline(date(2026, 1, 1))
+    assert nd
+    on_day = date.fromordinal(nd[1].toordinal() - 10)
+    assert reminders.due(on_day)
+    far = date.fromordinal(nd[1].toordinal() - 60)
+    assert not reminders.due(far)
+
+
+# ---- HTTP ----------------------------------------------------------------
+
+def test_http_endpoints(monkeypatch):
+    sent = []
+
+    async def fake_send(self, chat_id, bubbles):
+        sent.extend(bubbles)
+
+    async def fake_typing(self, chat_id):
+        pass
+
+    monkeypatch.setattr("advisor.linq.LinqClient.send_bubbles", fake_send)
+    monkeypatch.setattr("advisor.linq.LinqClient.typing", fake_typing)
+    object.__setattr__(settings, "linq_webhook_secret", SECRET)
+    c = TestClient(main.app)
+
+    assert c.get("/").status_code == 200
+    assert c.get("/api/health").json()["programs"] >= 53
+
+    body = json.dumps(inbound("START")).encode()
+    assert c.post("/webhooks/linq", content=body, headers=sign(body)).status_code == 200
+    assert sent and "Shortlist" in sent[0]
+    # Linq retry of the same event: no second reply
+    n = len(sent)
+    c.post("/webhooks/linq", content=body, headers=sign(body, msg_id="msg_2"))
+    assert len(sent) == n
+    # bad signature
+    assert c.post("/webhooks/linq", content=body, headers={"webhook-id": "x"}).status_code == 401
+
+    turns = c.get("/api/turns").json()["turns"]
+    assert turns and all("+1555" not in t["text"] for t in turns)
+
+    r = c.post("/api/brain", json={"text": "quant finance UK GPA 3.6"}).json()
+    assert r["replies"] and r["session"]
+
+
+def test_stop_silences(monkeypatch):
+    sent = []
+
+    async def fake_send(self, chat_id, bubbles):
+        sent.extend(bubbles)
+
+    monkeypatch.setattr("advisor.linq.LinqClient.send_bubbles", fake_send)
+    object.__setattr__(settings, "linq_webhook_secret", SECRET)
+    c = TestClient(main.app)
+    body = json.dumps(inbound("STOP", "evt_stop")).encode()
+    c.post("/webhooks/linq", content=body, headers=sign(body))
+    assert sent == []
+    assert store.get_user(user_id("+15551234567"))["opted_out"] == 1
+
+
+async def test_program_question_resolves_from_shortlist(monkeypatch):
+    uid = "u_q"
+    store.upsert_user(uid, "web")
+    await brain.respond(uid, "quant finance in the UK, GPA 3.7")
+
+    async def fake_llm(*a, **k):
+        return {"profile": {}, "intent": "program_question", "program": "the imperial one"}
+
+    monkeypatch.setattr(brain.llm, "chat_json", fake_llm)
+    r = await brain.respond(uid, "tell me more about the imperial one")
+    assert r.bubbles[0].startswith("Imperial College London")

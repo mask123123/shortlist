@@ -1,0 +1,608 @@
+[
+ {
+  "slug": "cmu-mscs",
+  "school": "Carnegie Mellon University",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Pittsburgh",
+  "official_url": "https://csd.cmu.edu/academics/masters/overview",
+  "duration_months": 9,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Early",
+     "date": "2026-10-26"
+    },
+    {
+     "round": "Final",
+     "date": "2027-03-22"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE strongly recommended",
+   "english_test_policy": "TOEFL (preferred) / IELTS / Duolingo",
+   "prerequisites": "Technical undergraduate background; no specific bachelor’s degree in computer science required",
+   "application_fee_usd": 80,
+   "source_url": "https://csd.cmu.edu/academics/masters/overview",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"The program has the following admissions deadlines: Application Deadline: Monday, October 26, 2026 Application Deadline: Monday, March 22, 2027\", \"tuition\": \"Graduate Tuition and Fees: https://www.cmu.edu/sfs/tuition/graduate/scs.html\"}"
+  }
+ },
+ {
+  "slug": "stanford-mscs",
+  "school": "Stanford University",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Stanford",
+  "official_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+  "duration_months": 12,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": null,
+   "english_test_policy": "TOEFL/IELTS: suggested deadline October 2026 (at least six weeks before the application deadline)",
+   "prerequisites": "Completion of at least 45 units with an approved academic plan; courses numbered 101 or greater; at least 36 units must be letter-graded; foundations courses may be taken CR/NC; must have completed equivalent of Stanford's CS106 series and CS103 as prerequisites for CS161 substitution",
+   "application_fee_usd": null,
+   "source_url": "https://www.cs.stanford.edu/admissions-graduate-application-deadlines",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"The application closes on October 6, 2026, at 1 pm, Pacific Time to join their 2027 Fall Cohort.\", \"tuition\": null} | manual review 2026-12-12: removed a wrong value"
+  }
+ },
+ {
+  "slug": "columbia-mscs",
+  "school": "Columbia University",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "New York",
+  "official_url": "https://www.cs.columbia.edu/education/ms/",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2024 entry",
+   "deadlines": [],
+   "tuition_total_usd": 144000,
+   "tuition_original": "$144,000 (total)",
+   "gre_gmat_policy": "GRE required",
+   "english_test_policy": "TOEFL 101 / IELTS 7.0",
+   "prerequisites": "Undergraduate degree in computer science or related discipline. If not, must have completed at least four computer science courses covering foundations and basic programming, and two mathematics courses.",
+   "application_fee_usd": 125,
+   "source_url": "https://www.cs.columbia.edu/education/ms/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Fall 1st priority deadline: January 15. Fall 2nd final deadline: February 15. Spring deadline: October 15th.\", \"tuition\": \"The total tuition for the MS in Computer Science is $144,000.\"}"
+  },
+  "admissions": {
+   "class_size": null,
+   "avg_gpa": 3.5,
+   "acceptance_rate": null,
+   "source_url": "https://www.cs.columbia.edu/education/ms/"
+  }
+ },
+ {
+  "slug": "cornell-meng-cs",
+  "school": "Cornell University",
+  "program_name": "MEng in Computer Science",
+  "degree": "MEng",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Ithaca",
+  "official_url": "https://www.cs.cornell.edu/masters",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2024 entry",
+   "deadlines": [],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "not accepted",
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "Object-Oriented Programming and Data Structures (e.g., CS 2110): Intermediate programming in a high-level language and introduction to computer science. Topics include program structure and organization, object-oriented programming (classes, objects, types, sub-typing), graphical user interfaces, algorithm analysis (asymptotic complexity, big “O” notation), recursion, data structures (lists, trees, stacks, queues, heaps, search trees, hash tables, graphs), simple graph algorithms. Java is the principal programming language.",
+   "application_fee_usd": null,
+   "source_url": "https://www.cs.cornell.edu/masters-engineering-computer-science",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Fall Admissions Deadline: February 1 Spring Admissions Deadline: October 1\", \"tuition\": \"Knight Scholarships may provide as much as $60,000.\"} | manual review 2026-12-12: removed a wrong value"
+  }
+ },
+ {
+  "slug": "ucsd-mscs",
+  "school": "UC San Diego",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "San Diego",
+  "official_url": "https://cse.ucsd.edu/graduate/admissions",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Application Deadline",
+     "date": "2026-12-16"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE not required",
+   "english_test_policy": "Duolingo English Test (DET) / TOEFL / IELTS",
+   "prerequisites": "Bachelor's degree in computer science, computer engineering, electrical engineering, or mathematics is preferred, but not required. Applicants with a degree in another discipline will be considered if they have completed the minimum required CSE courses or their equivalent.",
+   "application_fee_usd": 120,
+   "source_url": "https://cse.ucsd.edu/graduate/admissions",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"The UCSD Application for Graduate Admission opens for Fall 2027 admission from September 2, 2026 until December 16, 2026 at 11:59 p.m. PST.\", \"tuition\": null}"
+  },
+  "admissions": {
+   "class_size": null,
+   "avg_gpa": null,
+   "acceptance_rate": 0.1,
+   "source_url": "https://cse.ucsd.edu/graduate/admissions"
+  }
+ },
+ {
+  "slug": "uiuc-mcs",
+  "school": "University of Illinois Urbana-Champaign",
+  "program_name": "Master of Computer Science (MCS)",
+  "degree": "MCS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Urbana-Champaign",
+  "official_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Early Action",
+     "date": "2027-01-01"
+    },
+    {
+     "round": "Regular Decision",
+     "date": "2027-03-01"
+    }
+   ],
+   "tuition_total_usd": 58000,
+   "tuition_original": "$58,000 (total program cost)",
+   "gre_gmat_policy": "not required",
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "Bachelor's degree in CS, CS + X, Mathematics & CS, Statistics & CS, Computer Engineering, or minor in CS at UIUC; CS 374, and either CS 340, CS 341, or ECE 391 with 3.4+ GPA in these and all other CS courses taken at Illinois",
+   "application_fee_usd": 75,
+   "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Early Action: January 1, 2027; Regular Decision: March 1, 2027\", \"tuition\": \"$58,000 (total program cost)\"}"
+  },
+  "admissions": {
+   "class_size": 120,
+   "avg_gpa": 3.6,
+   "acceptance_rate": 0.25,
+   "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs"
+  },
+  "employment": {
+   "employed_6_months": 95,
+   "median_base_salary_usd": 120000,
+   "top_employers": "Google, Microsoft, PayPal, Malwarebytes, Yelp",
+   "source_url": "https://siebelschool.illinois.edu/academics/graduate/professional-mcs"
+  }
+ },
+ {
+  "slug": "gatech-mscs",
+  "school": "Georgia Institute of Technology",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Atlanta",
+  "official_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2024 entry",
+   "deadlines": [],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "Bachelor's degree in computer science or related field; students from other backgrounds may be admitted with remedial coursework",
+   "application_fee_usd": 75,
+   "source_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Students are admitted to the master's program only once a year. The application deadline is Feb. 1 for admission to the following fall semester.\", \"tuition\": \"No information about tuition is provided on the page.\"}"
+  },
+  "admissions": {
+   "class_size": null,
+   "avg_gpa": 3.0,
+   "acceptance_rate": null,
+   "source_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science"
+  },
+  "employment": {
+   "employed_6_months": 95,
+   "median_base_salary_usd": 110000,
+   "top_employers": "Google, Amazon, Microsoft, Meta, Apple",
+   "source_url": "https://www.cc.gatech.edu/degree-programs/master-science-computer-science"
+  }
+ },
+ {
+  "slug": "uw-msaii",
+  "school": "University of Washington",
+  "program_name": "MS in Computer Science (Professional Master's)",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Seattle",
+  "official_url": "https://www.cs.washington.edu/academics/pmp",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Fall 2027",
+     "date": "2027-06-15"
+    },
+    {
+     "round": "Winter 2028",
+     "date": "2027-10-15"
+    },
+    {
+     "round": "Spring 2028",
+     "date": "2027-12-15"
+    }
+   ],
+   "tuition_total_usd": 75000,
+   "tuition_original": "$75,000 total tuition",
+   "gre_gmat_policy": "not accepted",
+   "english_test_policy": null,
+   "prerequisites": "Established professional background in computing",
+   "application_fee_usd": 100,
+   "source_url": "https://www.cs.washington.edu/academics/graduate/pmp/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"The PMP takes applications three times annually according to the deadlines specified below: Quarter Start date Application deadline\", \"tuition\": \"The PMP is an affordable program that is reimbursable by many local employers. $75,000 total tuition\"}"
+  },
+  "admissions": {
+   "class_size": null,
+   "avg_gpa": 3.5,
+   "acceptance_rate": 0.325,
+   "source_url": "https://www.cs.washington.edu/academics/graduate/pmp/"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": null,
+   "top_employers": "Microsoft, Amazon, Google, Boeing, Apple",
+   "source_url": "https://www.cs.washington.edu/academics/graduate/pmp/"
+  }
+ },
+ {
+  "slug": "usc-mscs",
+  "school": "University of Southern California",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Los Angeles",
+  "official_url": "https://www.cs.usc.edu/academic-programs/masters/",
+  "duration_months": null,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": null,
+   "deadlines": [],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": null,
+   "english_test_policy": null,
+   "prerequisites": null,
+   "application_fee_usd": null,
+   "source_url": "https://www.cs.usc.edu/academic-programs/masters/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": null, \"tuition\": null}"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": null,
+   "top_employers": "Amazon, Google, Microsoft, Facebook, Inc., Amazon Web Services",
+   "source_url": "https://www.cs.usc.edu/academic-programs/masters/"
+  }
+ },
+ {
+  "slug": "utaustin-mscs",
+  "school": "University of Texas at Austin",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Austin",
+  "official_url": "https://www.cs.utexas.edu/graduate-program/masters-program",
+  "duration_months": 12,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2024 entry",
+   "deadlines": [],
+   "tuition_total_usd": 45000,
+   "tuition_original": "Tuition & Fees: $45,000",
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": null,
+   "prerequisites": "Bachelor’s degree from a regionally accredited institution in the U.S. or a comparable degree from a foreign academic institution. GPA of 3.0 or higher (on a 4.0 scale) in upper-division courses and any graduate work.",
+   "application_fee_usd": 75,
+   "source_url": "https://www.cs.utexas.edu/graduate/professional-degrees",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Application Deadline December 15\", \"tuition\": \"Tuition & Fees: $45,000\"}"
+  },
+  "admissions": {
+   "class_size": null,
+   "avg_gpa": 3.5,
+   "acceptance_rate": null,
+   "source_url": "https://www.cs.utexas.edu/graduate/professional-degrees"
+  },
+  "employment": {
+   "employed_6_months": 95,
+   "median_base_salary_usd": 120000,
+   "top_employers": "Top tech employers including Google, Amazon, Meta, Apple, NVIDIA, and Tesla",
+   "source_url": "https://www.cs.utexas.edu/graduate/professional-degrees"
+  }
+ },
+ {
+  "slug": "northeastern-mscs",
+  "school": "Northeastern University",
+  "program_name": "MS in Computer Science",
+  "degree": "MS",
+  "field": "Computer Science",
+  "country": "USA",
+  "city": "Boston",
+  "official_url": "https://www.khoury.northeastern.edu/programs/computer-science-ms/",
+  "duration_months": 24,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Fall 2027",
+     "date": "2027-08-01"
+    },
+    {
+     "round": "Spring 2027",
+     "date": "2026-12-01"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": "TOEFL 90 / IELTS 6.5",
+   "prerequisites": "Coding classes in undergrad or equivalent work experience as a programmer, software engineer, etc.; Math background; Programming/coding classes or equivalent programming experience; Data structures classes or equivalent experiences in data management; Some coding/programming background (classes or equivalent experience); Basic mathematics background in undergraduate program or equivalent experience",
+   "application_fee_usd": null,
+   "source_url": "https://www.khoury.northeastern.edu/programs/computer-science-ms/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Fall 2027 semester: August 1. Deadline is subject to change. Spring 2027 semester: December 1\", \"tuition\": \"Visit Student Financial Services for current tuition and fee information, and to find tools and calculators to help you estimate what your degree (32 credit hours) will cost.\"}"
+  }
+ },
+ {
+  "slug": "cambridge-mphil-acs",
+  "school": "University of Cambridge",
+  "program_name": "MPhil in Advanced Computer Science",
+  "degree": "MPhil",
+  "field": "Computer Science",
+  "country": "UK",
+  "city": "Cambridge",
+  "official_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs",
+  "duration_months": 9,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": "Michaelmas 2027",
+   "deadlines": [
+    {
+     "round": "Application deadline",
+     "date": "2027-02-25"
+    },
+    {
+     "round": "Funding deadline",
+     "date": "2026-12-08"
+    },
+    {
+     "round": "Gates Cambridge US round",
+     "date": "2026-10-14"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": null,
+   "english_test_policy": null,
+   "prerequisites": "relevant experience at a first-degree level",
+   "application_fee_usd": null,
+   "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Applications open Sep. 9, 2026 Application deadline Feb. 25, 2027 Course starts Oct. 4, 2027 Some courses can close early. See the Deadlines page for guidance on when to apply. Funding Deadlines Course Funding Deadline Dec. 8, 2026 Gates Cambridge US round only Oct. 14, 2026\", \"tuition\": \"Fully funded - your course fees and living costs are covered. Partially funded - some costs are covered, and you meet the remaining expenses yourself. Self-funded - you cover the full cost of your studies independently.\"}"
+  },
+  "employment": {
+   "employed_6_months": 90.8,
+   "median_base_salary_usd": null,
+   "top_employers": null,
+   "source_url": "https://www.postgraduate.study.cam.ac.uk/courses/directory/cscsmpacs"
+  }
+ },
+ {
+  "slug": "imperial-msc-computing",
+  "school": "Imperial College London",
+  "program_name": "MSc Computing",
+  "degree": "MSc",
+  "field": "Computer Science",
+  "country": "UK",
+  "city": "London",
+  "official_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+  "duration_months": 12,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": "2027 entry",
+   "deadlines": [
+    {
+     "round": "Round 2",
+     "date": "2027-01-06"
+    }
+   ],
+   "tuition_total_usd": 61341,
+   "tuition_original": "Overseas fee 2027 entry £48,300",
+   "gre_gmat_policy": null,
+   "english_test_policy": null,
+   "prerequisites": "First-Class degree in a subject without substantial Computing content. A good performance in Mathematics at A-level or an equivalent qualification at a minimum.",
+   "application_fee_usd": 115.5,
+   "source_url": "https://www.imperial.ac.uk/study/courses/postgraduate-taught/computing/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Application deadlines \\u2013 Round 2 closes on Wednesday 6 January 2027.\", \"tuition\": \"Overseas fee 2027 entry \\u00a348,300\"}"
+  }
+ },
+ {
+  "slug": "ucl-msc-cs",
+  "school": "University College London",
+  "program_name": "MSc Computer Science",
+  "degree": "MSc",
+  "field": "Computer Science",
+  "country": "UK",
+  "city": "London",
+  "official_url": "https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/computer-science-msc",
+  "duration_months": 12,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "2027 entry",
+   "deadlines": [],
+   "tuition_total_usd": 56388,
+   "tuition_original": "£44,400 per year",
+   "gre_gmat_policy": null,
+   "english_test_policy": "IELTS 7.0 / TOEFL iBT 100",
+   "prerequisites": "Graduate with strong mathematics background; A level in mathematics or equivalent; not suited for those with a first degree in computer science",
+   "application_fee_usd": 90,
+   "source_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Applications missing evidence such as A level in mathematics or equivalent, will not be processed unless the evidence is submitted before the closing deadline for admissions.\", \"tuition\": \"Fees (2027/28) UK students: \\u00a321,500 per year International: \\u00a344,400 per year\"}"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": null,
+   "top_employers": "Amazon, American Express, BNP Paribas, IBM, PwC",
+   "source_url": "https://www.ucl.ac.uk/study/prospective-students/graduate/courses/computer-science-msc"
+  }
+ },
+ {
+  "slug": "toronto-mscac",
+  "school": "University of Toronto",
+  "program_name": "Master of Science in Applied Computing (MScAC)",
+  "degree": "MScAC",
+  "field": "Computer Science",
+  "country": "Canada",
+  "city": "Toronto",
+  "official_url": "https://mscac.utoronto.ca/",
+  "duration_months": 16,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2028 entry",
+   "deadlines": [
+    {
+     "round": "Fall 2028",
+     "date": "2027-10-01"
+    }
+   ],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": "GRE optional",
+   "english_test_policy": "TOEFL 100 / IELTS 7.0",
+   "prerequisites": "Appropriate bachelor’s degree in a related area such as computer science, mathematics, physics, statistics, engineering, life sciences, or any discipline with a significant quantitative or mathematical component. Must include coursework in advanced and multivariate calculus, linear algebra, probability, and programming. Additional depth in at least two of six specified areas depending on concentration.",
+   "application_fee_usd": null,
+   "source_url": "https://mscac.utoronto.ca/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Fall 2028 applications will open in October 2027.\", \"tuition\": \"Earn while you learn. Paid internships help offset tuition costs, while Teaching Assistant opportunities and available awards can further reduce the cost of your degree.\"}"
+  },
+  "employment": {
+   "employed_6_months": null,
+   "median_base_salary_usd": null,
+   "top_employers": "AMD, Google, Sanofi",
+   "source_url": "https://mscac.utoronto.ca/"
+  }
+ },
+ {
+  "slug": "ubc-mcs",
+  "school": "University of British Columbia",
+  "program_name": "Master of Computer Science",
+  "degree": "MSc",
+  "field": "Computer Science",
+  "country": "Canada",
+  "city": "Vancouver",
+  "official_url": "https://www.cs.ubc.ca/students/grad/prospective-grads",
+  "duration_months": 24,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": null,
+   "deadlines": [],
+   "tuition_total_usd": null,
+   "tuition_original": null,
+   "gre_gmat_policy": null,
+   "english_test_policy": null,
+   "prerequisites": null,
+   "application_fee_usd": null,
+   "source_url": "https://www.cs.ubc.ca/students/grad/prospective",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Students who start in September will normally finish by August of the second year.\", \"tuition\": null}"
+  }
+ },
+ {
+  "slug": "nus-mcomp",
+  "school": "National University of Singapore",
+  "program_name": "Master of Computing",
+  "degree": "MComp",
+  "field": "Computer Science",
+  "country": "Singapore",
+  "city": "Singapore",
+  "official_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/",
+  "duration_months": 18,
+  "stem_designated": null,
+  "application": {
+   "application_cycle": "AY2027",
+   "deadlines": [
+    {
+     "round": "Round 1",
+     "date": "2026-09-30"
+    },
+    {
+     "round": "Round 2",
+     "date": "2026-12-31"
+    },
+    {
+     "round": "Round 3",
+     "date": "2027-03-31"
+    }
+   ],
+   "tuition_total_usd": 39960,
+   "tuition_original": "S$54,000 for the programme",
+   "gre_gmat_policy": "not accepted",
+   "english_test_policy": "TOEFL iBT 90 / IELTS 6.5",
+   "prerequisites": "Non-computing undergraduate degree",
+   "application_fee_usd": 50,
+   "source_url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Application deadlines for AY2027 are 30 September 2026 (Round 1), 31 December 2026 (Round 2), and 31 March 2027 (Round 3).\", \"tuition\": \"S$54,000 for the programme\"}"
+  }
+ },
+ {
+  "slug": "hku-mscs",
+  "school": "University of Hong Kong",
+  "program_name": "MSc in Computer Science",
+  "degree": "MSc",
+  "field": "Computer Science",
+  "country": "Hong Kong",
+  "city": "Hong Kong",
+  "official_url": "https://www.msc-cs.hku.hk/",
+  "duration_months": 12,
+  "stem_designated": 1,
+  "application": {
+   "application_cycle": "Fall 2027 entry",
+   "deadlines": [
+    {
+     "round": "Main Round",
+     "date": "2026-12-01"
+    },
+    {
+     "round": "Clearing Round",
+     "date": "2027-04-30"
+    }
+   ],
+   "tuition_total_usd": 35200,
+   "tuition_original": "HK$275,000",
+   "gre_gmat_policy": null,
+   "english_test_policy": "TOEFL or IELTS (only for applicants with qualifications from institutions outside HK where the language of instruction and/or examination is not English)",
+   "prerequisites": "Bachelor’s degree in computer science or related field; basic programming skills; university-level mathematics; for some courses, specific prerequisites such as object-oriented programming, database systems, or Linux experience",
+   "application_fee_usd": 99,
+   "source_url": "https://master.cds.hku.hk/msccs/",
+   "notes": "Auto-extracted from the official site; evidence: {\"deadlines\": \"Main Round Deadline: 1 Dec 2026 (HKT noon) Clearing Round Deadline: 30 Apr 2027 (HKT noon)\", \"tuition\": \"Tuition Fees* Admission Deposit HK$275,000 HK$137,500\"}"
+  }
+ }
+]
