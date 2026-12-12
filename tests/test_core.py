@@ -59,6 +59,14 @@ def test_user_id_is_hashed_and_stable():
     assert uid == user_id("+15551234567")
 
 
+def test_redact_keeps_advisor_text():
+    assert redact("Hi! I'm Shortlist, see https://x.edu", user=False) == "Hi! I'm Shortlist, see https://x.edu"
+
+
+def test_redact_keeps_dates():
+    assert redact("Round 1: 2026-12-01; Round 2: 2027-03-01", user=False) == "Round 1: 2026-12-01; Round 2: 2027-03-01"
+
+
 def test_redact():
     out = redact("I'm Alice Wang, email a@b.com, call +1 555 123 4567")
     assert "Alice" not in out and "a@b.com" not in out and "4567" not in out

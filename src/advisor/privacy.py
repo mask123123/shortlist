@@ -22,14 +22,16 @@ def ms_person_id(sender: str) -> str:
 
 _PATTERNS = [
     (re.compile(r"[\w.+-]+@[\w-]+\.[\w.-]+"), "[email]"),
-    (re.compile(r"\+?\d[\d\s().-]{7,}\d"), "[phone]"),
-    (re.compile(r"https?://\S+"), "[link]"),
-    # "my name is X" / "I'm X Y" -> keep the phrase, hide the name
-    (re.compile(r"(?i)\b(my name is|i am|i'm|this is)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)"), r"\1 [name]"),
+    (re.compile(r"(?<!\d)\+?\d(?:[\s().-]{0,2}\d){9,14}(?!\d)"), "[phone]"),  # 10-15 digits, not dates
 ]
+_LINK = (re.compile(r"https?://\S+"), "[link]")
+# "my name is X" / "I'm X Y" -> keep the phrase, hide the name
+_NAME = (re.compile(r"(?i)\b(my name is|i am|i'm|i’m|this is)\s+([A-Z][a-z]+(?:\s+[A-Z][a-z]+)?)"), r"\1 [name]")
 
 
-def redact(text: str) -> str:
-    for pattern, repl in _PATTERNS:
+def redact(text: str, user: bool = True) -> str:
+    """User messages: hide emails, phones, links and names. Advisor messages: only contact details
+    (they quote official program links, which are public)."""
+    for pattern, repl in _PATTERNS + ([_LINK, _NAME] if user else []):
         text = pattern.sub(repl, text)
     return text

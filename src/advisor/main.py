@@ -81,7 +81,7 @@ async def handle_inbound(msg: dict) -> None:
     store.add_turn(uid, "user", text, redact(text))
     reply = await brain.respond(uid, text)
     for b in await client.send_bubbles(msg["chat_id"], reply.bubbles):
-        store.add_turn(uid, "advisor", b, redact(b))
+        store.add_turn(uid, "advisor", b, redact(b, user=False))
 
 
 @app.post("/webhooks/linq")
@@ -116,7 +116,7 @@ async def brain_api(body: BrainIn) -> JSONResponse:
     store.add_turn(uid, "user", body.text, redact(body.text))
     reply = await brain.respond(uid, body.text)
     for b in reply.bubbles:
-        store.add_turn(uid, "advisor", b, redact(b))
+        store.add_turn(uid, "advisor", b, redact(b, user=False))
     return JSONResponse({"session": session, "replies": reply.bubbles, "runtime": store.last_llm_call()})
 
 
