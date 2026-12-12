@@ -77,15 +77,21 @@ class LinqClient:
     async def send_text(self, chat_id: str, text: str) -> bool:
         """Send one bubble. Returns False on failure (incl. 2024 opted-out: never retry)."""
         r = await self._client.post(
-            f"/chats/{chat_id}/messages", json={"parts": [{"type": "text", "value": text}]}
+            f"/chats/{chat_id}/messages", json={"message": {"parts": [{"type": "text", "value": text}]}}
         )
         if r.status_code >= 400:
             log.error("send failed %s: %s", r.status_code, r.text[:300])
             return False
         return True
 
-    async def send_bubbles(self, chat_id: str, bubbles: list[str]) -> None:
-        # Linq rejects consecutive text parts in one message, so each bubble is its own send.
+    async def send_bubbles(self, chat_id: str, bubbles: list[str]) -> list[str]:
+        """Send each bubble as its own message (Linq rejects consecutive text parts).
+
+        Returns the bubbles that actually went out.
+        """
+        sent = []
         for b in bubbles:
             if not await self.send_text(chat_id, b):
                 break
+            sent.append(b)
+        return sent

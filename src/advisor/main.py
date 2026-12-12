@@ -80,8 +80,7 @@ async def handle_inbound(msg: dict) -> None:
     await client.typing(msg["chat_id"])
     store.add_turn(uid, "user", text, redact(text))
     reply = await brain.respond(uid, text)
-    await client.send_bubbles(msg["chat_id"], reply.bubbles)
-    for b in reply.bubbles:
+    for b in await client.send_bubbles(msg["chat_id"], reply.bubbles):
         store.add_turn(uid, "advisor", b, redact(b))
 
 

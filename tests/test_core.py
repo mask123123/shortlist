@@ -133,6 +133,7 @@ def test_http_endpoints(monkeypatch):
 
     async def fake_send(self, chat_id, bubbles):
         sent.extend(bubbles)
+        return bubbles
 
     async def fake_typing(self, chat_id):
         pass
@@ -167,6 +168,7 @@ def test_stop_silences(monkeypatch):
 
     async def fake_send(self, chat_id, bubbles):
         sent.extend(bubbles)
+        return bubbles
 
     monkeypatch.setattr("advisor.linq.LinqClient.send_bubbles", fake_send)
     object.__setattr__(settings, "linq_webhook_secret", SECRET)
@@ -188,3 +190,20 @@ async def test_program_question_resolves_from_shortlist(monkeypatch):
     monkeypatch.setattr(brain.llm, "chat_json", fake_llm)
     r = await brain.respond(uid, "tell me more about the imperial one")
     assert r.bubbles[0].startswith("Imperial College London")
+
+
+async def test_linq_send_payload_shape():
+    import httpx
+    from advisor.linq import LinqClient
+    seen = {}
+
+    def handler(req):
+        seen["body"] = json.loads(req.content)
+        seen["path"] = req.url.path
+        return httpx.Response(200, json={})
+
+    c = LinqClient(api_key="k", base_url="https://x.test/v3")
+    c._client = httpx.AsyncClient(base_url="https://x.test/v3", transport=httpx.MockTransport(handler))
+    assert await c.send_bubbles("chat_1", ["hi"]) == ["hi"]
+    assert seen["path"] == "/v3/chats/chat_1/messages"
+    assert seen["body"] == {"message": {"parts": [{"type": "text", "value": "hi"}]}}
