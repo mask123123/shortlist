@@ -6,6 +6,7 @@ link. The LLM never invents program facts.
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from dataclasses import dataclass
 from datetime import date
@@ -33,6 +34,7 @@ class Program:
     tuition_original: str | None
     deadlines: list[dict]
     test_policy: str | None
+    requirements: str | None
     english_policy: str | None
     median_salary: float | None
     mean_salary: float | None
@@ -58,7 +60,7 @@ def all_programs() -> tuple[Program, ...]:
     rows = con.execute(
         """
         SELECT p.*, a.avg_gpa, a.avg_gre_quant, a.acceptance_rate, a.class_size,
-               ap.tuition_total_usd, ap.tuition_original, ap.deadlines, ap.gre_gmat_policy,
+               ap.tuition_total_usd, ap.tuition_original, ap.deadlines, ap.gre_gmat_policy, ap.prerequisites,
                ap.english_test_policy, e.median_base_salary_usd, e.mean_base_salary_usd,
                COALESCE(e.employed_6_months, e.employed_3_months, e.employed_at_graduation) AS employed
         FROM programs p
@@ -76,6 +78,7 @@ def all_programs() -> tuple[Program, ...]:
             acceptance_rate=r["acceptance_rate"], class_size=r["class_size"],
             tuition_usd=r["tuition_total_usd"], tuition_original=r["tuition_original"],
             deadlines=json.loads(r["deadlines"] or "[]"), test_policy=r["gre_gmat_policy"],
+            requirements=r["prerequisites"],
             english_policy=r["english_test_policy"], median_salary=r["median_base_salary_usd"],
             mean_salary=r["mean_base_salary_usd"], employed_rate=r["employed"],
         )
@@ -107,16 +110,64 @@ def find_by_name(text: str) -> Program | None:
 
 TIER_ORDER = {"Reach": 0, "Target": 1, "Safety": 2, "Fit unknown": 3}
 
+# Typical admitted GPA (4.0 scale) by school selectivity, used only when a program publishes no class
+# average. These are advisor estimates and are always shown to the user as estimates (≈).
+SELECTIVITY: dict[float, tuple[str, ...]] = {
+    3.8: ("Massachusetts Institute", "Stanford", "Princeton", "Harvard", "Carnegie Mellon", "Oxford",
+          "Cambridge", "Imperial", "London School of Economics", "UC Berkeley", "Columbia", "University of Chicago",
+          "ETH", "Cornell"),
+    3.6: ("University College London", "King's College", "Edinburgh", "Warwick", "Manchester", "New York University",
+          "University of Pennsylvania", "Johns Hopkins", "Northwestern", "Brown", "Rice", "UCLA", "UC San Diego",
+          "University of Michigan", "Georgia Institute", "Illinois Urbana", "University of Washington",
+          "Southern California", "Toronto", "British Columbia", "University of Hong Kong", "Hong Kong University of",
+          "Chinese University of Hong Kong", "National University of Singapore", "Baruch", "Boston University"),
+}
+DEFAULT_SELECTIVITY = 3.4
+
+# Published minimum -> GPA of a typical admit (admits sit above the bar; a First is already the top).
+_REQ_PATTERNS = [
+    (re.compile(r"(?i)(?<!2:1 or )(?<!2:1 or a )first[- ]class"), 3.8),
+    (re.compile(r"(?i)\b2[:.]1\b|upper second"), 3.55),
+    (re.compile(r"(?i)\b2[:.]2\b|lower second|second[- ]class honours|2nd class honours"), 3.25),
+]
+_GPA_REQ = re.compile(r"(?i)gpa(?: of)?\s*(?:of\s*)?([23]\.\d)")
+
+
+def requirement_gpa(p: Program) -> float | None:
+    """Typical-admit GPA implied by the published entry requirement, if it states one."""
+    text = p.requirements or ""
+    if m := _GPA_REQ.search(text):
+        return min(float(m.group(1)) + 0.25, 3.9)
+    for pat, g in _REQ_PATTERNS:  # ordered high -> low; "2:1 or First" counts as a 2:1 bar
+        if pat.search(text):
+            return g
+    return None
+
+
+def typical_gpa(p: Program) -> tuple[float, str]:
+    """(GPA of a typical admit, basis). Basis: 'published' | 'entry requirement' | 'school selectivity'."""
+    if p.avg_gpa is not None:
+        return p.avg_gpa, "published"
+    prior = next((g for g, names in SELECTIVITY.items() if any(n in p.school for n in names)), DEFAULT_SELECTIVITY)
+    if (req := requirement_gpa(p)) is not None:
+        return max(req, prior), "entry requirement"
+    return prior, "school selectivity"
+
 
 def tier(profile: Profile, p: Program) -> str:
-    if profile.gpa is None or p.avg_gpa is None:
+    if profile.gpa is None:
         return "Fit unknown"
-    gap = profile.gpa - p.avg_gpa
+    typical, _ = typical_gpa(p)
+    gap = profile.gpa - typical
     if profile.gre_quant and p.avg_gre_q:
         gap += (profile.gre_quant - p.avg_gre_q) * 0.03
     if (p.acceptance_rate is not None and p.acceptance_rate < 0.10) or gap < -0.15:
         return "Reach"
     return "Safety" if gap >= 0.15 else "Target"
+
+
+def is_estimate(p: Program) -> bool:
+    return p.avg_gpa is None
 
 
 def candidates(profile: Profile) -> list[Program]:

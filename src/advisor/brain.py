@@ -68,13 +68,17 @@ def _line(i: int, p: Program, tier: str) -> str:
         facts.append(f"tuition ~{_money(p.tuition_usd)}")
     if p.avg_gpa:
         facts.append(f"avg GPA {p.avg_gpa:g}")
-    return f"{i}. {p.school} — {p.name} [{tier}]\n   " + " · ".join(facts)
+    mark = "≈" if tier != "Fit unknown" and catalog.is_estimate(p) else ""
+    return f"{i}. {p.school} — {p.name} [{mark}{tier}]\n   " + " · ".join(facts)
 
 
 def format_shortlist(profile: Profile, picks: list[tuple[Program, str]]) -> list[str]:
     head = f"Your shortlist ({profile.summary()}):" if profile.summary() else "Your shortlist:"
     body = "\n".join(_line(i + 1, p, t) for i, (p, t) in enumerate(picks))
     nudge = "Reply 1-%d for details, MORE for other options, or REMIND for deadline texts." % len(picks)
+    if any(t != "Fit unknown" and catalog.is_estimate(p) for p, t in picks):
+        nudge = ("≈ = estimated from entry requirements and how selective the school is "
+                 "(no class GPA published).\n\n" + nudge)
     if profile.gpa is None:
         nudge += " Send your GPA and I'll sort these into reach/target/safety."
     return [f"{head}\n\n{body}", nudge]
@@ -87,6 +91,9 @@ def format_program(p: Program) -> str:
                 p.avg_gre_q and f"GRE Q {p.avg_gre_q:g}",
                 p.acceptance_rate and f"admit rate {p.acceptance_rate:.0%}"]
         rows.append("👥 " + " · ".join(x for x in prof if x))
+    if p.avg_gpa is None:
+        typical, basis = catalog.typical_gpa(p)
+        rows.append(f"🎯 typical admit ≈ GPA {typical:.1f} (estimated from {basis}; not published)")
     if p.tuition_usd or p.tuition_original:
         rows.append(f"💰 tuition {p.tuition_original or _money(p.tuition_usd)}")
     dl = [f"{d.get('round')}: {d.get('date')}" for d in p.deadlines if d.get("date")]

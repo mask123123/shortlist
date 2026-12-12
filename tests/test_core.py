@@ -215,3 +215,18 @@ async def test_linq_send_payload_shape():
     assert await c.send_bubbles("chat_1", ["hi"]) == ["hi"]
     assert seen["path"] == "/v3/chats/chat_1/messages"
     assert seen["body"] == {"message": {"parts": [{"type": "text", "value": "hi"}]}}
+
+
+def test_fit_estimated_without_published_gpa():
+    from dataclasses import replace
+    base = catalog.by_slug("ucl-msc-cs")
+    assert base.avg_gpa is None
+    first_deg = replace(base, requirements="not suited for those with a first degree in computer science")
+    assert catalog.requirement_gpa(first_deg) is None  # "first degree" = undergrad, not First-class
+    assert catalog.requirement_gpa(replace(base, requirements="First-Class degree")) == 3.8
+    assert catalog.requirement_gpa(replace(base, requirements="2:1 or First in Mathematics")) == 3.55
+    assert catalog.requirement_gpa(replace(base, requirements="GPA of 3.0 or higher")) == 3.25
+    p = Profile(target_field="Computer Science", countries=["UK", "Hong Kong"], gpa=3.7)
+    picks = catalog.shortlist(p)
+    assert picks and all(t != "Fit unknown" for _, t in picks)
+    assert "≈" in brain.format_shortlist(p, picks)[0]
