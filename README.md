@@ -24,6 +24,24 @@ iMessage ──► Linq ──► POST /webhooks/linq ──► verify signature
 The LLM never states program facts: all numbers come from `data/programs.db`, which was collected from
 official program sites, each value with its source link. Without an LLM key the bot runs on rules alone.
 
+## Runs on open models (Nebius Token Factory)
+
+All inference goes to `https://api.tokenfactory.nebius.com/v1` through the OpenAI SDK
+([`llm.py`](src/advisor/llm.py), configured in [`config.py`](src/advisor/config.py) from `NEBIUS_BASE_URL`,
+`NEBIUS_API_KEY`, `NEBIUS_MODEL_ID`). Two open-weight models, each where it fits:
+
+| Loop | Model | Why | Measured |
+|---|---|---|---|
+| Every iMessage reply (hot path) | `openai/gpt-oss-120b` | One JSON call reads the student's profile and intent; speed is the UX | ~1.0–1.3 s per call, ~220–300 tok/s |
+| Building the catalog from official program pages (batch) | `Qwen/Qwen3-30B-A3B-Instruct-2507` | Accurate structured extraction of deadlines, tuition, requirements | 35 pages, avg 5.2 s, 74 tok/s |
+
+Live proof, all from real calls (nothing hardcoded):
+
+- `GET /api/runtime` returns the last call's model, latency and tok/s, plus `imessage_replies`: the median
+  end-to-end time from a text arriving at the webhook to the first reply bubble being accepted by Linq, and the
+  share under 2 s, over the last 50 AI-generated iMessage replies.
+- The companion page shows both as badges; `POST /api/brain` returns `runtime` with each web reply.
+
 ## Layout
 
 | File | Job |
@@ -55,7 +73,8 @@ Open http://localhost:8000 and use "Try it here".
 ## Go live
 
 1. Deploy (Dockerfile works on Railway, Render or Fly). Mount a volume at `/data` and set the `.env` values as env vars.
-2. `uv run python scripts/linq_subscribe.py https://YOUR-URL` → put the printed secret in `LINQ_WEBHOOK_SECRET`.
+2. `uv run python scripts/linq_subscribe.py https://YOUR-URL`: it saves the signing secret to `.env` and
+   `var/webhook.env` (never printed); load it into your host, e.g. `railway variables --set "$(cat var/webhook.env)"`.
 3. Set `LINQ_PHONE` so the Text START button works. Add a daily cron: `POST /api/jobs/reminders` with `Authorization: Bearer $JOBS_TOKEN`.
 
 ## Adding programs (any field)

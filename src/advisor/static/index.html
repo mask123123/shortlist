@@ -101,7 +101,14 @@ function showBadge(rt) {
   b.innerHTML = '<span class="dot"></span>';
   b.append(`${rt.model} | ${rt.latency_ms} ms` + (rt.tokens_per_sec ? ` | ${rt.tokens_per_sec} tok/s` : ""));
   $("badge").append(b);
+  if (replies) {
+    const r = document.createElement("span"); r.className = "badge";
+    r.textContent = `iMessage reply, text in → answer out: median ${(replies.median_ms / 1000).toFixed(1)}s`
+      + ` · ${Math.round(replies.under_2s * 100)}% under 2s · last ${replies.n} AI replies`;
+    $("badge").append(" ", r);
+  }
 }
+let replies = null;
 
 let session = sessionStorage.getItem("sl_session");
 $("tryForm").addEventListener("submit", async (e) => {
@@ -119,7 +126,7 @@ $("tryForm").addEventListener("submit", async (e) => {
 
 $("try").append(bubble("advisor", "Hi! Tell me what you want to study, your GPA, and where you'd like to go."));
 loadMirror(); setInterval(loadMirror, 5000);
-fetch("/api/runtime").then(r => r.json()).then(d => showBadge(d.last)).catch(() => {});
+fetch("/api/runtime").then(r => r.json()).then(d => { replies = d.imessage_replies; showBadge(d.last); }).catch(() => {});
 </script>
 </body>
 </html>

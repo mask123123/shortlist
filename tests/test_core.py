@@ -230,3 +230,31 @@ def test_fit_estimated_without_published_gpa():
     picks = catalog.shortlist(p)
     assert picks and all(t != "Fit unknown" for _, t in picks)
     assert "≈" in brain.format_shortlist(p, picks)[0]
+
+
+def test_reply_stats_only_real_ai_replies():
+    assert store.reply_stats("linq") is None
+    store.log_reply("linq", 900, used_llm=False)  # rule-only replies don't count toward the AI badge
+    assert store.reply_stats("linq") is None
+    for ms in (1200, 1500, 2600):
+        store.log_reply("linq", ms, used_llm=True)
+    s = store.reply_stats("linq")
+    assert s == {"last_ms": 2600, "median_ms": 1500, "n": 3, "under_2s": 0.67}
+    assert TestClient(main.app).get("/api/runtime").json()["imessage_replies"]["n"] == 3
+
+
+async def test_inbound_logs_reply_time(monkeypatch):
+    from advisor.linq import LinqClient
+
+    async def fake_send(self, chat_id, bubbles):
+        return bubbles
+
+    async def fake_typing(self, chat_id):
+        return None
+
+    monkeypatch.setattr(LinqClient, "send_bubbles", fake_send)
+    monkeypatch.setattr(LinqClient, "typing", fake_typing)
+    await main.handle_inbound({"event_id": "e1", "chat_id": "c1", "sender": "+15550001111",
+                               "text": "START", "received_at": time.monotonic()})
+    row = store.db().execute("SELECT channel, total_ms, used_llm FROM replies").fetchone()
+    assert row["channel"] == "linq" and 0 <= row["total_ms"] < 2000 and row["used_llm"] == 0

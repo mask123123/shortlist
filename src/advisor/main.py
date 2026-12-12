@@ -14,6 +14,7 @@ import asyncio
 import json
 import logging
 import secrets
+import time
 from pathlib import Path
 
 from fastapi import BackgroundTasks, FastAPI, Header, HTTPException, Request
@@ -79,19 +80,28 @@ async def handle_inbound(msg: dict) -> None:
     client = LinqClient()
     await client.typing(msg["chat_id"])
     store.add_turn(uid, "user", text, redact(text))
+    before = (store.last_llm_call() or {}).get("id")
     reply = await brain.respond(uid, text)
-    for b in await client.send_bubbles(msg["chat_id"], reply.bubbles):
+    used_llm = (store.last_llm_call() or {}).get("id") != before
+    sent = await client.send_bubbles(msg["chat_id"], reply.bubbles[:1])
+    if sent and "received_at" in msg:
+        store.log_reply("linq", int((time.monotonic() - msg["received_at"]) * 1000), used_llm)
+    if sent:
+        sent += await client.send_bubbles(msg["chat_id"], reply.bubbles[1:])
+    for b in sent:
         store.add_turn(uid, "advisor", b, redact(b, user=False))
 
 
 @app.post("/webhooks/linq")
 async def linq_webhook(request: Request, background: BackgroundTasks) -> dict:
+    received_at = time.monotonic()
     body = await request.body()
     if not verify_webhook(settings.linq_webhook_secret, body, dict(request.headers)):
         raise HTTPException(401, "bad signature")
     event = json.loads(body)
     msg = parse_inbound(event)
     if msg and store.first_time_seen(msg["event_id"]):
+        msg["received_at"] = received_at
         background.add_task(handle_inbound, msg)
     return {"ok": True}  # answer Linq fast; the reply goes out in the background
 
@@ -122,7 +132,8 @@ async def brain_api(body: BrainIn) -> JSONResponse:
 
 @app.get("/api/runtime")
 def runtime() -> dict:
-    return {"provider": settings.llm_base_url if settings.llm_enabled else None, "last": store.last_llm_call()}
+    return {"provider": settings.llm_base_url if settings.llm_enabled else None, "last": store.last_llm_call(),
+            "imessage_replies": store.reply_stats("linq")}
 
 
 @app.post("/api/jobs/reminders")

@@ -41,6 +41,13 @@ CREATE TABLE IF NOT EXISTS watchlist (
     sent        TEXT NOT NULL DEFAULT '[]', -- JSON list of reminder keys already sent
     PRIMARY KEY (user_id, slug)
 );
+CREATE TABLE IF NOT EXISTS replies (
+    id          INTEGER PRIMARY KEY AUTOINCREMENT,
+    channel     TEXT NOT NULL,
+    total_ms    INTEGER NOT NULL,   -- message received -> first reply bubble accepted by Linq
+    used_llm    INTEGER NOT NULL,
+    created_at  TEXT NOT NULL
+);
 CREATE TABLE IF NOT EXISTS llm_calls (
     id          INTEGER PRIMARY KEY AUTOINCREMENT,
     model       TEXT, latency_ms INTEGER, tokens_per_sec REAL,
@@ -196,3 +203,21 @@ def log_llm_call(model: str, latency_ms: int, tokens_per_sec: float | None) -> N
 def last_llm_call() -> dict | None:
     r = db().execute("SELECT * FROM llm_calls ORDER BY id DESC LIMIT 1").fetchone()
     return dict(r) if r else None
+
+
+def log_reply(channel: str, total_ms: int, used_llm: bool) -> None:
+    with _lock:
+        db().execute("INSERT INTO replies(channel, total_ms, used_llm, created_at) VALUES (?,?,?,?)",
+                     (channel, total_ms, int(used_llm), now()))
+        db().commit()
+
+
+def reply_stats(channel: str = "linq", window: int = 50) -> dict | None:
+    """Real end-to-end reply times for AI-generated replies (no synthetic data)."""
+    rows = [r["total_ms"] for r in db().execute(
+        "SELECT total_ms FROM replies WHERE channel=? AND used_llm=1 ORDER BY id DESC LIMIT ?", (channel, window))]
+    if not rows:
+        return None
+    s = sorted(rows)
+    return {"last_ms": rows[0], "median_ms": s[len(s) // 2], "n": len(s),
+            "under_2s": round(sum(x < 2000 for x in s) / len(s), 2)}
