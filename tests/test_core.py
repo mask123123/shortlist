@@ -258,3 +258,17 @@ async def test_inbound_logs_reply_time(monkeypatch):
                                "text": "START", "received_at": time.monotonic()})
     row = store.db().execute("SELECT channel, total_ms, used_llm FROM replies").fetchone()
     assert row["channel"] == "linq" and 0 <= row["total_ms"] < 2000 and row["used_llm"] == 0
+
+
+
+async def test_new_countries_replace_old_unless_adding():
+    store.upsert_user("u_c", "web")
+
+    def countries():
+        return json.loads(store.get_user("u_c")["profile"])["countries"]
+
+    await brain.respond("u_c", "CS masters in the UK or Hong Kong, computer science major, GPA 3.7")
+    await brain.respond("u_c", "data science in the US, econ major, GPA 3.5")
+    assert countries() == ["USA"]
+    await brain.respond("u_c", "also Canada")
+    assert countries() == ["Canada", "USA"]

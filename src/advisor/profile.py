@@ -69,14 +69,17 @@ class Profile:
     def to_dict(self) -> dict:
         return asdict(self)
 
-    def merge(self, updates: dict) -> list[str]:
-        """Apply non-empty updates; return the names of fields that changed."""
+    def merge(self, updates: dict, add_countries: bool = False) -> list[str]:
+        """Apply non-empty updates; return the names of fields that changed.
+
+        Newly named countries replace the old ones ("in the US" after "UK or HK" means the US),
+        unless the student says they are adding ("also Canada")."""
         changed = []
         for k, v in updates.items():
             if k not in PUBLIC_FIELDS or v in (None, "", []):
                 continue
             if k == "countries":
-                v = sorted(set(self.countries) | set(v))
+                v = sorted(set(self.countries) | set(v)) if add_countries else sorted(set(v))
             if getattr(self, k) != v:
                 setattr(self, k, v)
                 changed.append(k)

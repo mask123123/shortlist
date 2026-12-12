@@ -185,7 +185,8 @@ async def respond(uid: str, text: str) -> Reply:
         updates = {**updates, **llm_profile}
         intent = llm_out.get("intent") or intent
 
-    changed = profile.merge(updates)
+    adding = bool(re.search(r"(?i)\b(also|too|as well|add|plus)\b|另外|也", text))
+    changed = profile.merge(updates, add_countries=adding)
     store.save_profile(uid, profile.to_dict())
 
     # 3. act
