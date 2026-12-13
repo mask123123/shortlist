@@ -1,0 +1,70 @@
+slug,school,program_name,degree,field,country,city,url
+imperial-msc-ai,Imperial College London,Artificial Intelligence,MSc,Data Science,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/artificial-intelligence/
+imperial-msc-adv-computing,Imperial College London,Advanced Computing,MSc,Computer Science,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-computing/
+imperial-msc-analogue-digital-circuits,Imperial College London,Analogue and Digital Integrated Circuit Design,MSc,Electrical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/analogue-digital-circuit-design/
+imperial-msc-future-power-networks,Imperial College London,Future Power Networks,MSc,Electrical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/future-power-networks/
+imperial-msc-adv-mech-eng,Imperial College London,Advanced Mechanical Engineering,MSc,Mechanical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-mechanical-engineering/
+imperial-msc-adv-structural-eng,Imperial College London,Advanced Structural Engineering,MSc,Civil Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-structural-engineering/
+imperial-msc-geotechnical-eng,Imperial College London,Geotechnical Engineering,MSc,Civil Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/geotechnical-engineering/
+imperial-msc-adv-chem-eng,Imperial College London,Advanced Chemical Engineering,MSc,Chemical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-chemical-engineering/
+imperial-msc-process-systems-eng,Imperial College London,Process Systems Engineering,MSc,Chemical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/process-systems-engineering/
+imperial-msc-biomed-eng-medical,Imperial College London,Biomedical Engineering (Medical Engineering),MSc,Biomedical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/biomedical-engineering-medical/
+imperial-msc-biomed-eng-computational,Imperial College London,Biomedical Engineering (Computational),MSc,Biomedical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/biomedical-engineering-computational/
+imperial-msc-adv-materials,Imperial College London,Advanced Materials Science and Engineering,MSc,Materials Science,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/advanced-materials/
+imperial-msc-nanomaterials,Imperial College London,Nanomaterials,MSc,Materials Science,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/nanomaterials/
+imperial-msc-control-optimisation,Imperial College London,Control and Optimisation,MSc,Industrial Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/control-optimisation/
+imperial-msc-statistics,Imperial College London,Statistics,MSc,Statistics,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/statistics/
+imperial-msc-applied-maths,Imperial College London,Applied Mathematics,MSc,Mathematics,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/applied-mathematics/
+imperial-msc-pure-maths,Imperial College London,Pure Mathematics,MSc,Mathematics,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/pure-mathematics-msc/
+imperial-msc-physics,Imperial College London,Physics,MSc,Physics,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/physics/
+imperial-msc-qfff,Imperial College London,Quantum Fields and Fundamental Forces,MSc,Physics,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/2027/quantum-fields-fundamental-forces/
+imperial-msc-economics-strategy,Imperial College London,Economics and Strategy for Business,MSc,Economics,UK,London,https://www.imperial.ac.uk/business-school/study/masters/economics-strategy-business/
+imperial-msc-finance-accounting,Imperial College London,Finance and Accounting,MSc,Accounting,UK,London,https://www.imperial.ac.uk/business-school/study/masters/finance-accounting/
+imperial-msc-strategic-marketing,Imperial College London,Strategic Marketing,MSc,Marketing,UK,London,https://www.imperial.ac.uk/business-school/study/masters/strategic-marketing/
+imperial-msc-fintech,Imperial College London,Financial Technology,MSc,Information Systems,UK,London,https://www.imperial.ac.uk/business-school/study/masters/financial-technology/
+cambridge-mphil-mlmi,University of Cambridge,Machine Learning and Machine Intelligence,MPhil,Data Science,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmsl
+cambridge-mphil-dis,University of Cambridge,Data Intensive Science,MPhil,Data Science,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/pcphmpdis
+cambridge-mphil-eee,University of Cambridge,Electrical and Electronic Engineering,MPhil,Electrical Engineering,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpeee
+cambridge-mphil-energy-tech,University of Cambridge,Energy Technologies,MPhil,Mechanical Engineering,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpmet
+cambridge-mphil-esd,University of Cambridge,Engineering for Sustainable Development,MPhil,Civil Engineering,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpesd
+cambridge-mphil-adv-chem-eng,University of Cambridge,Advanced Chemical Engineering,MPhil,Chemical Engineering,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egcempace
+cambridge-mphil-chem-eng-biotech,University of Cambridge,Chemical Engineering and Biotechnology,MPhil,Chemical Engineering,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egcempceb
+cambridge-mphil-adv-materials-energy,University of Cambridge,Advanced Materials for the Energy Transition,MPhil,Materials Science,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/pcmmmpame
+cambridge-mphil-imm,University of Cambridge,"Industrial Systems, Manufacture, and Management",MPhil,Industrial Engineering,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/egegmpimm
+cambridge-mast-math-stats,University of Cambridge,Mathematics (Mathematical Statistics),MASt,Statistics,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmasmst
+cambridge-mast-math-applied,University of Cambridge,Mathematics (Applied Mathematics),MASt,Mathematics,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/maamasapm
+cambridge-mast-math-pure,University of Cambridge,Mathematics (Pure Mathematics),MASt,Mathematics,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/mapmaspmm
+cambridge-mast-math-theor-physics,University of Cambridge,Mathematics (Theoretical Physics),MASt,Physics,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/maamastph
+cambridge-mphil-finance-econ,University of Cambridge,Finance and Economics,MPhil,Finance,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/ececmpmfe
+cambridge-mphil-econ-data-science,University of Cambridge,Economics and Data Science,MPhil,Economics,UK,Cambridge,https://www.postgraduate.study.cam.ac.uk/courses/directory/ececmpeds
+eth-msc-data-science,ETH Zurich,MSc Data Science,MSc,Data Science,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/data-science.html
+eth-msc-eeit,ETH Zurich,MSc Electrical Engineering and Information Technology,MSc,Electrical Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/electrical-engineering-and-information-technology.html
+eth-msc-mech-eng,ETH Zurich,MSc Mechanical Engineering,MSc,Mechanical Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/mechanical-engineering.html
+eth-msc-robotics-sys-control,ETH Zurich,"MSc Robotics, Systems and Control",MSc,Mechanical Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/robotics-systems-and-control.html
+eth-msc-civil-eng,ETH Zurich,MSc Civil Engineering,MSc,Civil Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/architecture-and-civil-engineering/civil-engineering.html
+eth-msc-chem-bioeng,ETH Zurich,MSc Chemical and Bioengineering,MSc,Chemical Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/natural-sciences-and-mathematics/chemical-and-bioengineering.html
+eth-msc-process-eng,ETH Zurich,MSc Process Engineering,MSc,Chemical Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/process-engineering.html
+eth-msc-biomed-eng,ETH Zurich,MSc Biomedical Engineering,MSc,Biomedical Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/biomedical-engineering.html
+eth-msc-materials,ETH Zurich,MSc Materials Science and Engineering,MSc,Materials Science,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/engineering-sciences/materials-science.html
+eth-msc-mtec,ETH Zurich,"MSc Management, Technology, and Economics",MSc,Industrial Engineering,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/management-and-social-sciences/management-technology-and-economics.html
+eth-msc-statistics,ETH Zurich,MSc Statistics,MSc,Statistics,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/natural-sciences-and-mathematics/statistics.html
+eth-msc-math,ETH Zurich,MSc Mathematics / Applied Mathematics,MSc,Mathematics,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/natural-sciences-and-mathematics/mathematics-applied-mathematics.html
+eth-msc-physics,ETH Zurich,MSc Physics,MSc,Physics,Switzerland,Zurich,https://ethz.ch/en/studies/master/degree-programmes/natural-sciences-and-mathematics/physics.html
+stanford-ms-cme,Stanford University,MS in Computational and Mathematical Engineering,MS,Data Science,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/computational-and-mathematical-engineering/master-of-science
+stanford-ms-mech-eng,Stanford University,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/mechanical-engineering/master-of-science
+stanford-ms-cee,Stanford University,MS in Civil and Environmental Engineering,MS,Civil Engineering,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/civil-and-environmental-engineering/master-of-science
+stanford-ms-chem-eng,Stanford University,MS in Chemical Engineering,MS,Chemical Engineering,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/chemical-engineering/master-of-science
+stanford-ms-bioe,Stanford University,MS in Bioengineering,MS,Biomedical Engineering,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/bioengineering/master-of-science
+stanford-ms-matsci,Stanford University,MS in Materials Science and Engineering,MS,Materials Science,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/materials-science-and-engineering/master-of-science
+stanford-ms-mse,Stanford University,MS in Management Science and Engineering,MS,Industrial Engineering,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/management-science-and-engineering/master-of-science
+stanford-ms-stats,Stanford University,MS in Statistics,MS,Statistics,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/statistics/master-of-science
+stanford-ms-math,Stanford University,MS in Mathematics,MS,Mathematics,USA,Stanford,https://bulletin.stanford.edu/programs/graduate/mathematics/master-of-science
+#403-oxford-msc-stats,University of Oxford,MSc in Statistical Science,MSc,Statistics,UK,Oxford,https://www.ox.ac.uk/admissions/graduate/courses/msc-statistical-science
+#403-oxford-msc-social-data-science,University of Oxford,MSc in Social Data Science,MSc,Data Science,UK,Oxford,https://www.ox.ac.uk/admissions/graduate/courses/msc-social-data-science
+#403-oxford-msc-mmsc,University of Oxford,MSc in Mathematical Modelling and Scientific Computing,MSc,Mathematics,UK,Oxford,https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-modelling-and-scientific-computing
+#403-oxford-msc-math-theor-physics,University of Oxford,MSc in Mathematical and Theoretical Physics,MSc,Physics,UK,Oxford,https://www.ox.ac.uk/admissions/graduate/courses/msc-mathematical-and-theoretical-physics
+#403-oxford-mphil-econ,University of Oxford,MPhil in Economics,MPhil,Economics,UK,Oxford,https://www.ox.ac.uk/admissions/graduate/courses/mphil-economics
+harvard-sm-cse,Harvard University,SM in Computational Science and Engineering,SM,Data Science,USA,Cambridge,https://seas.harvard.edu/masters-computational-science-and-engineering
+mit-meng-cee,MIT,MEng in Civil and Environmental Engineering,MEng,Civil Engineering,USA,Cambridge,https://cee.mit.edu/education/graduate/graduate-degrees/
+mit-sm-cse,MIT,SM in Computational Science and Engineering,SM,Data Science,USA,Cambridge,https://catalog.mit.edu/interdisciplinary/graduate-programs/computational-science-engineering/
+caltech-ms-ee,California Institute of Technology,MS in Electrical Engineering,MS,Electrical Engineering,USA,Pasadena,https://www.ee.caltech.edu/academics/grad

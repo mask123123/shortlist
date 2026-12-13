@@ -1,0 +1,54 @@
+slug,school,program_name,degree,field,country,city,url
+lse-msc-stats,London School of Economics,MSc Statistics,MSc,Statistics,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-statistics
+lse-msc-acc-fin,London School of Economics,MSc Accounting and Finance,MSc,Accounting,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-accounting-and-finance
+lse-msc-acc-orgs,London School of Economics,"MSc Accounting, Organisations and Institutions",MSc,Accounting,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-accounting-organisations-and-institutions
+lse-msc-marketing,London School of Economics,MSc Marketing,MSc,Marketing,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-marketing
+lse-msc-ora,London School of Economics,MSc Operations Research and Analytics,MSc,Industrial Engineering,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-operations-research-and-analytics
+lse-msc-econometrics,London School of Economics,MSc Econometrics and Mathematical Economics,MSc,Economics,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-econometrics-and-mathematical-economics
+lse-msc-fin-pe,London School of Economics,MSc Finance and Private Equity,MSc,Finance,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-finance-and-private-equity
+lse-msc-asds,London School of Economics,MSc Applied Social Data Science,MSc,Data Science,UK,London,https://www.lse.ac.uk/study-at-lse/graduate/msc-applied-social-data-science
+birmingham-msc-cs,University of Birmingham,Computer Science MSc,MSc,Computer Science,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/computer-science-msc
+birmingham-msc-adv-cs,University of Birmingham,Advanced Computer Science MSc,MSc,Computer Science,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/advanced-computer-science-msc
+birmingham-msc-ds,University of Birmingham,Data Science MSc,MSc,Data Science,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/data-science-msc
+birmingham-msc-aiml,University of Birmingham,Artificial Intelligence and Machine Learning MSc,MSc,Data Science,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/computer-science-and-data-science-courses/artificial-intelligence-machine-learning-msc
+birmingham-msc-electronic-comp,University of Birmingham,Electronic and Computer Engineering MSc,MSc,Electrical Engineering,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/electronic-electrical-and-systems-engineering-courses/electronic-and-computer-engineering-msc
+birmingham-msc-adv-mech,University of Birmingham,Advanced Mechanical Engineering MSc,MSc,Mechanical Engineering,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/mechanical-engineering-courses/advanced-mechanical-engineering-msc
+birmingham-msc-civil,University of Birmingham,Civil Engineering MSc,MSc,Civil Engineering,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/civil-engineering-courses/civil-engineering-msc
+birmingham-msc-adv-chem,University of Birmingham,Advanced Chemical Engineering MSc,MSc,Chemical Engineering,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/chemical-engineering-courses/advanced-chemical-engineering-msc
+birmingham-msc-stats,University of Birmingham,Statistics MSc,MSc,Statistics,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/mathematics-courses/statistics-msc
+birmingham-msc-mathfin,University of Birmingham,Mathematical Finance MSc,MSc,Quantitative Finance,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/mathematics-courses/mathematical-finance-msc
+birmingham-msc-fineng,University of Birmingham,Financial Engineering MSc,MSc,Quantitative Finance,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/mathematics-courses/financial-engineering-msc
+birmingham-msc-investments,University of Birmingham,Investments MSc,MSc,Finance,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/investments-msc
+birmingham-msc-finmgmt,University of Birmingham,Financial Management MSc,MSc,Finance,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/financial-management-msc
+birmingham-msc-acc-fin,University of Birmingham,Accounting and Finance MSc,MSc,Accounting,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/accounting-and-finance-courses/accounting-and-finance-msc
+birmingham-msc-econ,University of Birmingham,Economics MSc,MSc,Economics,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/economics-msc
+birmingham-msc-management,University of Birmingham,Management MSc,MSc,Management,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/management-msc
+birmingham-msc-marketing,University of Birmingham,Marketing MSc,MSc,Marketing,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/marketing-courses/marketing-msc
+birmingham-msc-ba,University of Birmingham,Business Analytics MSc,MSc,Business Analytics,UK,Birmingham,https://www.birmingham.ac.uk/study/postgraduate/subjects/business-and-management-courses/business-analytics-msc
+auckland-mdatasci,The University of Auckland,Master of Data Science,MDataSci,Data Science,New Zealand,Auckland,https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-data-science-mdats.html
+auckland-mprofacctg,The University of Auckland,Master of Professional Accounting,MProfAcctg,Accounting,New Zealand,Auckland,https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-professional-accounting-mprofacctg.html
+auckland-mmktg,The University of Auckland,Master of Marketing,MMktg,Marketing,New Zealand,Auckland,https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-marketing-mmktg.html
+auckland-minfotech,The University of Auckland,Master of Information Technology,MInfoTech,Computer Science,New Zealand,Auckland,https://www.auckland.ac.nz/en/study/study-options/find-a-study-option/master-of-information-technology-minfotech.html
+brown-scm-cs,Brown University,Master of Science in Computer Science,ScM,Computer Science,USA,Providence,https://graduateprograms.brown.edu/graduate-program/computer-science-scm
+brown-scm-ece,Brown University,Master of Science in Electrical and Computer Engineering,ScM,Electrical Engineering,USA,Providence,https://graduateprograms.brown.edu/graduate-program/electrical-and-computer-engineering-scm
+brown-scm-bme,Brown University,Master of Science in Biomedical Engineering,ScM,Biomedical Engineering,USA,Providence,https://graduateprograms.brown.edu/graduate-program/biomedical-engineering-scm
+brown-scm-materials,Brown University,Master of Science in Materials Science and Engineering,ScM,Materials Science,USA,Providence,https://graduateprograms.brown.edu/graduate-program/materials-science-and-engineering-scm
+brown-scm-physics,Brown University,Master of Science in Physics,ScM,Physics,USA,Providence,https://graduateprograms.brown.edu/graduate-program/physics-scm
+brown-scm-appmath,Brown University,Master of Science in Applied Mathematics,ScM,Mathematics,USA,Providence,https://www.brown.edu/academics/applied-mathematics/graduate/masters
+brown-am-econ,Brown University,Master of Arts in Economics,AM,Economics,USA,Providence,https://www.brown.edu/academics/economics/graduate/masters
+warwick-msc-cs,University of Warwick,MSc Computer Science,MSc,Computer Science,UK,Coventry,https://warwick.ac.uk/study/postgraduate/courses/msc-computer-science/
+warwick-msc-stats,University of Warwick,MSc Statistics,MSc,Statistics,UK,Coventry,https://warwick.ac.uk/study/postgraduate/courses/msc-statistics/
+warwick-msc-maths,University of Warwick,MSc Mathematics,MSc,Mathematics,UK,Coventry,https://warwick.ac.uk/study/postgraduate/courses/msc-mathematics/
+warwick-msc-fintech,University of Warwick,MSc Financial Technology,MSc,Finance,UK,Coventry,https://warwick.ac.uk/study/postgraduate/courses/msc-financial-technology/
+kyoto-intl-ist,Kyoto University,Graduate School of Informatics International Program (Intelligence Science and Technology),MS,Computer Science,Japan,Kyoto,https://www.i.kyoto-u.ac.jp/en/education/intl_program/
+kyoto-intl-cce,Kyoto University,Graduate School of Informatics International Program (Communications and Computer Engineering),MS,Electrical Engineering,Japan,Kyoto,https://www.i.kyoto-u.ac.jp/en/education/intl_program/
+kaist-ms-cs,KAIST,MS in Computer Science (School of Computing),MS,Computer Science,South Korea,Daejeon,https://cs.kaist.ac.kr/
+kaist-ms-ee,KAIST,MS in Electrical Engineering,MS,Electrical Engineering,South Korea,Daejeon,https://ee.kaist.ac.kr/en/admission-02/
+#manual-kaist-ms-ai,KAIST,MS in Artificial Intelligence (Graduate School of AI),MS,Data Science,South Korea,Daejeon,https://gsai.kaist.ac.kr/
+kaist-ms-me,KAIST,MS in Mechanical Engineering,MS,Mechanical Engineering,South Korea,Daejeon,https://me.kaist.ac.kr/main/main.html
+kaist-ms-ise,KAIST,MS in Industrial and Systems Engineering,MS,Industrial Engineering,South Korea,Daejeon,https://ise.kaist.ac.kr/
+kaist-ms-cbe,KAIST,MS in Chemical and Biomolecular Engineering,MS,Chemical Engineering,South Korea,Daejeon,https://cbe.kaist.ac.kr/
+kaist-ms-mse,KAIST,MS in Materials Science and Engineering,MS,Materials Science,South Korea,Daejeon,https://mse.kaist.ac.kr/
+kaist-ms-physics,KAIST,MS in Physics,MS,Physics,South Korea,Daejeon,https://physics.kaist.ac.kr/
+#manual-kfupm-ms-cs,King Fahd University of Petroleum and Minerals,MS in Computer Science (thesis-based),MS,Computer Science,Saudi Arabia,Dhahran,https://ics.kfupm.edu.sa/academics/graduate-programs
+kfupm-ms-che,King Fahd University of Petroleum and Minerals,MS in Chemical Engineering,MS,Chemical Engineering,Saudi Arabia,Dhahran,https://che.kfupm.edu.sa/academic-programs/graduate-program

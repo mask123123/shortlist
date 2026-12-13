@@ -82,6 +82,12 @@ def test_extract_full_background():
     assert got["budget_usd"] == 80000 and got["intake"] == "Fall 2027"
 
 
+def test_new_fields_and_priority():
+    assert extract("想读土木工程，美国")["target_field"] == "Civil Engineering"
+    assert extract("operations research in Singapore")["target_field"] == "Industrial Engineering"
+    assert extract("金融数学 硕士")["target_field"] == "Quantitative Finance"  # not plain Mathematics
+
+
 def test_extract_gpa_scales():
     assert extract("GPA 88/100")["gpa"] == 3.52
     assert extract("my gpa is 3.9/4.3")["gpa"] == round(3.9 / 4.3 * 4, 2)

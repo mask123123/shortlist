@@ -1,0 +1,16 @@
+slug,school,program_name,degree,field,country,city,url
+stanford-msee,Stanford University,MS in Electrical Engineering,MS,Electrical Engineering,USA,Stanford,https://bulletin.stanford.edu/programs/EE-MS
+cmu-msece,Carnegie Mellon University,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Pittsburgh,https://www.ece.cmu.edu/academics/ms-ece/index.html
+#403-columbia-msee,Columbia University,MS in Electrical Engineering,MS,Electrical Engineering,USA,New York,https://www.ee.columbia.edu/about-ms-ee-program
+cornell-meng-ece,Cornell University,MEng in Electrical and Computer Engineering,MEng,Electrical Engineering,USA,Ithaca,https://www.duffield.cornell.edu/ece/meng/
+ucla-msece,UCLA,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Los Angeles,https://www.ee.ucla.edu/m-s-student-information/
+usc-msee,University of Southern California,MS in Electrical Engineering,MS,Electrical Engineering,USA,Los Angeles,https://minghsiehece.usc.edu/academics/masters/
+#403-umich-msece,University of Michigan,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Ann Arbor,https://ece.engin.umich.edu/academics/graduate/masters-programs/
+gatech-msece,Georgia Institute of Technology,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Atlanta,https://ece.gatech.edu/graduate/masters-degrees
+upenn-msee,University of Pennsylvania,MSE in Electrical Engineering,MSE,Electrical Engineering,USA,Philadelphia,https://www.ese.upenn.edu/masters/
+ucsd-msece,UC San Diego,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,San Diego,https://ece.ucsd.edu/graduate/ms-degree-requirements
+imperial-msc-eee,Imperial College London,MSc Communications and Signal Processing,MSc,Electrical Engineering,UK,London,https://www.imperial.ac.uk/study/courses/postgraduate-taught/communications-signal-processing/
+ucl-msc-eee,University College London,MSc Integrated Machine Learning Systems,MSc,Electrical Engineering,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/integrated-machine-learning-systems-msc
+edinburgh-msc-eee,University of Edinburgh,MSc Electronics,MSc,Electrical Engineering,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/669-electronics
+hkust-msc-eee,Hong Kong University of Science and Technology,MSc in Electronic Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-eleg
+toronto-meng-ece,University of Toronto,MEng in Electrical and Computer Engineering,MEng,Electrical Engineering,Canada,Toronto,https://www.ece.utoronto.ca/graduates/degree-programs/meng/

@@ -1,0 +1,79 @@
+slug,school,program_name,degree,field,country,city,url
+nu-ms-cs,Northwestern University,MS in Computer Science,MS,Computer Science,USA,Evanston,https://www.mccormick.northwestern.edu/computer-science/academics/graduate/
+nu-ms-ai,Northwestern University,MS in Artificial Intelligence,MS,Data Science,USA,Evanston,https://www.mccormick.northwestern.edu/artificial-intelligence/
+nu-ms-ece,Northwestern University,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Evanston,https://www.mccormick.northwestern.edu/electrical-computer/academics/graduate/
+nu-ms-mech-eng,Northwestern University,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Evanston,https://www.mccormick.northwestern.edu/mechanical/academics/graduate/
+nu-ms-civil-eng,Northwestern University,MS in Civil and Environmental Engineering,MS,Civil Engineering,USA,Evanston,https://www.mccormick.northwestern.edu/civil-environmental/academics/graduate/
+nu-ms-chem-eng,Northwestern University,MS in Chemical and Biological Engineering,MS,Chemical Engineering,USA,Evanston,https://www.mccormick.northwestern.edu/chemical-biological/academics/graduate/
+nu-ms-bme,Northwestern University,MS in Biomedical Engineering,MS,Biomedical Engineering,USA,Evanston,https://www.mccormick.northwestern.edu/biomedical/academics/graduate/
+nu-ms-matsci,Northwestern University,MS in Materials Science and Engineering,MS,Materials Science,USA,Evanston,https://www.mccormick.northwestern.edu/materials-science/academics/graduate/
+nu-msia,Northwestern University,MS in Analytics,MS,Business Analytics,USA,Evanston,https://www.mccormick.northwestern.edu/analytics/
+ubc-mm,University of British Columbia,Master of Management,MM,Management,Canada,Vancouver,https://www.sauder.ubc.ca/programs/masters-degrees/mm-home
+ubc-mban,University of British Columbia,Master of Business Analytics,MBAN,Business Analytics,Canada,Vancouver,https://www.sauder.ubc.ca/programs/masters-degrees/mban
+ubc-meng-ece,University of British Columbia,Master of Engineering in Electrical and Computer Engineering,MEng,Electrical Engineering,Canada,Vancouver,https://ece.ubc.ca/graduate/programs/master-engineering/
+ubc-meng-mech,University of British Columbia,Master of Engineering in Mechanical Engineering,MEng,Mechanical Engineering,Canada,Vancouver,https://mech.ubc.ca/graduate/prospective/programs/
+ubc-meng-civil,University of British Columbia,Master of Engineering in Civil Engineering,MEng,Civil Engineering,Canada,Vancouver,https://www.civil.ubc.ca/academic-programs/graduate-program/degrees/master-engineering-meng-0
+ubc-ma-econ,University of British Columbia,MA in Economics,MA,Economics,Canada,Vancouver,https://economics.ubc.ca/graduate/masters-program/
+tud-msc-cs,Delft University of Technology,MSc Computer Science,MSc,Computer Science,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/cs/msc-computer-science
+tud-msc-dsait,Delft University of Technology,MSc Data Science and Artificial Intelligence Technology,MSc,Data Science,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/dsait/msc-data-science-and-artificial-intelligence-technology
+tud-msc-ee,Delft University of Technology,MSc Electrical Engineering,MSc,Electrical Engineering,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/ee/msc-electrical-engineering
+tud-msc-mech-eng,Delft University of Technology,MSc Mechanical Engineering,MSc,Mechanical Engineering,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/me/msc-mechanical-engineering
+tud-msc-civil-eng,Delft University of Technology,MSc Civil Engineering,MSc,Civil Engineering,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/cie/msc-civil-engineering
+tud-msc-chem-eng,Delft University of Technology,MSc Chemical Engineering,MSc,Chemical Engineering,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/cheme/msc-chemical-engineering
+tud-msc-bme,Delft University of Technology,MSc Biomedical Engineering,MSc,Biomedical Engineering,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/bme/msc-biomedical-engineering
+tud-msc-matsci,Delft University of Technology,MSc Materials Science and Engineering,MSc,Materials Science,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/mse/msc-materials-science-engineering
+tud-msc-applied-math,Delft University of Technology,MSc Applied Mathematics,MSc,Mathematics,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/am/msc-applied-mathematics
+tud-msc-applied-physics,Delft University of Technology,MSc Applied Physics,MSc,Physics,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/ap/msc-applied-physics
+tud-msc-til,Delft University of Technology,"MSc Transport, Infrastructure and Logistics",MSc,Industrial Engineering,Netherlands,Delft,https://www.tudelft.nl/en/education/programmes/masters/til/msc-transport-infrastructure-and-logistics
+ucla-ms-cs,"University of California, Los Angeles",MS in Computer Science,MS,Computer Science,USA,Los Angeles,https://www.cs.ucla.edu/graduate/
+ucla-masds,"University of California, Los Angeles",Master of Applied Statistics and Data Science,MASDS,Data Science,USA,Los Angeles,https://grad.ucla.edu/programs/physical-sciences/statistics-and-data-science-department/statistics-master-of-applied-statistics-and-data-science/
+ucla-ms-mech-eng,"University of California, Los Angeles",MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Los Angeles,https://www.mae.ucla.edu/graduate-program/
+ucla-ms-civil-eng,"University of California, Los Angeles",MS in Civil Engineering,MS,Civil Engineering,USA,Los Angeles,https://www.cee.ucla.edu/graduate/
+ucla-ms-bioeng,"University of California, Los Angeles",MS in Bioengineering,MS,Biomedical Engineering,USA,Los Angeles,https://bioeng.ucla.edu/graduate/
+ucla-ms-matsci,"University of California, Los Angeles",MS in Materials Science and Engineering,MS,Materials Science,USA,Los Angeles,https://mse.ucla.edu/graduate/
+ucla-ms-stats,"University of California, Los Angeles",MS in Statistics,MS,Statistics,USA,Los Angeles,https://statistics.ucla.edu/index.php/academics/graduate/ms-program/
+ucla-mqe,"University of California, Los Angeles",Master of Quantitative Economics,MQE,Economics,USA,Los Angeles,https://master.econ.ucla.edu/
+#403-umich-ms-mech-eng,University of Michigan-Ann Arbor,MSE in Mechanical Engineering,MSE,Mechanical Engineering,USA,Ann Arbor,https://me.engin.umich.edu/academics/graduate/
+#403-umich-ms-ioe,University of Michigan-Ann Arbor,MS/MSE in Industrial and Operations Engineering,MS,Industrial Engineering,USA,Ann Arbor,https://ioe.engin.umich.edu/graduate/masters-programs/industrial-and-operations-engineering-masters/
+umich-msi,University of Michigan-Ann Arbor,Master of Science in Information (MSI),MSI,Information Systems,USA,Ann Arbor,https://www.si.umich.edu/programs/master-science-information
+ku-cems-mim,Korea University,CEMS Global Master in Management,MIM,Management,South Korea,Seoul,https://biz.korea.ac.kr/eng/mba/globalMIM/features
+polyu-msc-it,The Hong Kong Polytechnic University,MSc in Information Technology,MSc,Computer Science,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit
+polyu-msc-ai-bdc,The Hong Kong Polytechnic University,MSc in Artificial Intelligence and Big Data Computing,MSc,Data Science,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai
+polyu-msc-dsa,The Hong Kong Polytechnic University,MSc in Data Science and Analytics,MSc,Data Science,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm
+polyu-msc-eie,The Hong Kong Polytechnic University,MSc in Electronic and Information Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/46011-eie-eit
+polyu-msc-mqse,The Hong Kong Polytechnic University,MSc in Microelectronics and Quantum Systems Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/46013-mqs-mqt
+polyu-msc-mech-eng,The Hong Kong Polytechnic University,MSc in Mechanical Engineering,MSc,Mechanical Engineering,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/43100-me-met
+polyu-msc-civil-eng,The Hong Kong Polytechnic University,MSc in Civil Engineering,MSc,Civil Engineering,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/31077-cfm-cpm
+polyu-msc-bme,The Hong Kong Polytechnic University,MSc in Biomedical Engineering,MSc,Biomedical Engineering,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/47002-bmf-bmp
+polyu-msc-microelec-mat,The Hong Kong Polytechnic University,MSc in Microelectronics Technology and Materials,MSc,Materials Science,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/11044-mft
+polyu-msc-orra,The Hong Kong Polytechnic University,MSc in Operational Research and Risk Analysis,MSc,Industrial Engineering,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/63024-ofm-opm
+polyu-msc-math-ai,The Hong Kong Polytechnic University,MSc in Mathematics for Artificial Intelligence Technology,MSc,Mathematics,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/63031-afm-apm
+polyu-msc-fin-corp,The Hong Kong Polytechnic University,MSc in Finance (Corporate Finance),MSc,Finance,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/21050-fcf-cfp
+polyu-msc-fin-invest,The Hong Kong Polytechnic University,MSc in Finance (Investment Management),MSc,Finance,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/21050-fim-imp
+polyu-msc-ba,The Hong Kong Polytechnic University,MSc in Business Analytics,MSc,Business Analytics,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/23090-maf-map
+polyu-msc-econ,The Hong Kong Polytechnic University,MSc in Economics,MSc,Economics,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/21055-aem-dem
+polyu-msc-acct,The Hong Kong Polytechnic University,MSc in Accountancy,MSc,Accounting,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/21049-afm-apm
+polyu-msc-afa,The Hong Kong Polytechnic University,MSc in Accounting and Finance Analytics,MSc,Accounting,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/21052-fam-pam
+polyu-msc-iml,The Hong Kong Polytechnic University,MSc in International Management and Leadership,MSc,Management,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/23090-mlf-mlp
+polyu-msc-mkt,The Hong Kong Polytechnic University,MSc in Marketing Management,MSc,Marketing,Hong Kong,Hong Kong,https://www.polyu.edu.hk/study/pg/tpg/2027/23090-mkf-mkp
+#403-cityu-msc-cs,City University of Hong Kong,MSc Computer Science,MSc,Computer Science,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53
+#403-cityu-msc-ds,City University of Hong Kong,MSc Data Science,MSc,Data Science,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p70
+#403-cityu-msc-ai,City University of Hong Kong,MSc Artificial Intelligence,MSc,Data Science,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75
+#403-cityu-msc-eee,City University of Hong Kong,MSc Electrical and Electronic Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p54
+#403-cityu-msc-cie,City University of Hong Kong,MSc Computer and Information Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p59
+#403-cityu-msc-mech-eng,City University of Hong Kong,MSc Mechanical Engineering,MSc,Mechanical Engineering,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-mechanical-engineering/p66
+#403-cityu-msc-civil-infra,City University of Hong Kong,MSc Civil Infrastructure and Building Sustainability,MSc,Civil Engineering,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-architecture-and-civil-engineering/p60
+#403-cityu-msc-bme,City University of Hong Kong,MSc Biomedical Engineering,MSc,Biomedical Engineering,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-biomedicine/department-of-biomedical-engineering/p69
+#403-cityu-msc-matsci,City University of Hong Kong,MSc Materials Science and Engineering,MSc,Materials Science,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-materials-science-and-engineering/p58
+#403-cityu-msc-engmgmt,City University of Hong Kong,MSc Engineering Management,MSc,Industrial Engineering,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-systems-engineering/p56
+#403-cityu-msc-physics,City University of Hong Kong,MSc Physics with Data Modelling and Quantum Technologies,MSc,Physics,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-science/department-of-physics/p50
+#403-cityu-msc-finance,City University of Hong Kong,MSc Finance,MSc,Finance,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-economics-and-finance/p04
+#403-cityu-msc-bda,City University of Hong Kong,MSc Business and Data Analytics,MSc,Business Analytics,Hong Kong,Hong Kong,https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/college-of-business/p84
+#403-cityu-msc-econ,City University of Hong Kong,MSc Applied Economics,MSc,Economics,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-economics-and-finance/p13
+#403-cityu-ma-intacct,City University of Hong Kong,MA International Accounting,MA,Accounting,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-accountancy/p02
+#403-cityu-msc-pacg,City University of Hong Kong,MSc Professional Accounting and Corporate Governance,MSc,Accounting,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-accountancy/p10
+#403-cityu-msc-mgmt-innov,City University of Hong Kong,MSc Management and Innovation,MSc,Management,Hong Kong,Hong Kong,https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-management/p19
+#403-cityu-ma-gbm,City University of Hong Kong,MA Global Business Management,MA,Management,Hong Kong,Hong Kong,https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-management/p07
+#403-cityu-msc-marketing,City University of Hong Kong,MSc Marketing,MSc,Marketing,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-marketing/p18
+#403-cityu-msc-bis,City University of Hong Kong,MSc Business Information Systems (Financial and Intelligent Technology Stream),MSc,Information Systems,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p05b
+#403-cityu-msc-aib,City University of Hong Kong,MSc Artificial Intelligence in Business,MSc,Information Systems,Hong Kong,Hong Kong,https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p85

@@ -1,0 +1,87 @@
+slug,school,program_name,degree,field,country,city,url
+duke-mids,Duke University,Master in Interdisciplinary Data Science (MIDS),MS,Data Science,USA,Durham,https://datascience.duke.edu/
+duke-meng-ai,Duke University,MEng in AI for Product Innovation,MEng,Data Science,USA,Durham,https://masters.pratt.duke.edu/ai/
+duke-meng-ece,Duke University,MS/MEng in Electrical & Computer Engineering,MS/MEng,Electrical Engineering,USA,Durham,https://ece.duke.edu/admissions/masters/
+duke-ms-mems,Duke University,MS/MEng in Mechanical Engineering & Materials Science,MS/MEng,Mechanical Engineering,USA,Durham,https://mems.duke.edu/academics/masters/
+duke-meng-civil,Duke University,MS/MEng in Civil & Environmental Engineering,MS/MEng,Civil Engineering,USA,Durham,https://cee.duke.edu/admissions/masters/
+duke-ms-bme,Duke University,MS/MEng in Biomedical Engineering,MS/MEng,Biomedical Engineering,USA,Durham,https://bme.duke.edu/admissions/masters/
+duke-ms-mse,Duke University,MS in Materials Science & Engineering,MS,Materials Science,USA,Durham,https://dmi.duke.edu/degrees
+duke-meng-em,Duke University,MEng in Engineering Management,MEng,Industrial Engineering,USA,Durham,https://masters.pratt.duke.edu/management/
+duke-ms-stats,Duke University,MS in Statistical Science,MS,Statistics,USA,Durham,https://stat.duke.edu/ms
+duke-meng-fintech,Duke University,MEng in Financial Technology,MEng,Finance,USA,Durham,https://masters.pratt.duke.edu/fintech/
+lund-msc-econ,Lund University,Economics - Master's Programme (Two Years),MSc,Economics,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAECO
+lund-msc-fin,Lund University,Finance - Master's Programme (One Year),MSc,Finance,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAGFN
+lund-msc-acc-fin,Lund University,Accounting and Finance - Master's Programme (One Year),MSc,Accounting,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAGAF
+lund-msc-mgmt,Lund University,Management - Master's Programme (One Year),MSc,Management,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAGMA
+lund-msc-marketing,Lund University,International Marketing & Brand Management - Master's Programme,MSc,Marketing,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAGIB
+lund-msc-is,Lund University,Information Systems - Master's Programme (One Year),MSc,Information Systems,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAGSY
+lund-msc-dabe,Lund University,Data Analytics and Business Economics - Master's Programme,MSc,Business Analytics,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-EAGDA
+lund-msc-math,Lund University,Mathematics - Master Programme,MSc,Mathematics,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-NAMAT
+lund-msc-stats,Lund University,Mathematical Statistics - Master Programme,MSc,Statistics,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-NAMAS
+lund-msc-physics,Lund University,"Physics, General - Master Programme",MSc,Physics,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-NAFYK-ALLM
+lund-msc-ml,Lund University,"Machine Learning, Systems and Control - Master's Programme",MSc,Data Science,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-TAMSR
+lund-msc-compsci,Lund University,"Computational Science, Scientific Computing - Master Programme",MSc,Computer Science,Sweden,Lund,https://www.lunduniversity.lu.se/lubas/i-uoh-lu-NABER-BEMA
+utaustin-ms-ece,University of Texas at Austin,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Austin,https://www.ece.utexas.edu/academics/graduate
+utaustin-ms-me,University of Texas at Austin,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Austin,https://me.utexas.edu/academics/graduate
+utaustin-ms-che,University of Texas at Austin,MS in Chemical Engineering,MS,Chemical Engineering,USA,Austin,https://che.utexas.edu/academics/graduate-program/
+utaustin-ms-bme,University of Texas at Austin,MS in Biomedical Engineering,MS,Biomedical Engineering,USA,Austin,https://bme.utexas.edu/academics/graduate-program/
+utaustin-ms-orie,University of Texas at Austin,MS in Operations Research and Industrial Engineering,MS,Industrial Engineering,USA,Austin,https://orie.utexas.edu/academics/masters/
+utaustin-ma-math,University of Texas at Austin,MA in Mathematics,MA,Mathematics,USA,Austin,https://www.ma.utexas.edu/information-graduate-students
+utaustin-ma-physics,University of Texas at Austin,MA in Physics,MA,Physics,USA,Austin,https://www.ph.utexas.edu/prospective-graduate-students
+utaustin-ms-stats,University of Texas at Austin,MS in Statistics and Data Science,MS,Statistics,USA,Austin,https://stat.utexas.edu/academics
+utaustin-mpa,University of Texas at Austin,Master in Professional Accounting (MPA),MPA,Accounting,USA,Austin,https://www.mccombs.utexas.edu/graduate/specialized-masters/mpa/
+utaustin-ms-marketing,University of Texas at Austin,MS in Marketing,MS,Marketing,USA,Austin,https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-marketing/
+uiuc-ms-ece,University of Illinois Urbana-Champaign,MS in Electrical & Computer Engineering,MS,Electrical Engineering,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/engineering/electrical-computer-engineering-ms/
+uiuc-ms-me,University of Illinois Urbana-Champaign,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/engineering/mechanical-engineering-ms/
+uiuc-ms-civil,University of Illinois Urbana-Champaign,MS in Civil Engineering,MS,Civil Engineering,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/engineering/civil-engineering-ms/
+uiuc-ms-bioe,University of Illinois Urbana-Champaign,MS in Bioengineering,MS,Biomedical Engineering,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/engineering/bioengineering-ms/
+uiuc-ms-mse,University of Illinois Urbana-Champaign,MS in Materials Science & Engineering,MS,Materials Science,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/engineering/materials-science-engineering-ms/
+uiuc-ms-ie,University of Illinois Urbana-Champaign,MS in Industrial Engineering,MS,Industrial Engineering,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/engineering/industrial-engineering-ms/
+uiuc-ms-stats,University of Illinois Urbana-Champaign,MS in Statistics,MS,Statistics,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/las/statistics-ms/
+uiuc-ms-math,University of Illinois Urbana-Champaign,MS in Mathematics,MS,Mathematics,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/las/mathematics-ms/
+uiuc-ms-econ,University of Illinois Urbana-Champaign,MS in Economics,MS,Economics,USA,Urbana-Champaign,https://catalog.illinois.edu/graduate/las/economics-ms/
+uiuc-msa,University of Illinois Urbana-Champaign,MS in Accountancy,MS,Accounting,USA,Urbana-Champaign,https://giesbusiness.illinois.edu/academics/graduate/accountancy
+uiuc-msba,University of Illinois Urbana-Champaign,MS in Business Analytics,MS,Business Analytics,USA,Urbana-Champaign,https://giesbusiness.illinois.edu/academics/graduate/business-analytics
+uiuc-msm,University of Illinois Urbana-Champaign,MS in Management,MS,Management,USA,Urbana-Champaign,https://giesbusiness.illinois.edu/academics/graduate/management
+tcd-msc-cs,"Trinity College Dublin, The University of Dublin",MSc in Computer Science,MSc,Computer Science,Ireland,Dublin,https://www.tcd.ie/scss/courses/postgraduate/computer-science/
+tcd-msc-ds,"Trinity College Dublin, The University of Dublin",MSc in Computer Science (Data Science),MSc,Data Science,Ireland,Dublin,https://www.tcd.ie/scss/courses/postgraduate/computer-science/data-science/
+tcd-msc-eie,"Trinity College Dublin, The University of Dublin",MSc in Electronic Information Engineering,MSc,Electrical Engineering,Ireland,Dublin,https://www.tcd.ie/eleceng/teaching/postgraduate/electronic-information-engineering/
+tcd-msc-mech,"Trinity College Dublin, The University of Dublin",MSc in Mechanical Engineering,MSc,Mechanical Engineering,Ireland,Dublin,https://www.tcd.ie/mecheng/teaching/postgraduate/msc-in-mechanical-engineering/
+tcd-msc-civil,"Trinity College Dublin, The University of Dublin","MSc in Engineering (Civil, Structural & Environmental)",MSc,Civil Engineering,Ireland,Dublin,https://www.tcd.ie/civileng/programmes/postgraduate/msc-in-engineering/
+tcd-msc-bioeng,"Trinity College Dublin, The University of Dublin",MSc in Bioengineering,MSc,Biomedical Engineering,Ireland,Dublin,https://www.tcd.ie/biomedicalengineering/education/msc/
+tcd-msc-stats,"Trinity College Dublin, The University of Dublin",MSc in Statistics and Sustainability,MSc,Statistics,Ireland,Dublin,https://www.tcd.ie/scss/courses/postgraduate/statistics-and-sustainability/
+tcd-msc-econ,"Trinity College Dublin, The University of Dublin",MSc in Economics,MSc,Economics,Ireland,Dublin,https://www.tcd.ie/economics/programmes/postgraduate/msc-in-economics/
+tcd-msc-fin,"Trinity College Dublin, The University of Dublin",MSc in Finance,MSc,Finance,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-finance/
+tcd-msc-frm,"Trinity College Dublin, The University of Dublin",MSc in Financial Risk Management,MSc,Quantitative Finance,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-financial-risk-management/
+tcd-msc-acc,"Trinity College Dublin, The University of Dublin",MSc in Accounting and Analytics,MSc,Accounting,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-accounting-and-analytics-/
+tcd-msc-ba,"Trinity College Dublin, The University of Dublin",MSc in Business Analytics and AI for Management,MSc,Business Analytics,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-business-analytics-and-ai-for-management/
+tcd-msc-mgmt,"Trinity College Dublin, The University of Dublin",MSc in Management,MSc,Management,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-management/
+tcd-msc-marketing,"Trinity College Dublin, The University of Dublin",MSc in Marketing,MSc,Marketing,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-marketing/
+tcd-msc-opsscm,"Trinity College Dublin, The University of Dublin",MSc in Operations and Supply Chain Management,MSc,Industrial Engineering,Ireland,Dublin,https://www.tcd.ie/business/programmes/masters-programmes/msc-in-operations-and-supply-chain-management/
+sorbonne-msc-cs,Sorbonne University,"Master of Computer Science (Digital International Program, DIGIT)",Master,Computer Science,France,Paris,https://sciences.sorbonne-universite.fr/en/formation-sciences/masters/master-informatique/digit-program
+sorbonne-msc-hpc,Sorbonne University,Master in High Performance Computing (HPC),Master,Computer Science,France,Paris,https://sciences.sorbonne-universite.fr/en/masters-high-performance-computing-hpc
+sorbonne-m2-learning-algo,Sorbonne University,Master 2 Mathematics: Learning and Algorithms,Master,Mathematics,France,Paris,https://sciences.sorbonne-universite.fr/en/courses-taught-english/mathematics/m2-m2a
+sorbonne-m1-paris-physics,Sorbonne University,Master Paris Physics Master (M1),Master,Physics,France,Paris,https://sciences.sorbonne-universite.fr/en/courses-taught-english/physics/m1-ppm
+saclay-m1-ai,Université Paris-Saclay,M1 Artificial Intelligence,Master,Computer Science,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/masters-degree/computer-science/m1-artificial-intelligence
+saclay-m2-dkai,Université Paris-Saclay,"M2 Data, Knowledge and Hybrid Artificial Intelligence (DKAI)",Master,Data Science,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/formation/master/computer-science/m2-data-science
+saclay-m2-mathai,Université Paris-Saclay,M2 Mathematics and Artificial Intelligence,Master,Mathematics,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/masters-degree/mathematics-and-applications/m2-mathematics-and-artificial-intelligence
+saclay-m2-optim,Université Paris-Saclay,M2 Optimization,Master,Industrial Engineering,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/masters-degree/mathematics-and-applications/m2-optimization
+saclay-m2-qf,Université Paris-Saclay,M2 Quantitative Finance,Master,Quantitative Finance,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/masters-degree/mathematics-and-applications/m2-quantitative-finance
+saclay-m2-econ,Université Paris-Saclay,M2 Economics,Master,Economics,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/masters-degree/economics/m2-economics
+saclay-m1-econ,Université Paris-Saclay,M1 Economics,Master,Economics,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/masters-degree/economics/m1-economics
+saclay-ee,Université Paris-Saclay,Master Electrical Engineering (International track),Master,Electrical Engineering,France,Gif-sur-Yvette,http://www.universite-paris-saclay.fr/en/education/master/electrical-engineering
+saclay-m1-physics,Université Paris-Saclay,M1 Physique et Applications (General Physics),Master,Physics,France,Gif-sur-Yvette,https://www.universite-paris-saclay.fr/en/education/master/physique-fondamentale-et-applications/m1-physique-et-applications
+uwa-mit,The University of Western Australia,Master of Information Technology,MIT,Computer Science,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-information-technology
+uwa-mds,The University of Western Australia,Master of Data Science,MDS,Data Science,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-data-science
+uwa-mpe-mech,The University of Western Australia,Master of Professional Engineering (Mechanical),MPE,Mechanical Engineering,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-professional-engineering
+uwa-mpe-civil,The University of Western Australia,Master of Professional Engineering (Civil),MPE,Civil Engineering,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-professional-engineering
+uwa-mpe-elec,The University of Western Australia,Master of Professional Engineering (Electrical & Electronic),MPE,Electrical Engineering,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-professional-engineering
+uwa-mstats,The University of Western Australia,Master of Statistics,MStat,Statistics,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-statistics
+uwa-mphys,The University of Western Australia,Master of Physics,MPhys,Physics,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-physics
+uwa-mappfin,The University of Western Australia,Master of Applied Finance,MAppFin,Finance,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-applied-finance
+uwa-mecon,The University of Western Australia,Master of Economics,MEcon,Economics,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-economics
+uwa-mpa,The University of Western Australia,Master of Professional Accounting,MPA,Accounting,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-professional-accounting
+uwa-mba-analytics,The University of Western Australia,Master of Business Analytics,MBAn,Business Analytics,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-business-analytics
+uwa-mmgmt,The University of Western Australia,Master of Management,MMgmt,Management,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-management
+uwa-mmkt,The University of Western Australia,Master of Marketing,MMkt,Marketing,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-marketing
+uwa-mbilm,The University of Western Australia,Master of Business Information and Logistics Management,MBILM,Information Systems,Australia,Perth,https://www.uwa.edu.au/study/courses/master-of-business-information-and-logistics-management

@@ -33,7 +33,12 @@ All inference goes to `https://api.tokenfactory.nebius.com/v1` through the OpenA
 | Loop | Model | Why | Measured |
 |---|---|---|---|
 | Every iMessage reply (hot path) | `openai/gpt-oss-120b` | One JSON call reads the student's profile and intent; speed is the UX | ~1.0–1.3 s per call, ~220–300 tok/s |
-| Building the catalog from official program pages (batch) | `Qwen/Qwen3-30B-A3B-Instruct-2507` | Accurate structured extraction of deadlines, tuition, requirements | 35 pages, avg 5.2 s, 74 tok/s |
+| Building the first catalog (80 programs) from official program pages (batch) | `Qwen/Qwen3-30B-A3B-Instruct-2507` | Accurate structured extraction of deadlines, tuition, requirements | 35 pages, avg 5.2 s, 74 tok/s |
+
+The catalog is offline data, not part of the reply loop. The QS-top-100 expansion (Dec 13) was extracted offline by
+Claude agents from the same saved official-page text, with the same prompt and the same validation (`ingest prepare` /
+`assemble`, below). About 120 programs on sites that block bots were entered by hand from the official pages.
+Every student-facing reply still runs on Nebius `gpt-oss-120b`.
 
 Live proof, all from real calls (nothing hardcoded):
 
@@ -86,6 +91,11 @@ uv run python -m advisor.ingest check data/lists/data_science.csv     # do the U
 uv run python -m advisor.ingest extract data/lists/data_science.csv   # LLM -> data/seed_data_science.json
 python3 data/load_seed.py                                              # rebuild programs.db
 ```
+
+Offline alternative with no LLM API calls: `ingest prepare <list>` saves each program's page text to
+`var/extract/<list>/<slug>.txt`; an extractor (a person or an agent following `var/extract/PROMPT.txt`) writes
+`<slug>.json` next to it; `ingest assemble <list>` validates those answers exactly like `extract` and writes the seed.
+Hand-verified entries live in `data/seed_manual.json`, which is loaded last so it wins.
 
 The extractor reads the official page plus up to 3 same-site pages (admissions, tuition, deadlines), keeps only
 lines about dates, costs, tests and stats (~3k characters a page), and makes one LLM call per program. Values are
