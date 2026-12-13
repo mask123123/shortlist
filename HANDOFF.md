@@ -35,7 +35,7 @@ The submit page says "Not yet. Feedback first." Status now:
 | Requirement | Status |
 |---|---|
 | 2 qualifying reviews **given** by us (≥45 s testing + ≥80 chars) | **2/2 done** |
-| 2 reviews **received** from other builders | **0/2** |
+| 2 reviews **received** from other builders | **1/2** |
 | 1 **linked change**: ship a version that fixes something a reviewer said, and press "Link to feedback" on that update | **0/1** |
 | Submission form: "What it does" ✅, "Live link" ✅, **"What Feedback taught you" (≥40 chars)**: empty | |
 | Optional: 60-second video, traction | not done |
@@ -290,8 +290,8 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
   program's page are dropped. Catalog: 80 → 974 programs.
 - Merged as PR #1 (`eff6192`), deployed; live `/api/health` shows `"programs": 974` and 20 fields.
 - **Site update v4 posted:** 80 → 974 programs in 20 fields, course lists, home-student fees dropped.
-- Note: on Dec 13 the project page shows the feedback gate as **0/2 given** again (it says "Weekly Submit"),
-  so the counter seems to reset each week. Give 2 more reviews this week.
+- First review received (@danvers, on v4): "Yes, smooth" / "it need more work but it is good in general" /
+  loved "the global design and color palette". Feedback gate now: given 2/2, received 1/2, linked 0/1.
 
 ---
 
