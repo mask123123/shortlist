@@ -288,6 +288,10 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
   validation as `extract`); no Nebius spend. The reply loop still runs on Nebius gpt-oss-120b.
 - New validation: home/domestic-only fees and deadlines are dropped; course lists taken from another
   program's page are dropped. Catalog: 80 → 974 programs.
+- Merged as PR #1 (`eff6192`), deployed; live `/api/health` shows `"programs": 974` and 20 fields.
+- **Site update v4 posted:** 80 → 974 programs in 20 fields, course lists, home-student fees dropped.
+- Note: on Dec 13 the project page shows the feedback gate as **0/2 given** again (it says "Weekly Submit"),
+  so the counter seems to reset each week. Give 2 more reviews this week.
 
 ---
 
@@ -297,7 +301,9 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
    "What Feedback taught you". This unblocks submission.
 2. **Daily reminders cron:** `POST /api/jobs/reminders` with `Authorization: Bearer $JOBS_TOKEN` once a day (Railway
    cron service or any external scheduler). Without it, REMIND never sends.
-3. **More fields:** Business Analytics, Finance (MSF), Electrical Engineering, Management (MiM), Economics.
+3. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
+   it yet. Add a short course list to program details (`brain.format_program`).
+   Small bug seen while testing: "I want to study in the US" is parsed as undergrad_major "In The Us".
    Each is a CSV + extract + review. Ship one version per field.
 4. Fix the 14 outdated program URLs (find the current official pages).
 5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
