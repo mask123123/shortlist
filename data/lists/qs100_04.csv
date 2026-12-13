@@ -1,0 +1,70 @@
+slug,school,program_name,degree,field,country,city,url
+sydney-mcs,The University of Sydney,Master of Computer Science,Master,Computer Science,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-information-technology.html
+sydney-mds,The University of Sydney,Master of Data Science,Master,Data Science,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-data-science.html
+sydney-mpe-electrical,The University of Sydney,Master of Professional Engineering (Electrical),Master,Electrical Engineering,Australia,Sydney,https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/engineering-mpe.html
+sydney-mpe-mechanical,The University of Sydney,Master of Professional Engineering (Mechanical),Master,Mechanical Engineering,Australia,Sydney,https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/engineering-mpe.html
+sydney-mpe-civil,The University of Sydney,Master of Professional Engineering (Civil),Master,Civil Engineering,Australia,Sydney,https://www.sydney.edu.au/handbooks/2027/engineering/postgraduate/coursework/engineering-mpe.html
+sydney-meconomics,The University of Sydney,Master of Economics,Master,Economics,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-economics.html
+sydney-mpab,The University of Sydney,Master of Professional Accounting and Business Performance,Master,Accounting,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-professional-accounting.html
+sydney-mmgmt,The University of Sydney,Master of Management,Master,Management,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-management.html
+sydney-mcomm,The University of Sydney,Master of Commerce,Master,Finance,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-commerce.html
+sydney-mlscm,The University of Sydney,Master of Logistics and Supply Chain Management,Master,Industrial Engineering,Australia,Sydney,https://www.sydney.edu.au/courses/courses/pc/master-of-logistics-and-supply-chain-management.html
+anu-mcomp,Australian National University,Master of Computing,Master,Computer Science,Australia,Canberra,https://systems.anu.edu.au/study/postgraduate-programs/master-computing
+anu-mmlcv,Australian National University,Master of Machine Learning and Computer Vision,Master,Data Science,Australia,Canberra,https://systems.anu.edu.au/study/postgraduate-programs/master-machine-learning-and-computer-vision
+anu-madan,Australian National University,Master of Applied Data Analytics,Master,Data Science,Australia,Canberra,https://programsandcourses.anu.edu.au/program/madan
+anu-meng-ee,Australian National University,Master of Engineering (Electrical Engineering),Master,Electrical Engineering,Australia,Canberra,https://systems.anu.edu.au/study/postgraduate-programs/master-engineering-electrical-engineering
+anu-mmathsci,Australian National University,Master of Mathematical Sciences (Advanced),Master,Mathematics,Australia,Canberra,https://systems.anu.edu.au/study/postgraduate-programs/master-mathematical-sciences-advanced
+anu-mstat,Australian National University,Master of Statistics,Master,Statistics,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-statistics
+anu-mecon,Australian National University,Master of Economics,Master,Economics,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-economics
+anu-mfin,Australian National University,Master of Finance,Master,Finance,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-finance
+anu-macct,Australian National University,Master of Accounting,Master,Accounting,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-accounting
+anu-mbis,Australian National University,Master of Business Information Systems,Master,Information Systems,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-business-information-systems
+anu-mmgmt,Australian National University,Master of Management,Master,Management,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-management
+anu-mmktg,Australian National University,Master of Marketing Management,Master,Marketing,Australia,Canberra,https://cbe.anu.edu.au/study/postgraduate-programs/master-marketing-management
+mcgill-mma,McGill University,Master of Management in Analytics,MMA,Business Analytics,Canada,Montreal,https://www.mcgill.ca/desautels/programs/mma
+mcgill-mmf,McGill University,Master of Management in Finance,MMF,Finance,Canada,Montreal,https://www.mcgill.ca/desautels/programs/mmf
+mcgill-msc-cs,McGill University,Computer Science (M.Sc.),MSc,Computer Science,Canada,Montreal,https://www.mcgill.ca/gradapplicants/program/computer-science-msc
+mcgill-ma-econ,McGill University,Economics (M.A.),MA,Economics,Canada,Montreal,https://www.mcgill.ca/gradapplicants/program/economics-ma
+#manual-monash-mit,Monash University,Master of Information Technology,Master,Computer Science,Australia,Melbourne,https://handbook.monash.edu/current/courses/C6001
+#manual-monash-mai,Monash University,Master of Artificial Intelligence,Master,Computer Science,Australia,Melbourne,https://handbook.monash.edu/current/courses/C6007
+#manual-monash-mds,Monash University,Master of Data Science,Master,Data Science,Australia,Melbourne,https://handbook.monash.edu/current/courses/C6004
+#manual-monash-mba-analytics,Monash University,Master of Business Analytics,Master,Business Analytics,Australia,Melbourne,https://handbook.monash.edu/current/courses/B6022
+#manual-monash-mpa,Monash University,Master of Professional Accounting,Master,Accounting,Australia,Melbourne,https://handbook.monash.edu/current/courses/B6011
+#manual-monash-mbf,Monash University,Master of Banking and Finance,Master,Finance,Australia,Melbourne,https://handbook.monash.edu/current/courses/B6004
+toronto-meng-mech,University of Toronto,MEng in Mechanical Engineering,MEng,Mechanical Engineering,Canada,Toronto,https://www.mie.utoronto.ca/programs/graduate/master-of-engineering/
+toronto-meng-indus,University of Toronto,MEng in Industrial Engineering,MEng,Industrial Engineering,Canada,Toronto,https://www.mie.utoronto.ca/programs/graduate/master-of-engineering/
+toronto-meng-chem,University of Toronto,MEng in Chemical Engineering,MEng,Chemical Engineering,Canada,Toronto,https://chem-eng.utoronto.ca/graduate-studies/programs-degrees/professional-degree-master-of-engineering-meng/
+toronto-meng-bme,University of Toronto,MEng in Biomedical Engineering,MEng,Biomedical Engineering,Canada,Toronto,https://www.sgs.utoronto.ca/programs/biomedical-engineering/
+toronto-meng-mse,University of Toronto,MEng in Materials Science and Engineering,MEng,Materials Science,Canada,Toronto,https://www.sgs.utoronto.ca/programs/materials-science-and-engineering/
+#manual-toronto-mfi,University of Toronto,Master of Financial Insurance,MFI,Quantitative Finance,Canada,Toronto,https://mfi.utoronto.ca/
+toronto-mma,University of Toronto,Master of Management Analytics,MMA,Business Analytics,Canada,Toronto,https://www.rotman.utoronto.ca/programs/specialized-programs/master-of-management-analytics/
+toronto-mi,University of Toronto,Master of Information,MI,Information Systems,Canada,Toronto,https://ischool.utoronto.ca/programs/master-of-information/
+hkust-msc-it,The Hong Kong University of Science and Technology,MSc in Information Technology,MSc,Computer Science,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it
+hkust-msc-bdt,The Hong Kong University of Science and Technology,MSc in Big Data Technology,MSc,Data Science,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-bdt
+hkust-msc-ai,The Hong Kong University of Science and Technology,MSc in Artificial Intelligence,MSc,Data Science,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai
+hkust-msc-mech,The Hong Kong University of Science and Technology,MSc in Mechanical Engineering,MSc,Mechanical Engineering,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-mech
+hkust-msc-cee,The Hong Kong University of Science and Technology,MSc in Chemical and Energy Engineering,MSc,Chemical Engineering,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-cee
+hkust-msc-mate,The Hong Kong University of Science and Technology,MSc in Materials Engineering,MSc,Materials Science,Hong Kong,Hong Kong,https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-mate
+hkust-msc-ism,The Hong Kong University of Science and Technology,MSc in Information Systems Management,MSc,Information Systems,Hong Kong,Hong Kong,https://mscism.hkust.edu.hk/
+hkust-msc-mark,The Hong Kong University of Science and Technology,MSc in Marketing,MSc,Marketing,Hong Kong,Hong Kong,https://mscmark.hkust.edu.hk/
+psl-m-ai-society,Université PSL,Master in Artificial Intelligence and Society,Master,Data Science,France,Paris,https://www.psl.eu/en/training/choose-your-training/master/artificial-intelligence-and-society/
+psl-m-cs,Université PSL,Master in Computer Science,Master,Computer Science,France,Paris,https://www.psl.eu/en/training/choose-your-training/master/computer-science/
+psl-m-math,Université PSL,Master in Mathematics and Applications,Master,Mathematics,France,Paris,https://psl.eu/en/education/master-s-degree-mathematics-and-applications
+psl-m-physics,Université PSL,Master in Physics,Master,Physics,France,Paris,https://www.psl.eu/en/training/choose-your-training/masters-degree/physics/
+psl-m-materials,Université PSL,Master in Materials Science and Engineering,Master,Materials Science,France,Paris,https://www.psl.eu/en/training/choose-your-training/masters-degree/materials-science-and-engineering/
+psl-m-bme,Université PSL,Master in Biomedical Engineering (ST4Health),Master,Biomedical Engineering,France,Paris,https://www.psl.eu/en/training/choose-your-training/master/biomedical-engineering-st4health/
+psl-m-quant-econ,Université PSL,Master in Quantitative Economics,Master,Economics,France,Paris,https://psl.eu/en/education/masters-degree-quantitative-economics
+psl-m-finance,Université PSL,Master in Finance (Dauphine - PSL),Master,Finance,France,Paris,https://dauphine.psl.eu/en/training/masters-degrees/finance
+edinburgh-msc-ai,The University of Edinburgh,MSc Artificial Intelligence,MSc,Computer Science,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/107-artificial-intelligence
+edinburgh-msc-stats-ds,The University of Edinburgh,MSc Statistics with Data Science,MSc,Statistics,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/916-statistics-with-data-science
+edinburgh-msc-sor,The University of Edinburgh,MSc Statistics and Operational Research,MSc,Industrial Engineering,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/660-statistics-and-operational-research
+edinburgh-msc-cam,The University of Edinburgh,MSc Computational Applied Mathematics,MSc,Mathematics,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/935-computational-applied-mathematics
+edinburgh-msc-theo-phys,The University of Edinburgh,MSc Theoretical Physics,MSc,Physics,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/818-theoretical-physics
+edinburgh-msc-chem-eng,The University of Edinburgh,MSc Advanced Chemical Engineering,MSc,Chemical Engineering,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/913-advanced-chemical-engineering
+edinburgh-msc-bme,The University of Edinburgh,MSc Biomedical Engineering,MSc,Biomedical Engineering,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/1135-biomedical-engineering
+edinburgh-msc-power,The University of Edinburgh,MSc Electrical Power Engineering,MSc,Electrical Engineering,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/937-electrical-power-engineering
+edinburgh-msc-ba,The University of Edinburgh,MSc Business Analytics,MSc,Business Analytics,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/929-business-analytics
+edinburgh-msc-finance,The University of Edinburgh,MSc Finance and Investment,MSc,Finance,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/1128-finance-and-investment
+edinburgh-msc-accounting,The University of Edinburgh,MSc Accounting and Financial Management,MSc,Accounting,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/1126-accounting-and-financial-management
+edinburgh-msc-marketing,The University of Edinburgh,MSc Marketing,MSc,Marketing,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/638-marketing
+edinburgh-msc-mgmt,The University of Edinburgh,MSc Management,MSc,Management,UK,Edinburgh,https://study.ed.ac.uk/programmes/postgraduate-taught/277-management

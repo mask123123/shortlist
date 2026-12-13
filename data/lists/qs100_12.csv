@@ -1,0 +1,66 @@
+slug,school,program_name,degree,field,country,city,url
+nottingham-msc-adv-cs-ai,University of Nottingham,Advanced Computer Science (Artificial Intelligence),MSc,Computer Science,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/advanced-computer-science-artificial-intelligence-msc.html
+nottingham-msc-data-science,University of Nottingham,Data Science,MSc,Data Science,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/data-science-msc.html
+nottingham-msc-eee,University of Nottingham,Electrical and Electronic Engineering,MSc,Electrical Engineering,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/electrical-and-electronic-engineering-msc.html
+nottingham-msc-mech-eng,University of Nottingham,Mechanical Engineering,MSc,Mechanical Engineering,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/mechanical-engineering-msc.html
+nottingham-msc-civil-eng,University of Nottingham,Advanced Civil Engineering,MSc,Civil Engineering,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/advanced-civil-engineering-msc.html
+nottingham-msc-chem-eng,University of Nottingham,Advanced Chemical Engineering,MSc,Chemical Engineering,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/advanced-chemical-engineering-msc.html
+nottingham-msc-bioengineering,University of Nottingham,Bioengineering,MSc,Biomedical Engineering,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/bioengineering-msc.html
+nottingham-msc-adv-materials,University of Nottingham,Advanced Materials,MSc,Materials Science,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/advanced-materials-msc.html
+nottingham-msc-supply-chain-ops,University of Nottingham,Supply Chain and Operations Management,MSc,Industrial Engineering,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/supply-chain-and-operations-management-msc.html
+nottingham-msc-statistics,University of Nottingham,Statistics,MSc,Statistics,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/statistics-msc.html
+nottingham-msc-quantum-science,University of Nottingham,Quantum Science and Technology,MSc,Physics,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/quantum-science-and-technology-msc.html
+nottingham-msc-finance-investment,University of Nottingham,Finance and Investment,MSc,Finance,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/finance-and-investment-msc.html
+nottingham-msc-banking-finance,University of Nottingham,Banking and Finance,MSc,Finance,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/banking-and-finance-msc.html
+nottingham-msc-business-analytics-ai,University of Nottingham,Business Analytics and AI,MSc,Business Analytics,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/business-analytics-and-ai-msc.html
+nottingham-msc-economics,University of Nottingham,Economics,MSc,Economics,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/economics-msc.html
+nottingham-msc-accounting-finance,University of Nottingham,Accounting and Finance,MSc,Accounting,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/accounting-and-finance-msc.html
+nottingham-msc-management,University of Nottingham,Management,MSc,Management,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/management-msc.html
+nottingham-msc-marketing,University of Nottingham,Marketing,MSc,Marketing,UK,Nottingham,https://www.nottingham.ac.uk/study/postgraduate-taught/courses/2027/marketing-msc.html
+uzh-msc-informatics,University of Zurich,Informatics,MSc,Computer Science,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/it/informatics.html
+uzh-msc-software-systems,University of Zurich,Software Systems,MSc,Computer Science,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/it/sosy.html
+uzh-msc-data-science,University of Zurich,Data Science,MSc,Data Science,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/it/ds.html
+uzh-msc-artificial-intelligence,University of Zurich,Artificial Intelligence,MSc,Data Science,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/it/ai.html
+uzh-msc-information-systems,University of Zurich,Information Systems,MSc,Information Systems,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/it/is.html
+uzh-msc-mathematics,University of Zurich,Mathematics,MSc,Mathematics,Switzerland,Zurich,https://www.math.uzh.ch/en/studium/master
+uzh-msc-physics,University of Zurich,Physics,MSc,Physics,Switzerland,Zurich,https://www.physik.uzh.ch/en/study/Study-Degree-Programmes/Master.html
+uzh-msc-economics,University of Zurich,Economics,MSc,Economics,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/oec/econ.html
+uzh-msc-finance,University of Zurich,Finance,MSc,Finance,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/oec/finance.html
+uzh-msc-business-analytics,University of Zurich,Business Analytics,MSc,Business Analytics,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/oec/business/business-analytics.html
+uzh-msc-accounting-finance,University of Zurich,Accounting and Finance,MSc,Accounting,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/oec/business/accounting-finance.html
+uzh-msc-marketing,University of Zurich,Marketing,MSc,Marketing,Switzerland,Zurich,https://www.oec.uzh.ch/en/academic-programs/master/oec/business/marketing.html
+#403-ualberta-msc-cs-multimedia,University of Alberta,Computing Science (Multimedia specialization),MSc,Computer Science,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-science-in-computing-science-with-a-specialization-in-multimedia-computing-science.html
+#403-ualberta-meng-ece,University of Alberta,Electrical and Computer Engineering,MEng,Electrical Engineering,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-engineering-electrical-and-computer-engineering.html
+#403-ualberta-meng-mech-eng,University of Alberta,Mechanical Engineering,MEng,Mechanical Engineering,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-engineering-mechanical-engineering.html
+#403-ualberta-meng-civil-env-eng,University of Alberta,Civil and Environmental Engineering,MEng,Civil Engineering,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html
+#403-ualberta-meng-chem-materials-eng,University of Alberta,Chemical and Materials Engineering,MEng,Chemical Engineering,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-engineering-chemical-and-materials-engineering.html
+#403-ualberta-ma-economics,University of Alberta,Economics,MA,Economics,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-arts-economics.html
+#403-ualberta-ma-economics-finance,University of Alberta,Economics and Finance specialization,MA,Economics,Canada,Edmonton,https://www.ualberta.ca/en/graduate-programs/master-of-arts-with-a-specialization-in-economics-and-finance-economics.html
+fub-msc-computational-sciences,Freie Universität Berlin,Computational Sciences,MSc,Computer Science,Germany,Berlin,https://www.fu-berlin.de/en/studium/studienangebot/master/computational_sciences/index.html
+fub-msc-data-science,Freie Universität Berlin,Data Science,MSc,Data Science,Germany,Berlin,https://www.fu-berlin.de/en/studium/studienangebot/master/data-science/index.html
+fub-msc-mathematics,Freie Universität Berlin,Mathematics,MSc,Mathematics,Germany,Berlin,https://www.fu-berlin.de/en/studium/studienangebot/master/mathematik/index.html
+fub-msc-physics,Freie Universität Berlin,Physics,MSc,Physics,Germany,Berlin,https://www.fu-berlin.de/en/studium/studienangebot/master/physics/index.html
+fub-msc-economic-systems,Freie Universität Berlin,Economic Systems,MSc,Economics,Germany,Berlin,https://www.fu-berlin.de/en/studium/studienangebot/master/economic_systems/index.html
+osaka-ma-sustainable-economy,The University of Osaka,Economics (Sustainable Economy Program),MA,Economics,Japan,Osaka,https://www.econ.osaka-u.ac.jp/en/en-graduate/en-g-courses/
+purdue-ms-cs,Purdue University,Computer Science,MS,Computer Science,USA,West Lafayette,https://www.cs.purdue.edu/graduate/index.html
+purdue-ms-ece,Purdue University,Electrical and Computer Engineering,MS,Electrical Engineering,USA,West Lafayette,https://engineering.purdue.edu/ECE/Academics/Graduates/MASTERS
+purdue-ms-me,Purdue University,Mechanical Engineering,MS,Mechanical Engineering,USA,West Lafayette,https://engineering.purdue.edu/ME/Academics/Graduate/
+purdue-ms-ce,Purdue University,Civil Engineering,MS,Civil Engineering,USA,West Lafayette,https://engineering.purdue.edu/CE/Academics/Graduate
+purdue-ms-che,Purdue University,Chemical Engineering,MS,Chemical Engineering,USA,West Lafayette,https://engineering.purdue.edu/ChE/academics/graduate
+purdue-ms-bme,Purdue University,Biomedical Engineering,MS,Biomedical Engineering,USA,West Lafayette,https://engineering.purdue.edu/BME/Academics/Graduate
+purdue-ms-mse,Purdue University,Materials Engineering,MS,Materials Science,USA,West Lafayette,https://engineering.purdue.edu/MSE/academics/graduate
+purdue-ms-ie,Purdue University,Industrial Engineering,MS,Industrial Engineering,USA,West Lafayette,https://engineering.purdue.edu/IE/academics/graduate
+purdue-ms-statistics,Purdue University,Statistics,MS,Statistics,USA,West Lafayette,https://www.stat.purdue.edu/academic_programs/graduate/index.html
+purdue-ms-finance,Purdue University,Finance,MS,Finance,USA,West Lafayette,https://krannert.purdue.edu/masters/ms-finance/
+purdue-ms-baim,Purdue University,Business Analytics and Information Management,MS,Business Analytics,USA,West Lafayette,https://business.purdue.edu/masters/programs/ms-business-analytics-and-information-management/
+purdue-ms-accounting,Purdue University,Accounting,MS,Accounting,USA,West Lafayette,https://krannert.purdue.edu/masters/ms-accounting/
+purdue-ms-marketing,Purdue University,Marketing,MS,Marketing,USA,West Lafayette,https://business.purdue.edu/masters/programs/ms-marketing/
+#manual-ucd-msc-cs-conversion,University College Dublin,Computer Science (Conversion),MSc,Computer Science,Ireland,Dublin,https://www.ucd.ie/courses/t195
+#manual-ucd-msc-data-computational-science,University College Dublin,Data & Computational Science,MSc,Data Science,Ireland,Dublin,https://www.ucd.ie/courses/t306
+#manual-ucd-mengsc-eee,University College Dublin,Electrical & Electronic Engineering,MEngSc,Electrical Engineering,Ireland,Dublin,https://www.ucd.ie/courses/t252
+#manual-ucd-msc-financial-data-science,University College Dublin,Financial Data Science,MSc,Finance,Ireland,Dublin,https://www.ucd.ie/courses/b746
+#manual-ucd-msc-business-analytics-ai,University College Dublin,Business Analytics & AI,MSc,Business Analytics,Ireland,Dublin,https://www.ucd.ie/courses/b857
+#manual-ucd-msc-economics-data-analytics,University College Dublin,Economics and Data Analytics,MSc,Economics,Ireland,Dublin,https://www.ucd.ie/courses/w564
+#manual-ucd-msc-accounting-fin-mgmt,University College Dublin,Accounting & Financial Management,MSc,Accounting,Ireland,Dublin,https://www.ucd.ie/courses/b714
+#manual-ucd-msc-management,University College Dublin,Management,MSc,Management,Ireland,Dublin,https://www.ucd.ie/courses/b429
+#manual-ucd-msc-marketing,University College Dublin,Marketing,MSc,Marketing,Ireland,Dublin,https://www.ucd.ie/courses/b259

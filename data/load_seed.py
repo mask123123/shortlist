@@ -23,12 +23,14 @@ EMP_COLS = ["graduating_year", "employed_at_graduation", "employed_3_months", "e
 APP_COLS = ["application_cycle", "tuition_total_usd", "tuition_original", "deadlines",
             "decision_timeline", "gre_gmat_policy", "english_test_policy", "prerequisites",
             "application_fee_usd", "source_url", "notes"]
+CUR_COLS = ["total_credits", "structure", "courses", "source_url", "notes"]
 
 
 def insert(cur, table, cols, row, extra=None):
     values = {c: row.get(c) for c in cols}
-    if "deadlines" in values and values["deadlines"] is not None:
-        values["deadlines"] = json.dumps(values["deadlines"], ensure_ascii=False)
+    for k in ("deadlines", "courses"):
+        if k in values and values[k] is not None:
+            values[k] = json.dumps(values[k], ensure_ascii=False)
     if extra:
         values.update(extra)
     keys = list(values)
@@ -58,9 +60,11 @@ def main():
 
     merged = {}
     # Hand-collected quant files first (in order), then any other seed_*.json, e.g. from ingest.
+    # seed_manual.json (hand-verified on official sites) goes last so it wins over auto-extraction.
     first = ["seed_programs.json", "seed_batch2.json", "seed_batch3.json", "seed_batch4.json"]
-    rest = sorted(p.name for p in HERE.glob("seed_*.json") if p.name not in first)
-    for name in first + rest:
+    last = ["seed_manual.json"]
+    rest = sorted(p.name for p in HERE.glob("seed_*.json") if p.name not in first + last)
+    for name in first + rest + last:
         path = HERE / name
         if path.exists():
             for p in json.loads(path.read_text()):
@@ -69,15 +73,17 @@ def main():
     for p in programs:
         p.setdefault("field", DEFAULT_FIELD)
         pid = insert(cur, "programs", PROGRAM_COLS, p)
-        meta = {"program_id": pid, "retrieved_at": RETRIEVED_AT}
+        meta = {"program_id": pid, "retrieved_at": p.get("retrieved_at", RETRIEVED_AT)}
         if "admissions" in p:
             insert(cur, "admissions_stats", ADM_COLS, p["admissions"], meta)
         if "employment" in p:
             insert(cur, "employment_stats", EMP_COLS, p["employment"], meta)
         if "application" in p:
             insert(cur, "application_info", APP_COLS, p["application"], meta)
+        if "curriculum" in p:
+            insert(cur, "curriculum", CUR_COLS, p["curriculum"], meta)
     con.commit()
-    for t in ["programs", "admissions_stats", "employment_stats", "application_info"]:
+    for t in ["programs", "admissions_stats", "employment_stats", "application_info", "curriculum"]:
         print(t, cur.execute(f"SELECT COUNT(*) FROM {t}").fetchone()[0])
     con.close()
 

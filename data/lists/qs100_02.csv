@@ -1,0 +1,68 @@
+slug,school,program_name,degree,field,country,city,url
+#403-ucl-msc-mech-eng,University College London,MSc Mechanical Engineering,MSc,Mechanical Engineering,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/mechanical-engineering-msc
+#403-ucl-msc-civil-eng,University College London,MSc Civil Engineering,MSc,Civil Engineering,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/civil-engineering-msc
+#403-ucl-msc-stats,University College London,MSc Statistics,MSc,Statistics,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/statistics-msc
+#403-ucl-msc-ml,University College London,MSc Machine Learning,MSc,Data Science,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/machine-learning-msc
+#403-ucl-msc-finance,University College London,MSc Finance,MSc,Finance,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/finance-msc
+#403-ucl-msc-management,University College London,MSc Management,MSc,Management,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/management-msc
+#403-ucl-msc-info-mgmt-business,University College London,MSc Information Management for Business,MSc,Information Systems,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/information-management-business-msc
+#403-nus-msc-mech-eng,National University of Singapore,MSc in Mechanical Engineering,MSc,Mechanical Engineering,Singapore,Singapore,https://cde.nus.edu.sg/me/graduate/msc-me/
+#403-nus-msc-ise,National University of Singapore,MSc in Industrial and Systems Engineering,MSc,Industrial Engineering,Singapore,Singapore,https://cde.nus.edu.sg/isem/graduate/coursework/masters-of-science-industrial-and-systems-engineering-programme/
+#403-nus-msc-civil-eng,National University of Singapore,MSc in Civil Engineering (coursework),MSc,Civil Engineering,Singapore,Singapore,https://cde.nus.edu.sg/cee/graduate/overview/
+#403-nus-msc-materials,National University of Singapore,MSc in Materials Science and Engineering,MSc,Materials Science,Singapore,Singapore,https://cde.nus.edu.sg/mse/graduates/
+#403-nus-msc-quant-finance,National University of Singapore,MSc in Quantitative Finance,MSc,Quantitative Finance,Singapore,Singapore,https://www.math.nus.edu.sg/pg/mqf/
+#403-nus-msc-stats,National University of Singapore,MSc in Statistics,MSc,Statistics,Singapore,Singapore,https://www.stat.nus.edu.sg/prospective-students/graduate-programme/msc-in-statistics/
+#403-nus-msc-management,National University of Singapore,MSc in Management,MSc,Management,Singapore,Singapore,https://mim.nus.edu.sg/
+hku-msceng-eee,The University of Hong Kong,MSc(Eng) in Electrical and Electronic Engineering,MSc(Eng),Electrical Engineering,Hong Kong,Hong Kong,https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-electrical-electronic-engineering/
+hku-msceng-mech-eng,The University of Hong Kong,MSc(Eng) in Mechanical Engineering,MSc(Eng),Mechanical Engineering,Hong Kong,Hong Kong,https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-mechanical-engineering/
+hku-msceng-civil-eng,The University of Hong Kong,MSc(Eng) in Civil Engineering,MSc(Eng),Civil Engineering,Hong Kong,Hong Kong,https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-civil-engineering-mscengcive/
+hku-msceng-materials,The University of Hong Kong,MSc(Eng) in Materials Engineering and Advanced Manufacturing,MSc(Eng),Materials Science,Hong Kong,Hong Kong,https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-materials-engineering-advanced-manufacturing/
+hku-msceng-ielm,The University of Hong Kong,MSc(Eng) in Industrial Engineering and Logistics Management,MSc(Eng),Industrial Engineering,Hong Kong,Hong Kong,https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-industrial-engineering-logistics-management/
+hku-mstat,The University of Hong Kong,Master of Statistics,MStat,Statistics,Hong Kong,Hong Kong,https://mstat.cds.hku.hk/
+hku-meconomics,The University of Hong Kong,Master of Economics,MEcon,Economics,Hong Kong,Hong Kong,https://masters.hkubs.hku.hk/our-programmes/master-of-economics/
+hku-maccounting,The University of Hong Kong,Master of Accounting,MAcc,Accounting,Hong Kong,Hong Kong,https://masters.hkubs.hku.hk/our-programmes/master-of-accounting/
+hku-msc-marketing,The University of Hong Kong,MSc in Marketing,MSc,Marketing,Hong Kong,Hong Kong,https://masters.hkubs.hku.hk/our-programmes/master-of-science-in-marketing/
+ntu-msc-ai,Nanyang Technological University,MSc in Artificial Intelligence,MSc,Data Science,Singapore,Singapore,https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence
+ntu-msc-comm-eng,Nanyang Technological University,MSc in Communications Engineering,MSc,Electrical Engineering,Singapore,Singapore,https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-communications-engineering
+ntu-msc-ic-microelectronics,Nanyang Technological University,MSc in Integrated Circuits and Microelectronics,MSc,Electrical Engineering,Singapore,Singapore,https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-electronics
+ntu-msc-civil-eng,Nanyang Technological University,MSc in Civil Engineering,MSc,Civil Engineering,Singapore,Singapore,https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-civil-engineering
+ntu-msc-materials,Nanyang Technological University,MSc in Materials Science and Engineering,MSc,Materials Science,Singapore,Singapore,https://www.ntu.edu.sg/mse/admissions/postgraduates/prospective-students/coursework
+ntu-msc-fin-eng,Nanyang Technological University,MSc in Financial Engineering,MSc,Quantitative Finance,Singapore,Singapore,https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-financial-engineering/programme-overview
+ntu-msc-business-analytics,Nanyang Technological University,MSc in Business Analytics,MSc,Business Analytics,Singapore,Singapore,https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-business-analytics/programme-overview
+ntu-msc-accountancy,Nanyang Technological University,MSc in Accountancy,MSc,Accounting,Singapore,Singapore,https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-accountancy/programme-overview
+ntu-msc-marketing-science,Nanyang Technological University,MSc in Marketing Science,MSc,Marketing,Singapore,Singapore,https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-marketing-science/programme-overview
+upenn-mse-cis,University of Pennsylvania,MSE in Computer and Information Science,MSE,Computer Science,USA,Philadelphia,https://gradadm.engineering.upenn.edu/residential-masters/computer-science/
+upenn-mse-mech-eng,University of Pennsylvania,MSE in Mechanical Engineering and Applied Mechanics,MSE,Mechanical Engineering,USA,Philadelphia,https://gradadm.engineering.upenn.edu/residential-masters/mechanical-engineering/
+upenn-mse-bioeng,University of Pennsylvania,MSE in Bioengineering,MSE,Biomedical Engineering,USA,Philadelphia,https://gradadm.engineering.upenn.edu/residential-masters/bioengineering/
+upenn-mse-materials,University of Pennsylvania,MSE in Materials Science and Engineering,MSE,Materials Science,USA,Philadelphia,https://mse.seas.upenn.edu/masters/
+upenn-mse-chem-eng,University of Pennsylvania,MSE in Chemical and Biomolecular Engineering,MSE,Chemical Engineering,USA,Philadelphia,https://cbe.seas.upenn.edu/graduate/masters/
+cornell-meng-mech-eng,Cornell University,MEng in Mechanical Engineering,MEng,Mechanical Engineering,USA,Ithaca,https://www.duffield.cornell.edu/mae/meng/
+cornell-meng-civil-eng,Cornell University,MEng in Civil and Environmental Engineering,MEng,Civil Engineering,USA,Ithaca,https://www.duffield.cornell.edu/cee/meng/
+cornell-meng-chem-eng,Cornell University,MEng in Chemical Engineering,MEng,Chemical Engineering,USA,Ithaca,https://www.duffield.cornell.edu/cbe/meng/
+cornell-meng-bme,Cornell University,MEng in Biomedical Engineering,MEng,Biomedical Engineering,USA,Ithaca,https://www.duffield.cornell.edu/bme/meng/
+cornell-meng-materials,Cornell University,MEng in Materials Science and Engineering,MEng,Materials Science,USA,Ithaca,https://www.duffield.cornell.edu/mse/meng/
+cornell-meng-orie,Cornell University,MEng in Operations Research and Information Engineering,MEng,Industrial Engineering,USA,Ithaca,https://www.duffield.cornell.edu/orie/meng/
+cornell-meng-eng-physics,Cornell University,MEng in Engineering Physics,MEng,Physics,USA,Ithaca,https://www.duffield.cornell.edu/aep/meng/
+cornell-mps-data-science-stats,Cornell University,MPS in Data Science and Applied Statistics,MPS,Statistics,USA,Ithaca,https://stat.cornell.edu/master-professional-studies-data-science-and-applied-statistics
+cornell-mps-info-science,Cornell University,MPS in Information Science,MPS,Information Systems,USA,Ithaca,https://infosci.cornell.edu/master-professional-studies-information-science
+yale-ms-cs,Yale University,MS in Computer Science,MS,Computer Science,USA,New Haven,https://engineering.yale.edu/academic-study/departments/computer-science/graduate-study/master-science-program
+yale-ms-stats-ds,Yale University,MS in Statistics and Data Science,MS,Statistics,USA,New Haven,https://gsas.yale.edu/programs-of-study/statistics-and-data-science
+yale-ms-ece,Yale University,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,New Haven,https://engineering.yale.edu/academic-study/departments/electrical-and-computer-engineering/graduate-study
+yale-ms-mech-eng,Yale University,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,New Haven,https://engineering.yale.edu/academic-study/departments/mechanical-engineering/graduate-study
+yale-ms-bme,Yale University,MS in Biomedical Engineering,MS,Biomedical Engineering,USA,New Haven,https://engineering.yale.edu/academic-study/departments/biomedical-engineering/graduate-study
+yale-ms-chem-eng,Yale University,MS in Chemical Engineering,MS,Chemical Engineering,USA,New Haven,https://engineering.yale.edu/academic-study/departments/chemical-and-environmental-engineering/graduate-study/chemical-engineering
+yale-ms-materials,Yale University,MS in Materials Science,MS,Materials Science,USA,New Haven,https://engineering.yale.edu/academic-study/departments/materials-science/graduate-study
+yale-ms-applied-physics,Yale University,MS in Applied Physics,MS,Physics,USA,New Haven,https://engineering.yale.edu/academic-study/departments/applied-physics/graduate-study
+yale-mms-asset-mgmt,Yale University,Master's in Asset Management (MMS),MMS,Finance,USA,New Haven,https://som.yale.edu/programs/mms-asset-management
+cuhk-msc-cs,The Chinese University of Hong Kong,MSc in Computer Science,MSc,Computer Science,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science
+cuhk-msc-ai,The Chinese University of Hong Kong,MSc in Artificial Intelligence,MSc,Data Science,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence
+cuhk-msc-ee,The Chinese University of Hong Kong,MSc in Electronic Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-electronic-engineering
+cuhk-msc-ie,The Chinese University of Hong Kong,MSc in Information Engineering,MSc,Electrical Engineering,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-information-engineering
+cuhk-msc-mae,The Chinese University of Hong Kong,MSc in Mechanical and Automation Engineering,MSc,Mechanical Engineering,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-mechanical-and-automation-engineering
+cuhk-msc-bme,The Chinese University of Hong Kong,MSc in Biomedical Engineering,MSc,Biomedical Engineering,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-biomedical-engineering
+cuhk-msc-seem,The Chinese University of Hong Kong,MSc in Systems Engineering and Engineering Management,MSc,Industrial Engineering,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/engineering/msc-systems-engineering-and-engineering-management
+cuhk-msc-stats-ds,The Chinese University of Hong Kong,MSc in Advanced Studies in Statistics and Data Science,MSc,Statistics,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/science/msc-advanced-studies-statistics-and-data-science
+cuhk-msc-math,The Chinese University of Hong Kong,MSc in Mathematics,MSc,Mathematics,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/science/msc-mathematics
+cuhk-msc-physics,The Chinese University of Hong Kong,MSc in Physics,MSc,Physics,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/science/msc-physics
+cuhk-maccountancy,The Chinese University of Hong Kong,Master of Accountancy,MAcc,Accounting,Hong Kong,Hong Kong,https://www.gs.cuhk.edu.hk/programmes/business-administration/master-accountancy
+cuhk-msc-marketing,The Chinese University of Hong Kong,MSc in Marketing,MSc,Marketing,Hong Kong,Hong Kong,https://masters.bschool.cuhk.edu.hk/programmes/mscmkt/

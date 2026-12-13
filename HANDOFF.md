@@ -80,8 +80,9 @@ was built from official program websites with the source quote kept. If the LLM 
 works on rules alone. This is how we avoid the "thin Q&A wrapper" disqualifier and hallucinated facts.
 
 ### Honest gaps (say "I don't have verified X" rather than guess)
-- Catalog covers 80 programs in 3 fields: Quantitative Finance 53, Computer Science 18, Data Science 9.
-  Other fields get an honest "not covered yet" reply.
+- Catalog covers 974 programs in 20 STEM and business fields at QS 2027 top-100 universities outside mainland
+  China (plus the original quant list). Fields outside those 20 get an honest "not covered yet" reply.
+  Many pages state no year for their deadlines; those programs show "check site" instead of a guessed date.
 - UK/HK schools don't publish class GPAs, so their tier is **estimated** and marked `≈`. The estimate uses the
   published entry requirement (First ≈ 3.8, 2:1 ≈ 3.55, 2:2 ≈ 3.25, "GPA ≥ X" → X + 0.25) and a hand-made
   school-selectivity table in `catalog.py` (top ≈ 3.8, strong ≈ 3.6, other 3.4), taking the higher of the two.
@@ -179,7 +180,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (23 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (30 tests, all passing).
 
 ---
 
@@ -276,6 +277,17 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - Gave 2 reviews to other builders.
 - Saved sponsor proof for Linq (companion page + `+14152946302`) and Nebius (repo URL).
 - Added this HANDOFF.md and CLAUDE.md. Invited the teammate to GitHub and Railway.
+
+**Day 2, Dec 13 (branch `data/more-fields-curriculum`):**
+- New `curriculum` table (total credits, structure, course list grounded in the page text).
+- Program lists for the QS 2027 top 100 (outside mainland China), 20 fields, official URLs only; bot-blocked
+  rows are marked `#403-` and skipped.
+- About 120 programs on bot-blocked or JS-only pages were entered by hand from the official pages
+  (`data/seed_manual.json`, loaded last). Their list rows are marked `#manual-`.
+- The other ~800 were extracted offline by Claude agents (`ingest prepare` / `assemble`, same prompt and
+  validation as `extract`); no Nebius spend. The reply loop still runs on Nebius gpt-oss-120b.
+- New validation: home/domestic-only fees and deadlines are dropped; course lists taken from another
+  program's page are dropped. Catalog: 80 → 974 programs.
 
 ---
 

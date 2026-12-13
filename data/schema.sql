@@ -72,6 +72,18 @@ CREATE TABLE IF NOT EXISTS application_info (
     notes                   TEXT
 );
 
+-- 课程安排（按申请季）
+CREATE TABLE IF NOT EXISTS curriculum (
+    id                      INTEGER PRIMARY KEY AUTOINCREMENT,
+    program_id              INTEGER NOT NULL REFERENCES programs(id),
+    total_credits           TEXT,                   -- 原文，例如 "30 units" / "180 credits"
+    structure               TEXT,                   -- 一句话：核心课 / 选修 / 毕业项目或论文
+    courses                 TEXT,                   -- JSON 数组：[{"name":"Optimization","type":"core"}]
+    source_url              TEXT,
+    retrieved_at            TEXT,
+    notes                   TEXT
+);
+
 -- 社区报告的 offer（开赛后由用户提交或粘贴，AI 结构化）
 CREATE TABLE IF NOT EXISTS offer_reports (
     id                      INTEGER PRIMARY KEY AUTOINCREMENT,

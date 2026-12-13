@@ -1,0 +1,70 @@
+slug,school,program_name,degree,field,country,city,url
+hd-msc-dcs,Universität Heidelberg,Data and Computer Science,MSc,Computer Science,Germany,Heidelberg,https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master
+hd-msc-sci-comp,Universität Heidelberg,Scientific Computing,MSc,Data Science,Germany,Heidelberg,https://www.uni-heidelberg.de/en/study/all-subjects/scientific-computing/scientific-computing-master
+hd-msc-math,Universität Heidelberg,Mathematics,MSc,Mathematics,Germany,Heidelberg,https://www.uni-heidelberg.de/en/study/all-subjects/mathematics/mathematics-master
+hd-msc-physics,Universität Heidelberg,Physics,MSc,Physics,Germany,Heidelberg,https://www.uni-heidelberg.de/en/study/all-subjects/physics/physics-master
+hd-msc-econ,Universität Heidelberg,Economics,MSc,Economics,Germany,Heidelberg,https://www.uni-heidelberg.de/en/study/all-subjects/economics/economics-master
+hd-msc-bme,Universität Heidelberg,Biomedical Engineering,MSc,Biomedical Engineering,Germany,Heidelberg,https://www.uni-heidelberg.de/en/study/all-subjects/biomedical-engineering/biomedical-engineering-master
+polimi-msc-cse,Politecnico di Milano,Computer Science and Engineering,MSc,Computer Science,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/computer-science-and-engineering
+polimi-msc-ee,Politecnico di Milano,Electrical Engineering,MSc,Electrical Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/electrical-engineering-m
+polimi-msc-electronics,Politecnico di Milano,Electronics Engineering,MSc,Electrical Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/electronics-engineering
+polimi-msc-mech,Politecnico di Milano,Mechanical Engineering,MSc,Mechanical Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mechanical-engineering-1
+polimi-msc-civil,Politecnico di Milano,Civil Engineering,MSc,Civil Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/civil-engineering-1
+polimi-msc-chem,Politecnico di Milano,Chemical Engineering,MSc,Chemical Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/chemical-engineering-1
+polimi-msc-bme,Politecnico di Milano,Biomedical Engineering,MSc,Biomedical Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/biomedical-engineering-1
+polimi-msc-matsci,Politecnico di Milano,Materials Engineering and Nanotechnology,MSc,Materials Science,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/materials-engineering-and-nanotechnology
+polimi-msc-mgmt-eng,Politecnico di Milano,Management Engineering,MSc,Industrial Engineering,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/management-engineering
+polimi-msc-math-eng,Politecnico di Milano,Mathematical Engineering,MSc,Mathematics,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/mathematical-engineering-1
+polimi-msc-eng-physics,Politecnico di Milano,Engineering Physics,MSc,Physics,Italy,Milan,https://www.polimi.it/en/education/laurea-magistrale-programmes/programme-detail/engineering-physics
+uts-mit,University of Technology Sydney,Master of Information Technology,Master,Computer Science,Australia,Sydney,https://www.uts.edu.au/courses/master-of-information-technology
+uts-mdsi,University of Technology Sydney,Master of Data Science and Innovation,Master,Data Science,Australia,Sydney,https://www.uts.edu.au/courses/master-of-data-science-and-innovation
+uts-mai,University of Technology Sydney,Master of Artificial Intelligence,Master,Data Science,Australia,Sydney,https://www.uts.edu.au/courses/master-of-artificial-intelligence
+uts-mqf,University of Technology Sydney,Master of Quantitative Finance,Master,Quantitative Finance,Australia,Sydney,https://www.uts.edu.au/courses/master-of-quantitative-finance
+uts-mfin,University of Technology Sydney,Master of Finance,Master,Finance,Australia,Sydney,https://www.uts.edu.au/courses/master-of-finance
+uts-mba-analytics,University of Technology Sydney,Master of Business Analytics,Master,Business Analytics,Australia,Sydney,https://www.uts.edu.au/courses/master-of-business-analytics
+uts-mprofacc,University of Technology Sydney,Master of Professional Accounting,Master,Accounting,Australia,Sydney,https://www.uts.edu.au/courses/master-of-professional-accounting
+uts-mmgmt,University of Technology Sydney,Master of Management,Master,Management,Australia,Sydney,https://www.uts.edu.au/courses/master-of-management
+uts-mmkt,University of Technology Sydney,Master of Marketing,Master,Marketing,Australia,Sydney,https://www.uts.edu.au/courses/master-of-marketing
+uu-msc-cs,Uppsala University,Master's Programme in Computer Science,MSc,Computer Science,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-computer-science
+uu-msc-ds-mls,Uppsala University,Master's Programme in Data Science (Machine Learning and Statistics),MSc,Data Science,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-data-science-machine-learning-and-statistics
+uu-msc-ee,Uppsala University,Master's Programme in Electrical Engineering,MSc,Electrical Engineering,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-electrical-engineering
+uu-msc-materials,Uppsala University,Master's Programme in Materials Engineering,MSc,Materials Science,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-materials-engineering
+uu-msc-stats,Uppsala University,Master's Programme in Statistics and Data Science,MSc,Statistics,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-statistics-and-data-science
+uu-msc-math,Uppsala University,Master's Programme in Mathematics,MSc,Mathematics,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-mathematics
+uu-msc-econ,Uppsala University,Master's Programme in Economics,MSc,Economics,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-economics
+uu-msc-infosys,Uppsala University,Master's Programme in Information Systems,MSc,Information Systems,Sweden,Uppsala,https://www.uu.se/en/study/programme/masters-programme-information-systems
+uu-msc-physics,Uppsala University,Master's Programme in Physics,MSc,Physics,Sweden,Uppsala,https://www.uu.se/en/study/programme?query=TFY2M
+ku-msc-cs,University of Copenhagen,MSc in Computer Science,MSc,Computer Science,Denmark,Copenhagen,https://www.ku.dk/studies/masters/computer-science
+ku-msc-bme,University of Copenhagen,MSc in Biomedical Engineering,MSc,Biomedical Engineering,Denmark,Copenhagen,https://www.ku.dk/studies/masters/biomedical-engineering
+ku-msc-stats,University of Copenhagen,MSc in Statistics,MSc,Statistics,Denmark,Copenhagen,https://www.ku.dk/studies/masters/statistics
+ku-msc-math,University of Copenhagen,MSc in Mathematics,MSc,Mathematics,Denmark,Copenhagen,https://www.ku.dk/studies/masters/mathematics
+ku-msc-actuarial,University of Copenhagen,MSc in Actuarial Mathematics,MSc,Quantitative Finance,Denmark,Copenhagen,https://www.ku.dk/studies/masters/actuarial-mathematics
+ku-msc-physics,University of Copenhagen,MSc in Physics,MSc,Physics,Denmark,Copenhagen,https://www.ku.dk/studies/masters/physics
+ku-msc-econ,University of Copenhagen,MSc in Economics,MSc,Economics,Denmark,Copenhagen,https://www.ku.dk/studies/masters/economics
+psu-ms-cse,Pennsylvania State University,Computer Science and Engineering,MS,Computer Science,USA,University Park,https://bulletins.psu.edu/graduate/programs/majors/computer-science-engineering/
+psu-ms-ee,Pennsylvania State University,Electrical Engineering,MS,Electrical Engineering,USA,University Park,https://bulletins.psu.edu/graduate/programs/majors/electrical-engineering/
+psu-ms-me,Pennsylvania State University,Mechanical Engineering,MS,Mechanical Engineering,USA,University Park,https://bulletins.psu.edu/graduate/programs/majors/mechanical-engineering/
+psu-ms-civil,Pennsylvania State University,Civil Engineering,MS,Civil Engineering,USA,University Park,https://bulletins.psu.edu/graduate/programs/majors/civil-engineering/
+psu-ms-ie,Pennsylvania State University,Industrial Engineering,MS,Industrial Engineering,USA,University Park,https://bulletins.psu.edu/graduate/programs/majors/industrial-engineering/
+psu-ms-stats,Pennsylvania State University,Statistics,MS,Statistics,USA,University Park,https://bulletins.psu.edu/graduate/programs/majors/statistics/
+psu-macc,Pennsylvania State University,Master of Accounting,MAcc,Accounting,USA,University Park,https://smeal.psu.edu/academics/masters/residential/macc-accounting
+psu-mban,Pennsylvania State University,Master of Business Analytics,MBAN,Business Analytics,USA,University Park,https://smeal.psu.edu/academics/masters/residential/mban-business-analytics
+psu-mfin,Pennsylvania State University,Master of Finance,MFin,Finance,USA,University Park,https://smeal.psu.edu/academics/masters/residential/mfin-finance
+uw-msf,University of Washington,MS in Finance,MS,Finance,USA,Seattle,https://foster.uw.edu/academics/degree-programs/master-of-science-in-finance/
+uw-mpacc,University of Washington,Master of Professional Accounting,MPAcc,Accounting,USA,Seattle,https://foster.uw.edu/academics/degree-programs/master-of-professional-accounting/
+uw-msba,University of Washington,MS in Business Analytics,MS,Business Analytics,USA,Seattle,https://foster.uw.edu/academics/degree-programs/master-science-business-analytics/
+uw-msis,University of Washington,MS in Information Systems,MS,Information Systems,USA,Seattle,https://foster.uw.edu/academics/degree-programs/master-of-science-in-information-systems/
+uw-msce,University of Washington,MS in Civil Engineering,MS,Civil Engineering,USA,Seattle,https://www.ce.washington.edu/msce
+uw-ms-matsci,University of Washington,MS in Materials Science and Engineering (Applied),MS,Materials Science,USA,Seattle,https://mse.washington.edu/admission/ms
+bu-ms-cs,Boston University,MS in Computer Science,MS,Computer Science,USA,Boston,https://www.bu.edu/cs/masters/program/cs/
+bu-ms-ada,Boston University,MS in Applied Data Analytics,MS,Data Science,USA,Boston,https://www.bu.edu/academics/met/programs/computer-science/master-of-science-in-applied-data-analytics/
+bu-ms-ece,Boston University,MS in Electrical and Computer Engineering,MS,Electrical Engineering,USA,Boston,https://www.bu.edu/eng/academics/explore-degree-programs/master-of-science-in-electrical-computer-engineering/
+bu-ms-me,Boston University,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Boston,https://www.bu.edu/eng/academics/departments-and-divisions/mechanical-engineering/degrees/
+bu-ms-bme,Boston University,MS in Biomedical Engineering,MS,Biomedical Engineering,USA,Boston,https://www.bu.edu/eng/academics/explore-degree-programs/master-of-science-in-biomedical-engineering/
+bu-ms-mse,Boston University,MS in Materials Science and Engineering,MS,Materials Science,USA,Boston,https://www.bu.edu/eng/academics/explore-degree-programs/master-of-science-in-materials-science-engineering/
+bu-ms-syseng,Boston University,MS in Systems Engineering,MS,Industrial Engineering,USA,Boston,https://www.bu.edu/eng/academics/explore-degree-programs/master-of-science-in-systems-engineering/
+bu-ms-stat-practice,Boston University,MS in Statistical Practice,MS,Statistics,USA,Boston,https://www.bu.edu/academics/grs/programs/ms-in-statistical-practice/
+bu-ms-finance,Boston University,MS in Finance,MS,Finance,USA,Boston,https://www.bu.edu/questrom/graduate-programs/specialty-masters-programs/ms-in-finance/
+bu-ms-ba,Boston University,MS in Business Analytics,MS,Business Analytics,USA,Boston,https://www.bu.edu/questrom/graduate-programs/specialty-masters-programs/ms-in-business-analytics/
+bu-ms-mim,Boston University,MS in Management Studies (Master in Management),MS,Management,USA,Boston,https://www.bu.edu/questrom/graduate-programs/specialty-masters-programs/ms-in-management/
+bu-ms-cis,Boston University,MS in Computer Information Systems,MS,Information Systems,USA,Boston,https://www.bu.edu/met/degrees-certificates/ms-computer-information-systems/

@@ -1,0 +1,69 @@
+slug,school,program_name,degree,field,country,city,url
+unsw-mit-cs,UNSW Sydney,Master of Information Technology,MIT,Computer Science,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-information-technology
+#manual-unsw-mds,UNSW Sydney,Master of Data Science,MDS,Data Science,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-data-science
+unsw-mengsc-elec,UNSW Sydney,Master of Engineering Science (Electrical Engineering),MEngSc,Electrical Engineering,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science-electrical-engineering
+unsw-mengsc-civil,UNSW Sydney,Master of Engineering Science (Civil Engineering),MEngSc,Civil Engineering,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science-civil-engineering
+unsw-mengsc-chem,UNSW Sydney,Master of Engineering Science (Chemical Engineering),MEngSc,Chemical Engineering,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science-chemical-engineering
+unsw-mengsc-biomed,UNSW Sydney,Master of Engineering Science (Biomedical Engineering),MEngSc,Biomedical Engineering,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-engineering-science-biomedical-engineering
+unsw-mstat,UNSW Sydney,Master of Statistics,MStat,Statistics,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-statistics
+unsw-mmath,UNSW Sydney,Master of Mathematics,MMath,Mathematics,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-mathematics
+unsw-mfinmath,UNSW Sydney,Master of Financial Mathematics,MFinMath,Quantitative Finance,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-financial-mathematics
+unsw-mfin,UNSW Sydney,Master of Finance,MFin,Finance,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-finance
+unsw-mfinanalysis,UNSW Sydney,Master of Financial Analysis,MFA,Finance,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-financial-analysis
+unsw-mecon,UNSW Sydney,Master of Economics,MEcon,Economics,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-economics
+unsw-mpa,UNSW Sydney,Master of Professional Accounting,MPA,Accounting,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-professional-accounting
+#manual-unsw-mmgt,UNSW Sydney,Master of Management,MMgt,Management,Australia,Sydney,https://www.unsw.edu.au/study/postgraduate/master-of-management
+#403-unimelb-mcs,The University of Melbourne,Master of Computer Science,MCS,Computer Science,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-computer-science/
+#403-unimelb-mds,The University of Melbourne,Master of Data Science,MDS,Data Science,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-data-science/
+#403-unimelb-meng-elec,The University of Melbourne,Master of Engineering (Electrical),MEng,Electrical Engineering,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-engineering-electrical/
+#403-unimelb-meng-mech,The University of Melbourne,Master of Engineering (Mechanical),MEng,Mechanical Engineering,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-engineering-mechanical/
+#403-unimelb-meng-civil,The University of Melbourne,Master of Engineering (Civil),MEng,Civil Engineering,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-engineering-civil/
+#403-unimelb-meng-chem,The University of Melbourne,Master of Engineering (Chemical),MEng,Chemical Engineering,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-engineering-chemical/
+#403-unimelb-meng-biomed,The University of Melbourne,Master of Engineering (Biomedical),MEng,Biomedical Engineering,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-engineering-biomedical/
+#403-unimelb-mfin,The University of Melbourne,Master of Finance,MFin,Finance,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-finance/
+#403-unimelb-mba-analytics,The University of Melbourne,Master of Business Analytics,MBusAn,Business Analytics,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-business-analytics/
+#403-unimelb-mecon,The University of Melbourne,Master of Economics,MEcon,Economics,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-economics/
+#403-unimelb-mis,The University of Melbourne,Master of Information Systems,MIS,Information Systems,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-information-systems/
+#403-unimelb-mmgt,The University of Melbourne,Master of Management,MMgt,Management,Australia,Melbourne,https://study.unimelb.edu.au/find/courses/graduate/master-of-management/
+#403-jhu-mse-mech,Johns Hopkins University,MSE in Mechanical Engineering,MSE,Mechanical Engineering,USA,Baltimore,https://me.jhu.edu/education/graduate-studies/masters-program/
+jhu-mse-materials,Johns Hopkins University,MSE in Materials Science and Engineering,MSE,Materials Science,USA,Baltimore,https://e-catalogue.jhu.edu/engineering/full-time-residential-programs/degree-programs/materials-science-engineering/materials-science-engineering-master/
+#403-jhu-ms-finance,Johns Hopkins University,MS in Finance (full-time),MS,Finance,USA,Baltimore,https://carey.jhu.edu/programs/master-science/finance/full-time-12-month
+#403-jhu-ms-baai,Johns Hopkins University,MS in Business Analytics and AI (full-time),MS,Business Analytics,USA,Baltimore,https://carey.jhu.edu/explore-carey-ms/ft-business-analytics-artificial-intelligence
+berkeley-meng-eecs,UC Berkeley,Master of Engineering in EECS,MEng,Electrical Engineering,USA,Berkeley,https://funginstitute.berkeley.edu/programs-centers/full-time-program/engineering-departments/eecs/
+berkeley-meng-me,UC Berkeley,Master of Engineering in Mechanical Engineering,MEng,Mechanical Engineering,USA,Berkeley,https://funginstitute.berkeley.edu/programs-centers/full-time-program/engineering-departments/me/
+berkeley-meng-cee,UC Berkeley,Master of Engineering in Civil & Environmental Engineering,MEng,Civil Engineering,USA,Berkeley,https://funginstitute.berkeley.edu/programs-centers/full-time-program/engineering-departments/cee/
+berkeley-meng-bioe,UC Berkeley,Master of Engineering in Bioengineering,MEng,Biomedical Engineering,USA,Berkeley,https://funginstitute.berkeley.edu/programs-centers/full-time-program/engineering-departments/bioe/
+berkeley-meng-mse,UC Berkeley,Master of Engineering in Materials Science & Engineering,MEng,Materials Science,USA,Berkeley,https://funginstitute.berkeley.edu/programs-centers/full-time-program/engineering-departments/mse/
+berkeley-meng-ieor,UC Berkeley,Master of Engineering in IEOR,MEng,Industrial Engineering,USA,Berkeley,https://funginstitute.berkeley.edu/programs-centers/full-time-program/engineering-departments/ieor/
+berkeley-mas,UC Berkeley,Master of Analytics,MAnalytics,Business Analytics,USA,Berkeley,https://analytics.berkeley.edu/
+uchicago-ms-cs,University of Chicago,MS in Computer Science (MPCS),MS,Computer Science,USA,Chicago,https://masters.cs.uchicago.edu/
+uchicago-ms-stats,University of Chicago,MS in Statistics,MS,Statistics,USA,Chicago,https://stat.uchicago.edu/admissions/about-ms/
+epfl-msc-cs,EPFL,MSc in Computer Science,MSc,Computer Science,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/computer-science/
+epfl-msc-cyber,EPFL,MSc in Cyber Security,MSc,Computer Science,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/cyber-security/
+epfl-msc-ds,EPFL,MSc in Data Science,MSc,Data Science,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/data-science/
+epfl-msc-ee,EPFL,MSc in Electrical and Electronic Engineering,MSc,Electrical Engineering,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/electrical-and-electronic-engineering/
+epfl-msc-me,EPFL,MSc in Mechanical Engineering,MSc,Mechanical Engineering,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/mechanical-engineering/
+epfl-msc-civil,EPFL,MSc in Civil Engineering,MSc,Civil Engineering,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/civil-engineering/
+epfl-msc-chem,EPFL,MSc in Chemical Engineering and Biotechnology,MSc,Chemical Engineering,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/chemical-engineering-and-biotechnology/
+epfl-msc-lse,EPFL,MSc in Life Sciences Engineering,MSc,Biomedical Engineering,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/life-sciences-engineering/
+epfl-msc-matsci,EPFL,MSc in Materials Science and Engineering,MSc,Materials Science,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/materials-science-and-engineering/
+epfl-msc-stats,EPFL,MSc in Statistics,MSc,Statistics,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/statistics/
+epfl-msc-math,EPFL,MSc in Mathematics,MSc,Mathematics,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/mathematics/
+epfl-msc-appmath,EPFL,MSc in Applied Mathematics,MSc,Mathematics,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/applied-mathematics/
+epfl-msc-physics,EPFL,MSc in Physics,MSc,Physics,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/physics/
+epfl-msc-fineng,EPFL,MSc in Financial Engineering,MSc,Quantitative Finance,Switzerland,Lausanne,https://www.epfl.ch/education/master/programs/financial-engineering/
+tum-msc-informatics,Technical University of Munich,MSc Informatics,MSc,Computer Science,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/informatics-master-of-science-msc
+tum-msc-dea,Technical University of Munich,MSc Data Engineering and Analytics,MSc,Data Science,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/data-engineering-and-analytics-master-of-science-msc
+tum-msc-mathds,Technical University of Munich,MSc Mathematics in Data Science,MSc,Data Science,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/mathematics-in-data-science-master-of-science-msc
+tum-msc-eeit,Technical University of Munich,MSc Electrical Engineering and Information Technology,MSc,Electrical Engineering,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/electrical-engineering-and-information-technology-master-of-science-msc
+tum-msc-me,Technical University of Munich,MSc Mechanical Engineering,MSc,Mechanical Engineering,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/mechanical-engineering-master-of-science-msc
+tum-msc-civil,Technical University of Munich,MSc Civil Engineering,MSc,Civil Engineering,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/civil-engineering-master-of-science-msc
+tum-msc-chem,Technical University of Munich,MSc Chemical Engineering,MSc,Chemical Engineering,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/chemical-engineering-master-of-science-msc
+tum-msc-bmemp,Technical University of Munich,MSc Biomedical Engineering and Medical Physics,MSc,Biomedical Engineering,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/biomedical-engineering-and-medical-physics-master-of-science-msc
+tum-msc-matsci,Technical University of Munich,MSc Materials Science and Engineering,MSc,Materials Science,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/materials-science-and-engineering-master-of-science-msc
+tum-msc-math,Technical University of Munich,MSc Mathematics,MSc,Mathematics,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/mathematics-master-of-science-msc
+tum-msc-aep,Technical University of Munich,MSc Physics (Applied and Engineering Physics),MSc,Physics,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/physics-applied-and-engineering-physics-master-of-science-msc
+tum-msc-mfas,Technical University of Munich,MSc Mathematical Finance and Actuarial Science,MSc,Quantitative Finance,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/mathematical-finance-and-actuarial-science-master-of-science-msc
+tum-msc-fim,Technical University of Munich,MSc Finance and Information Management (FIM),MSc,Finance,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/finance-and-information-management-fim-master-of-science-msc
+tum-msc-is,Technical University of Munich,MSc Information Systems,MSc,Information Systems,Germany,Munich,https://www.tum.de/en/studies/degree-programs/detail/information-systems-master-of-science-msc
+tum-msc-mgmt,Technical University of Munich,Master in Management (Munich),MSc,Management,Germany,Munich,https://mgt.tum.de/programs/master-in-management/munich

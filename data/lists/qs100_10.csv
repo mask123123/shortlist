@@ -1,0 +1,118 @@
+slug,school,program_name,degree,field,country,city,url
+leeds-msc-cs,University of Leeds,Computer Science,MSc,Computer Science,UK,Leeds,https://courses.leeds.ac.uk/k299/computer-science-msc
+leeds-msc-adv-cs,University of Leeds,Advanced Computer Science,MSc,Computer Science,UK,Leeds,https://courses.leeds.ac.uk/f753/advanced-computer-science-msc
+leeds-msc-data-sci-analytics,University of Leeds,Data Science and Analytics,MSc,Data Science,UK,Leeds,https://courses.leeds.ac.uk/i071/data-science-and-analytics-msc
+leeds-msc-cs-ai,University of Leeds,Computer Science with Artificial Intelligence,MSc,Data Science,UK,Leeds,https://courses.leeds.ac.uk/k300/computer-science-with-artificial-intelligence-msc
+leeds-msceng-electronic-electrical,University of Leeds,Electronic and Electrical Engineering,MSc (Eng),Electrical Engineering,UK,Leeds,https://courses.leeds.ac.uk/f054/electronic-and-electrical-engineering-msc-eng-
+leeds-msceng-comms-signal,University of Leeds,Communications and Signal Processing,MSc (Eng),Electrical Engineering,UK,Leeds,https://courses.leeds.ac.uk/g235/communications-and-signal-processing-msc-eng-
+leeds-msceng-adv-mech,University of Leeds,Advanced Mechanical Engineering,MSc (Eng),Mechanical Engineering,UK,Leeds,https://courses.leeds.ac.uk/f360/advanced-mechanical-engineering-msc-eng-
+leeds-msceng-structural,University of Leeds,Structural Engineering,MSc (Eng),Civil Engineering,UK,Leeds,https://courses.leeds.ac.uk/f094/structural-engineering-msc-eng-
+leeds-msceng-geotechnical,University of Leeds,Geotechnical Engineering,MSc (Eng),Civil Engineering,UK,Leeds,https://courses.leeds.ac.uk/i581/geotechnical-engineering-msc-eng-
+leeds-msc-adv-chem-eng,University of Leeds,Advanced Chemical Engineering,MSc,Chemical Engineering,UK,Leeds,https://courses.leeds.ac.uk/i239/advanced-chemical-engineering-msc
+leeds-msc-medical-eng,University of Leeds,Medical Engineering,MSc,Biomedical Engineering,UK,Leeds,https://courses.leeds.ac.uk/e931/medical-engineering-msc
+leeds-msc-materials,University of Leeds,Materials Science and Engineering,MSc,Materials Science,UK,Leeds,https://courses.leeds.ac.uk/g591/materials-science-and-engineering-msc
+leeds-msc-adv-manufacturing,University of Leeds,Advanced Manufacturing and Automation,MSc,Industrial Engineering,UK,Leeds,https://courses.leeds.ac.uk/k068/advanced-manufacturing-and-automation-msc
+leeds-msc-stats,University of Leeds,Statistics,MSc,Statistics,UK,Leeds,https://courses.leeds.ac.uk/f038/statistics-msc
+leeds-msc-maths,University of Leeds,Mathematics,MSc,Mathematics,UK,Leeds,https://courses.leeds.ac.uk/f669/mathematics-msc
+leeds-msc-physics,University of Leeds,Physics,MSc,Physics,UK,Leeds,https://courses.leeds.ac.uk/i252/physics-msc
+leeds-msc-astrophysics,University of Leeds,Astrophysics,MSc,Physics,UK,Leeds,https://courses.leeds.ac.uk/j790/astrophysics-msc
+leeds-msc-quant-finance,University of Leeds,Quantitative Finance,MSc,Quantitative Finance,UK,Leeds,https://courses.leeds.ac.uk/k274/quantitative-finance-msc
+leeds-msc-finance-investment,University of Leeds,Finance and Investment,MSc,Finance,UK,Leeds,https://courses.leeds.ac.uk/f840/finance-and-investment-msc
+leeds-msc-fin-risk,University of Leeds,Financial Risk Management,MSc,Finance,UK,Leeds,https://courses.leeds.ac.uk/f839/financial-risk-management-msc
+leeds-msc-bus-analytics,University of Leeds,Business Analytics and Decision Sciences,MSc,Business Analytics,UK,Leeds,https://courses.leeds.ac.uk/g503/business-analytics-and-decision-sciences-msc
+leeds-msc-economics,University of Leeds,Economics,MSc,Economics,UK,Leeds,https://courses.leeds.ac.uk/f922/economics-msc
+leeds-msc-econ-finance,University of Leeds,Economics and Finance,MSc,Economics,UK,Leeds,https://courses.leeds.ac.uk/f920/economics-and-finance-msc
+leeds-msc-accounting-finance,University of Leeds,Accounting and Finance,MSc,Accounting,UK,Leeds,https://courses.leeds.ac.uk/f921/accounting-and-finance-msc
+leeds-msc-management,University of Leeds,Management,MSc,Management,UK,Leeds,https://courses.leeds.ac.uk/a078/management-msc
+leeds-msc-marketing-mgmt-adv,University of Leeds,Marketing Management with Advertising,MSc,Marketing,UK,Leeds,https://courses.leeds.ac.uk/j795/marketing-management-with-advertising-msc
+leeds-msc-consumer-analytics-mkt,University of Leeds,Consumer Analytics and Marketing Strategy,MSc,Marketing,UK,Leeds,https://courses.leeds.ac.uk/g963/consumer-analytics-and-marketing-strategy-msc
+leeds-msc-mis-digital,University of Leeds,Management of Information Systems and Digital Innovation,MSc,Information Systems,UK,Leeds,https://courses.leeds.ac.uk/j796/management-of-information-systems-and-digital-innovation-msc
+sheffield-msc-cs,University of Sheffield,Computer Science,MSc,Computer Science,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/computer-science-msc
+sheffield-msc-adv-cs,University of Sheffield,Advanced Computer Science,MSc,Computer Science,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-computer-science-msc
+sheffield-msc-data-science,University of Sheffield,Data Science,MSc,Data Science,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/data-science-msc
+sheffield-msc-ai,University of Sheffield,Artificial Intelligence,MSc,Data Science,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/artificial-intelligence-msc
+sheffield-msceng-electronic-electrical,University of Sheffield,Electronic and Electrical Engineering,MSc (Eng),Electrical Engineering,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/electronic-and-electrical-engineering-msceng
+sheffield-msc-adv-mech,University of Sheffield,Advanced Mechanical Engineering,MSc,Mechanical Engineering,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/advanced-mechanical-engineering-msc
+sheffield-msc-civil-structural,University of Sheffield,Civil and Structural Engineering,MSc,Civil Engineering,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/civil-and-structural-engineering-msc
+sheffield-msc-bio-bioprocess-eng,University of Sheffield,Biological and Bioprocess Engineering,MSc,Chemical Engineering,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/biological-and-bioprocess-engineering-msc
+sheffield-msc-biomedical-eng,University of Sheffield,Biomedical Engineering,MSc,Biomedical Engineering,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/biomedical-engineering-msc
+sheffield-msc-materials,University of Sheffield,Materials Science and Engineering,MSc,Materials Science,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/materials-science-and-engineering-msc
+sheffield-msc-eng-industrial-mgmt,University of Sheffield,Mechanical Engineering with Industrial Management,MSc,Industrial Engineering,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/mechanical-engineering-industrial-management-msc
+sheffield-msc-maths,University of Sheffield,Mathematics,MSc,Mathematics,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/mathematics-msc
+sheffield-msc-physics,University of Sheffield,Physics,MSc,Physics,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/physics-msc
+sheffield-msc-finance,University of Sheffield,Finance,MSc,Finance,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/finance-msc
+sheffield-msc-fintech,University of Sheffield,Financial Technology and Innovation,MSc,Finance,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/financial-technology-and-innovation-msc
+sheffield-msc-bus-analytics,University of Sheffield,Business Analytics,MSc,Business Analytics,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/business-analytics-msc
+sheffield-msc-economics,University of Sheffield,Economics,MSc,Economics,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/economics-msc
+sheffield-msc-finance-accounting,University of Sheffield,Finance and Accounting,MSc,Accounting,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/finance-and-accounting-msc
+sheffield-msc-management,University of Sheffield,Management,MSc,Management,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/management-msc
+sheffield-msc-strategic-marketing,University of Sheffield,Strategic Marketing and Branding,MSc,Marketing,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/strategic-marketing-and-branding-msc
+sheffield-msc-digital-marketing,University of Sheffield,Digital Marketing,MSc,Marketing,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/digital-marketing-msc
+sheffield-msc-information-systems,University of Sheffield,Information Systems,MSc,Information Systems,UK,Sheffield,https://www.sheffield.ac.uk/postgraduate/taught/courses/2027/information-systems-msc
+glasgow-msc-computing-science,University of Glasgow,Computing Science,MSc,Computer Science,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/computingscience/
+glasgow-msc-data-science-ai,University of Glasgow,Data Science and Artificial Intelligence,MSc,Data Science,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/data-science-artificial-intelligence/
+glasgow-msc-electronics-electrical,University of Glasgow,Electronics and Electrical Engineering,MSc,Electrical Engineering,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/electronicselectricalengineering/
+glasgow-msc-mech-eng,University of Glasgow,Mechanical Engineering,MSc,Mechanical Engineering,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/mechanicalengineering/
+glasgow-msc-civil-eng,University of Glasgow,Civil Engineering,MSc,Civil Engineering,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/civil-engineering/
+glasgow-msc-biomedical-eng,University of Glasgow,Biomedical Engineering,MSc,Biomedical Engineering,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/biomedical-engineering/
+glasgow-msc-adv-functional-materials,University of Glasgow,Advanced Functional Materials,MSc,Materials Science,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/advanced-functional-materials/
+glasgow-msc-statistics,University of Glasgow,Statistics,MSc,Statistics,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/statistics/
+glasgow-msc-adv-maths,University of Glasgow,Advanced Mathematics and Applied Mathematics,MSc,Mathematics,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/advanced-mathematics-applied-mathematics/
+glasgow-msc-theoretical-physics,University of Glasgow,Theoretical Physics,MSc,Physics,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/theoreticalphysics/
+glasgow-msc-astrophysics,University of Glasgow,Astrophysics,MSc,Physics,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/astrophysics/
+glasgow-msc-financial-engineering,University of Glasgow,Financial Engineering,MSc,Quantitative Finance,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/financial-engineering/
+glasgow-msc-finance-management,University of Glasgow,Finance and Management,MSc,Finance,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/financemanagement/
+glasgow-msc-intl-finance,University of Glasgow,International Finance,MSc,Finance,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/internationalfinance/
+glasgow-msc-business-analytics,University of Glasgow,Business Analytics,MSc,Business Analytics,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/business-analytics/
+glasgow-msc-economics,University of Glasgow,Economics,MSc,Economics,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/economics-msc/
+glasgow-msc-intl-accounting-fin-mgmt,University of Glasgow,International Accounting and Financial Management,MSc,Accounting,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/internationalaccountingfinancialmanagement/
+glasgow-msc-management,University of Glasgow,Management,MSc,Management,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/managementmsc/
+glasgow-msc-intl-strategic-marketing,University of Glasgow,International Strategic Marketing,MSc,Marketing,UK,Glasgow,https://www.gla.ac.uk/postgraduate/taught/internationalstrategicmarketing/
+kth-msc-cs,KTH Royal Institute of Technology,Computer Science,MSc,Computer Science,Sweden,Stockholm,https://www.kth.se/en/studies/master/computer-science/
+kth-msc-ml,KTH Royal Institute of Technology,Machine Learning,MSc,Data Science,Sweden,Stockholm,https://www.kth.se/en/studies/master/machine-learning/
+kth-msc-electric-power,KTH Royal Institute of Technology,Electric Power Engineering,MSc,Electrical Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/electric-power-engineering/
+kth-msc-embedded-systems,KTH Royal Institute of Technology,Embedded Systems,MSc,Electrical Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/embedded-systems/
+kth-msc-engineering-mechanics,KTH Royal Institute of Technology,Engineering Mechanics,MSc,Mechanical Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/engineering-mechanics/
+kth-msc-vehicle-eng,KTH Royal Institute of Technology,Vehicle Engineering,MSc,Mechanical Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/vehicle-engineering/
+kth-msc-civil-architectural-eng,KTH Royal Institute of Technology,Civil and Architectural Engineering,MSc,Civil Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/civil-and-architectural-engineering/
+kth-msc-chem-eng-energy-env,KTH Royal Institute of Technology,Chemical Engineering for Energy and Environment,MSc,Chemical Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/chemical-engineering-for-energy-and-environment/
+kth-msc-medical-eng,KTH Royal Institute of Technology,Medical Engineering,MSc,Biomedical Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/medical-engineering/
+kth-msc-eng-materials-science,KTH Royal Institute of Technology,Engineering Materials Science,MSc,Materials Science,Sweden,Stockholm,https://www.kth.se/en/studies/master/engineering-materials-science/
+kth-msc-industrial-management,KTH Royal Institute of Technology,Industrial Management,MSc,Industrial Engineering,Sweden,Stockholm,https://www.kth.se/en/studies/master/industrial-management/
+kth-msc-mathematics,KTH Royal Institute of Technology,Mathematics,MSc,Mathematics,Sweden,Stockholm,https://www.kth.se/en/studies/master/mathematics/
+kth-msc-applied-comp-maths,KTH Royal Institute of Technology,Applied and Computational Mathematics,MSc,Mathematics,Sweden,Stockholm,https://www.kth.se/en/studies/master/applied-and-computational-mathematics/
+kth-msc-engineering-physics,KTH Royal Institute of Technology,Engineering Physics,MSc,Physics,Sweden,Stockholm,https://www.kth.se/en/studies/master/engineering-physics/
+durham-msc-adv-cs,Durham University,Advanced Computer Science,MSc,Computer Science,UK,Durham,https://www.durham.ac.uk/study/courses/advanced-computer-science-g5t609/
+durham-msc-ai,Durham University,Artificial Intelligence,MSc,Data Science,UK,Durham,https://www.durham.ac.uk/study/courses/artificial-intelligence-g6t109/
+durham-msc-applied-ai-data-science,Durham University,Applied Artificial Intelligence and Data Science,MSc,Data Science,UK,Durham,https://www.durham.ac.uk/study/courses/applied-artificial-intelligence-and-data-science-g5l109/
+durham-msc-electrical-eng,Durham University,Electrical Engineering,MSc,Electrical Engineering,UK,Durham,https://www.durham.ac.uk/study/courses/electrical-engineering-h1kd09/
+durham-msc-electronic-eng,Durham University,Electronic Engineering,MSc,Electrical Engineering,UK,Durham,https://www.durham.ac.uk/study/courses/electronic-engineering-h1ke09/
+durham-msc-adv-mech-eng,Durham University,Advanced Mechanical Engineering,MSc,Mechanical Engineering,UK,Durham,https://www.durham.ac.uk/study/courses/advanced-mechanical-engineering-h1ka09/
+durham-msc-civil-eng,Durham University,Civil Engineering,MSc,Civil Engineering,UK,Durham,https://www.durham.ac.uk/study/courses/civil-engineering-h1kb09/
+durham-msc-biomedical-eng,Durham University,Biomedical Engineering,MSc,Biomedical Engineering,UK,Durham,https://www.durham.ac.uk/study/courses/biomedical-engineering-h1kh09/
+durham-msc-eng-management,Durham University,Engineering Management,MSc,Industrial Engineering,UK,Durham,https://www.durham.ac.uk/study/courses/engineering-management-h1kj09/
+durham-msc-mathematical-sciences,Durham University,Mathematical Sciences,MSc,Mathematics,UK,Durham,https://www.durham.ac.uk/study/courses/mathematical-sciences-g1k509/
+durham-msc-comp-fintech,Durham University,Computational Financial Technology,MSc,Quantitative Finance,UK,Durham,https://www.durham.ac.uk/study/courses/computational-financial-technology-g6t309/
+durham-msc-finance,Durham University,Finance,MSc,Finance,UK,Durham,https://www.durham.ac.uk/business/courses/n3k109/
+durham-msc-finance-investment,Durham University,Finance (Finance and Investment),MSc,Finance,UK,Durham,https://www.durham.ac.uk/business/courses/finance-finance-and-investment-n3k409/
+durham-msc-business-analytics,Durham University,Business Analytics,MSc,Business Analytics,UK,Durham,https://www.durham.ac.uk/business/courses/business-analytics-g5k709/
+durham-msc-behavioural-economics,Durham University,Behavioural Economics,MSc,Economics,UK,Durham,https://www.durham.ac.uk/business/courses/behavioural-economics-l1t609/
+durham-msc-accounting,Durham University,Accounting,MSc,Accounting,UK,Durham,https://www.durham.ac.uk/business/courses/l1t509/
+durham-msc-management,Durham University,Management,MSc,Management,UK,Durham,https://www.durham.ac.uk/business/courses/management-n2p109/
+durham-msc-marketing,Durham University,Marketing,MSc,Marketing,UK,Durham,https://www.durham.ac.uk/business/courses/marketing-n5k609/
+adelaide-mcs,Adelaide University,Master of Computer Science,Master,Computer Science,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-computer-science/int/
+adelaide-mds,Adelaide University,Master of Data Science,Master,Data Science,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-data-science/int/
+adelaide-mai-ml,Adelaide University,Master of Artificial Intelligence and Machine Learning,Master,Data Science,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-artificial-intelligence-and-machine-learning/int/
+adelaide-meng-materials,Adelaide University,Master of Engineering (Materials),Master,Materials Science,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-engineering-materials/int/
+adelaide-meng-eng-mgmt,Adelaide University,Master of Engineering (Engineering Management),Master,Industrial Engineering,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-engineering-engineering-management/int/
+adelaide-mstats,Adelaide University,Master of Statistics,Master,Statistics,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-statistics/int/
+adelaide-mfin,Adelaide University,Master of Finance,Master,Finance,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-finance/int/
+adelaide-mba-analytics,Adelaide University,Master of Business Analytics,Master,Business Analytics,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-business-analytics/int/
+adelaide-mpa,Adelaide University,Master of Professional Accounting,Master,Accounting,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-professional-accounting/int/
+adelaide-mmgmt,Adelaide University,Master of Management,Master,Management,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-management/int/
+adelaide-mmkt,Adelaide University,Master of Marketing,Master,Marketing,Australia,Adelaide,https://adelaide.edu.au/study/degrees/2027/master-of-marketing/int/
+ucsd-ms-mae,"University of California, San Diego",MS in Mechanical and Aerospace Engineering,MS,Mechanical Engineering,USA,La Jolla,https://maeweb.ucsd.edu/grad/mae-master-science-program
+ucsd-ms-materials,"University of California, San Diego",MS in Materials Science and Engineering,MS,Materials Science,USA,La Jolla,https://mae.ucsd.edu/matsci/graduate/masters
+ucsd-ms-bioeng,"University of California, San Diego",MS in Bioengineering,MS,Biomedical Engineering,USA,La Jolla,https://be.ucsd.edu/grad/programs/ms
+ucsd-ms-structural-eng,"University of California, San Diego",MS in Structural Engineering,MS,Civil Engineering,USA,La Jolla,https://se.ucsd.edu/academics/graduate-program
+ucsd-mqf,"University of California, San Diego",Master of Quantitative Finance,MQF,Quantitative Finance,USA,La Jolla,https://rady.ucsd.edu/programs/master-finance/index.html

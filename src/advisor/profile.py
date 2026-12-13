@@ -29,6 +29,14 @@ FIELD_ALIASES: dict[str, list[str]] = {
     "Law": ["llm", "law", "法律"],
     "Design": ["design", "hci", "ux", "interaction design", "设计"],
     "Public Policy": ["public policy", "mpp", "mpa", "公共政策"],
+    "Civil Engineering": ["civil engineering", "structural engineering", "土木"],
+    "Chemical Engineering": ["chemical engineering", "化工", "化学工程"],
+    "Biomedical Engineering": ["biomedical engineering", "bme", "bioengineering", "生物医学工程"],
+    "Materials Science": ["materials science", "materials engineering", "材料"],
+    "Industrial Engineering": ["industrial engineering", "operations research", "ieor", "工业工程", "运筹"],
+    "Mathematics": ["mathematics", "applied mathematics", "数学"],
+    "Physics": ["physics", "物理"],
+    "Information Systems": ["information systems", "mis", "information management", "信息系统", "信息管理"],
 }
 
 COUNTRY_ALIASES: dict[str, list[str]] = {

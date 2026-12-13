@@ -1,0 +1,17 @@
+slug,school,program_name,degree,field,country,city,url
+mit-mban,MIT,Master of Business Analytics,MBAn,Business Analytics,USA,Cambridge,https://mitsloan.mit.edu/master-of-business-analytics/explore-program
+#403-columbia-msba,Columbia University,MS in Business Analytics,MS,Business Analytics,USA,New York,https://www.ieor.columbia.edu/masters/business-analytics
+ucla-msba,UCLA,Master of Science in Business Analytics,MSBA,Business Analytics,USA,Los Angeles,https://www.anderson.ucla.edu/degrees/master-of-science-in-business-analytics
+usc-msba,University of Southern California,MS in Business Analytics,MS,Business Analytics,USA,Los Angeles,https://www.marshall.usc.edu/programs/specialized-masters-programs/ms-business-analytics
+cmu-msba,Carnegie Mellon University,MS in Business Analytics,MS,Business Analytics,USA,Pittsburgh,https://www.cmu.edu/tepper/programs/master-business-analytics/full-time
+nyu-msba,New York University,MS in Business Analytics and AI,MS,Business Analytics,USA,New York,https://www.stern.nyu.edu/programs-admissions/ms-business-analytics-ai
+utaustin-msba,University of Texas at Austin,MS in Business Analytics,MS,Business Analytics,USA,Austin,https://www.mccombs.utexas.edu/graduate/specialized-masters/ms-business-analytics-and-artificial-intelligence/
+#403-umich-msba,University of Michigan,Master of Business Analytics,MBA-n,Business Analytics,USA,Ann Arbor,https://michiganross.umich.edu/graduate/master-business-analytics
+duke-mqm-ba,Duke University,Master of Quantitative Management: Business Analytics,MQM,Business Analytics,USA,Durham,https://www.fuqua.duke.edu/programs/mqm-business-analytics
+ucsd-msba,UC San Diego,MS in Business Analytics,MS,Business Analytics,USA,San Diego,https://rady.ucsd.edu/programs/ms-business-analytics/
+imperial-msc-ba,Imperial College London,MSc Business Analytics,MSc,Business Analytics,UK,London,https://www.imperial.ac.uk/business-school/masters/business-analytics/
+ucl-msc-ba,University College London,MSc Business Analytics,MSc,Business Analytics,UK,London,https://www.ucl.ac.uk/prospective-students/graduate/taught-degrees/business-analytics-msc
+warwick-msc-ba,University of Warwick,MSc Business Analytics,MSc,Business Analytics,UK,Coventry,https://www.wbs.ac.uk/courses/postgraduate/business-analytics/
+hku-msc-ba,University of Hong Kong,MSc in Business Analytics,MSc,Business Analytics,Hong Kong,Hong Kong,https://masters.hkubs.hku.hk/our-programmes/master-of-science-in-business-analytics/
+hkust-msba,Hong Kong University of Science and Technology,MSc in Business Analytics,MSc,Business Analytics,Hong Kong,Hong Kong,https://msba.hkust.edu.hk/
+#manual-nus-msba,National University of Singapore,MSc in Business Analytics,MSc,Business Analytics,Singapore,Singapore,https://msba.nus.edu.sg/

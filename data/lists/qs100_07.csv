@@ -1,0 +1,62 @@
+slug,school,program_name,degree,field,country,city,url
+cmu-ms-mech-eng,Carnegie Mellon University,MS in Mechanical Engineering,MS,Mechanical Engineering,USA,Pittsburgh,https://www.meche.engineering.cmu.edu/education/graduate-programs/masters/index.html
+cmu-ms-civil-env-eng,Carnegie Mellon University,MS in Civil and Environmental Engineering,MS,Civil Engineering,USA,Pittsburgh,https://cee.engineering.cmu.edu/education/graduate/ms-programs/ms-cee.html
+#manual-cmu-ms-chem-eng,Carnegie Mellon University,MS in Chemical Engineering,MS,Chemical Engineering,USA,Pittsburgh,https://www.cheme.engineering.cmu.edu/education/graduate-programs/ms.html
+cmu-ms-biomed-eng,Carnegie Mellon University,MS in Biomedical Engineering,MS,Biomedical Engineering,USA,Pittsburgh,https://engineering.cmu.edu/education/graduate-studies/programs/bme.html
+cmu-ms-materials,Carnegie Mellon University,MS in Materials Science and Engineering,MS,Materials Science,USA,Pittsburgh,https://engineering.cmu.edu/education/graduate-studies/programs/mse.html
+cmu-ms-machine-learning,Carnegie Mellon University,MS in Machine Learning,MS,Data Science,USA,Pittsburgh,https://ml.cmu.edu/academics/primary-ms-machine-learning-masters
+cmu-mism,Carnegie Mellon University,Master of Information Systems Management (MISM),MISM,Information Systems,USA,Pittsburgh,https://www.heinz.cmu.edu/programs/information-systems-management-master
+bristol-msc-cs-conversion,University of Bristol,MSc Computer Science (Conversion),MSc,Computer Science,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-computer-science-conversion/
+bristol-msc-data-science,University of Bristol,MSc Data Science,MSc,Data Science,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-data-science/
+bristol-msc-ai,University of Bristol,MSc Artificial Intelligence,MSc,Data Science,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-artificial-intelligence/
+bristol-msc-structural-eng,University of Bristol,MSc Structural Engineering,MSc,Civil Engineering,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-structural-engineering/
+bristol-msc-math-sciences,University of Bristol,MSc Mathematical Sciences,MSc,Mathematics,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-mathematical-sciences/
+bristol-msc-eng-maths,University of Bristol,MSc Engineering Mathematics,MSc,Mathematics,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-engineering-mathematics/
+bristol-msc-finance-investment,University of Bristol,MSc Finance and Investment,MSc,Finance,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-finance-and-investment/
+bristol-msc-business-analytics,University of Bristol,MSc Business Analytics,MSc,Business Analytics,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-business-analytics/
+bristol-msc-economics,University of Bristol,MSc Economics,MSc,Economics,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-economics/
+bristol-msc-accounting-finance,University of Bristol,MSc Accounting and Finance,MSc,Accounting,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-accounting-and-finance/
+bristol-msc-management,University of Bristol,MSc Management,MSc,Management,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-management/
+bristol-msc-marketing,University of Bristol,MSc Marketing,MSc,Marketing,UK,Bristol,https://www.bristol.ac.uk/study/postgraduate/taught/msc-marketing/
+nyu-tandon-ms-mech-eng,New York University (Tandon),MS in Mechanical Engineering,MS,Mechanical Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/mechanical-engineering-ms
+nyu-tandon-ms-civil-eng,New York University (Tandon),MS in Civil Engineering,MS,Civil Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/civil-engineering-ms
+nyu-tandon-ms-ee,New York University (Tandon),MS in Electrical Engineering,MS,Electrical Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/electrical-engineering-ms
+nyu-tandon-ms-chem-eng,New York University (Tandon),MS in Chemical Engineering,MS,Chemical Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/chemical-engineering-ms
+nyu-tandon-ms-biomed-eng,New York University (Tandon),MS in Biomedical Engineering,MS,Biomedical Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/biomedical-engineering-ms
+nyu-tandon-ms-industrial-eng,New York University (Tandon),MS in Industrial Engineering,MS,Industrial Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/industrial-engineering-ms
+nyu-tandon-ms-comp-eng,New York University (Tandon),MS in Computer Engineering,MS,Electrical Engineering,USA,New York,https://engineering.nyu.edu/academics/programs/computer-engineering-ms
+nyu-stern-ms-accounting,New York University (Stern),MS in Accounting,MS,Accounting,USA,New York,https://www.stern.nyu.edu/programs-admissions/ms-accounting
+nyu-stern-ms-quant-econ,New York University (Stern),MS in Quantitative Economics,MS,Economics,USA,New York,https://www.stern.nyu.edu/experience-stern/about/departments-centers-initiatives/academic-departments/economics/academic-programs/ms-quantitative-economics
+kuleuven-mai,KU Leuven,Master of Artificial Intelligence,Advanced Master,Data Science,Belgium,Leuven,https://www.kuleuven.be/programmes/master-artificial-intelligence
+kuleuven-meng-cs,KU Leuven,Master of Engineering: Computer Science,MEng,Computer Science,Belgium,Leuven,https://www.kuleuven.be/programmes/master-engineering-computer-science
+kuleuven-msc-stats-ds,KU Leuven,Master of Statistics and Data Science,MSc,Statistics,Belgium,Leuven,https://onderwijsaanbod.kuleuven.be/opleidingen/e/SC_58938898
+kuleuven-msc-ee,KU Leuven,Master of Electrical Engineering,MSc,Electrical Engineering,Belgium,Leuven,https://www.kuleuven.be/programmes/master-electrical-engineering
+kuleuven-msc-mech-eng,KU Leuven,Master of Mechanical Engineering,MSc,Mechanical Engineering,Belgium,Leuven,https://www.kuleuven.be/programmes/master-mechanical-engineering
+kuleuven-msc-civil-eng,KU Leuven,Master of Civil Engineering,MSc,Civil Engineering,Belgium,Leuven,https://www.kuleuven.be/programmes/master-civil-engineering
+kuleuven-msc-chem-eng,KU Leuven,Master of Chemical Engineering,MSc,Chemical Engineering,Belgium,Leuven,https://www.kuleuven.be/programmes/master-chemical-engineering
+kuleuven-msc-biomed-eng,KU Leuven,Master of Biomedical Engineering,MSc,Biomedical Engineering,Belgium,Leuven,https://www.kuleuven.be/programmes/master-biomedical-engineering
+kuleuven-msc-materials,KU Leuven,Master of Materials Engineering,MSc,Materials Science,Belgium,Leuven,https://www.kuleuven.be/programmes/master-materials-engineering
+kuleuven-msc-math,KU Leuven,Master of Mathematics,MSc,Mathematics,Belgium,Leuven,https://www.kuleuven.be/programmes/master-mathematics
+kuleuven-msc-math-eng,KU Leuven,Master of Mathematical Engineering,MSc,Mathematics,Belgium,Leuven,https://www.kuleuven.be/programmes/master-mathematical-engineering
+kuleuven-msc-physics,KU Leuven,Master of Physics,MSc,Physics,Belgium,Leuven,https://www.kuleuven.be/programmes/master-physics
+kuleuven-msc-economics,KU Leuven,Master of Economics,MSc,Economics,Belgium,Leuven,https://www.kuleuven.be/programmes/master-economics
+kuleuven-msc-business-econ,KU Leuven,Master of Business Economics,MSc,Finance,Belgium,Leuven,https://www.kuleuven.be/programmes/master-business-economics
+kuleuven-msc-actuarial-fin-eng,KU Leuven,Master of Actuarial and Financial Engineering,MSc,Quantitative Finance,Belgium,Leuven,https://feb.kuleuven.be/eng/prospective-students/master-of-financial-and-actuarial-engineering
+kuleuven-msc-info-mgmt,KU Leuven,Master of Information Management,MSc,Information Systems,Belgium,Leuven,https://www.kuleuven.be/programmes/master-information-management
+uva-msc-cs,University of Amsterdam,MSc Computer Science,MSc,Computer Science,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/computer-science/computer-science.html
+uva-msc-ai,University of Amsterdam,MSc Artificial Intelligence,MSc,Data Science,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/artificial-intelligence/artificial-intelligence.html
+uva-msc-dsba,University of Amsterdam,MSc Data Science and Business Analytics,MSc,Business Analytics,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/data-science-and-business-analytics/data-science-and-business-analytics.html
+uva-msc-econometrics,University of Amsterdam,MSc Econometrics,MSc,Statistics,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/econometrics/econometrics.html
+uva-msc-economics,University of Amsterdam,MSc Economics,MSc,Economics,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/economics/economics.html
+uva-msc-finance,University of Amsterdam,MSc Finance,MSc,Finance,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/finance/finance.html
+uva-msc-stoch-fin-math,University of Amsterdam,MSc Stochastics and Financial Mathematics,MSc,Quantitative Finance,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/stochastics-and-financial-mathematics/stochastics-and-financial-mathematics.html
+uva-msc-accountancy-control,University of Amsterdam,MSc Accountancy and Control,MSc,Accounting,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/accountancy-and-control/accountancy-and-control.html
+uva-msc-business-admin,University of Amsterdam,MSc Business Administration,MSc,Management,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/business-administration/business-administration.html
+uva-msc-info-studies,University of Amsterdam,MSc Information Studies,MSc,Information Systems,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/information-studies/information-studies.html
+uva-msc-math,University of Amsterdam,MSc Mathematics,MSc,Mathematics,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/mathematics/mathematics.html
+uva-msc-physics,University of Amsterdam,MSc Physics,MSc,Physics,Netherlands,Amsterdam,https://www.uva.nl/en/programmes/masters/physics/physics.html
+lmu-msc-economics,Ludwig-Maximilians-Universität München,MSc Economics,MSc,Economics,Germany,Munich,https://www.en.master.econ.uni-muenchen.de/index.html
+lmu-msc-quant-econ,Ludwig-Maximilians-Universität München,MSc Quantitative Economics,MSc,Economics,Germany,Munich,https://www.en.mqe.econ.uni-muenchen.de/index.html
+lmu-msc-physics,Ludwig-Maximilians-Universität München,MSc Physics,MSc,Physics,Germany,Munich,https://www.physik.lmu.de/en/studies/study-programs/msc-physics/index.html
+lmu-msc-stats-ds,Ludwig-Maximilians-Universität München,MSc Statistics and Data Science,MSc,Statistics,Germany,Munich,https://www.statistik.uni-muenchen.de/studium/studieninfos/statistik_im_master/master_statistik/index.html
+lmu-msc-mmt,Ludwig-Maximilians-Universität München,MSc Management and Digital Technologies,MSc,Management,Germany,Munich,https://www.mmt.bwl.uni-muenchen.de/index.html
