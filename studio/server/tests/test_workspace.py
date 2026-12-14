@@ -478,7 +478,8 @@ def test_coaching_trials_use_only_fixed_examples(client, monkeypatch):
         pytest.fail("A trial must never invoke any model provider")
 
     monkeypatch.setattr(httpx.HTTPTransport, "handle_request", reject_network)
-    monkeypatch.setenv("OPENAI_COMPAT_ENABLED", "false")
+    for key in ("NEBIUS_API_KEY", "LLM_API_KEY"):
+        monkeypatch.delenv(key, raising=False)
     monkeypatch.setenv("OLLAMA_ENABLED", "false")
     assert client.get("coaching").status_code == 401
     signup(client)
@@ -568,17 +569,17 @@ def test_explicit_model_opt_in_and_payload_minimization(client, monkeypatch, lan
         return httpx.Response(200, json={"choices": [{"message": {"content": "Fixture only"}}]})
 
     monkeypatch.setattr(httpx.HTTPTransport, "handle_request", model_mock)
-    monkeypatch.setenv("OPENAI_COMPAT_ENABLED", "false")
-    monkeypatch.setenv("OPENAI_COMPAT_BASE_URL", "https://fixture.invalid/v1")
-    monkeypatch.setenv("OPENAI_COMPAT_API_KEY", secret)
-    monkeypatch.setenv("OPENAI_COMPAT_MODEL", "fixture-1")
+    for key in ("NEBIUS_API_KEY", "LLM_API_KEY"):
+        monkeypatch.delenv(key, raising=False)
+    monkeypatch.setenv("NEBIUS_BASE_URL", "https://fixture.invalid/v1")
+    monkeypatch.setenv("NEBIUS_MODEL_ID", "fixture-1")
     signup(client)
-    prefs = {"provider": "openai_compat", "model_enabled": True}
+    prefs = {"provider": "nebius", "model_enabled": True}
     assert client.patch("coaching/settings", json=prefs).status_code == 409
     assert (
         client.patch("coaching/settings", json={"api_key": "sensitive-placeholder"}).status_code == 422
     )
-    monkeypatch.setenv("OPENAI_COMPAT_ENABLED", "true")
+    monkeypatch.setenv("NEBIUS_API_KEY", secret)
     response = client.patch("coaching/settings", json=prefs)
     assert (
         response.status_code == 200

@@ -145,6 +145,7 @@
   "内置规则": "Built-in rules",
   "本地 Ollama": "Local Ollama",
   "OpenAI 兼容接口": "OpenAI-compatible API",
+  "Nebius Token Factory 开源模型": "Nebius Token Factory open models",
   "未找到该内置技能": "Built-in skill not found.",
   "此模型尚未在当前服务中配置": "This service is not configured for that model.",
   "该助手不支持这项技能": "This assistant does not support the skill.",

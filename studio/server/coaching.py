@@ -24,7 +24,26 @@ from storage import DB, CoachLog, CoachingSettings, DemoEntry, SkillInstall, Use
 router = APIRouter(prefix="/coaching", tags=["coaching"])
 CREDITS = 100
 Assistant = Literal["writer", "interview", "planner"]
-Provider = Literal["rules", "ollama", "openai_compat"]
+Provider = Literal["rules", "ollama", "nebius"]
+NEBIUS_URL = "https://api.tokenfactory.nebius.com/v1"
+NEBIUS_MODEL = "openai/gpt-oss-120b"
+
+
+def env(*keys, default=""):
+    """First non-empty value: NEBIUS_* names first, then the older LLM_* aliases used on Railway."""
+    for key in keys:
+        value = os.getenv(key, "").strip()
+        if value:
+            return value
+    return default
+
+
+def nebius():
+    return dict(
+        base_url=env("NEBIUS_BASE_URL", "LLM_BASE_URL", default=NEBIUS_URL).rstrip("/"),
+        api_key=env("NEBIUS_API_KEY", "LLM_API_KEY"),
+        model=env("NEBIUS_MODEL_ID", "LLM_MODEL", default=NEBIUS_MODEL),
+    )
 
 
 @dataclass(frozen=True)
@@ -247,14 +266,15 @@ def provider_choices():
     def configured(key):
         return os.getenv(key, "").strip().lower() in {"true", "1", "yes"}
 
-    def model(key):
-        value = os.getenv(key, "").strip()
+    def model(value):
+        value = value.strip()
         return value if re.fullmatch(r"[a-zA-Z0-9][a-zA-Z0-9_.:/-]{0,127}", value) else ""
 
-    local = model("OLLAMA_MODEL")
-    remote = model("OPENAI_COMPAT_MODEL")
+    local = model(os.getenv("OLLAMA_MODEL", ""))
+    remote_env = nebius()
+    remote = model(remote_env["model"])
     try:
-        url = urlsplit(os.getenv("OPENAI_COMPAT_BASE_URL", ""))
+        url = urlsplit(remote_env["base_url"])
         secure = (
             url.scheme == "https"
             and url.hostname
@@ -263,20 +283,17 @@ def provider_choices():
     except ValueError:
         secure = False
     local_ok = bool(configured("OLLAMA_ENABLED") and local and "cloud" not in local.casefold())
-    remote_ok = bool(
-        configured("OPENAI_COMPAT_ENABLED")
-        and remote
-        and secure
-        and os.getenv("OPENAI_COMPAT_API_KEY", "").strip()
-    )
+    # Nebius Token Factory is offered whenever the deployment has a key. Each account still has
+    # to enable it, and each run needs use_model plus consent. Without a key only rules run.
+    remote_ok = bool(remote and secure and remote_env["api_key"])
     return {
         "rules": dict(id="rules", label="内置规则", available=True, model=""),
         "ollama": dict(
             id="ollama", label="本地 Ollama", available=local_ok, model=local if local_ok else ""
         ),
-        "openai_compat": dict(
-            id="openai_compat",
-            label="OpenAI 兼容接口",
+        "nebius": dict(
+            id="nebius",
+            label="Nebius Token Factory 开源模型",
             available=remote_ok,
             model=remote if remote_ok else "",
         ),
@@ -335,11 +352,11 @@ def model_advice(provider, skill, feedback, questions, *, language):
             )
             value = result["message"]["content"]
         else:
-            endpoint = os.environ["OPENAI_COMPAT_BASE_URL"].rstrip("/") + "/chat/completions"
+            remote = nebius()
             result = send(
-                endpoint,
+                remote["base_url"] + "/chat/completions",
                 {"model": model, "messages": messages, "stream": False, "max_tokens": 400},
-                headers={"Authorization": "Bearer " + os.environ["OPENAI_COMPAT_API_KEY"]},
+                headers={"Authorization": "Bearer " + remote["api_key"]},
             )
             value = result["choices"][0]["message"]["content"]
     if not isinstance(value, str) or not value.strip():
@@ -363,7 +380,8 @@ def ledger(db, uid):
 def state(db, uid):
     options = provider_choices()
     settings = db.get(CoachingSettings, uid)
-    provider = settings.provider if settings else "rules"
+    # Settings saved before the Nebius switch may still say "openai_compat": show them as rules.
+    provider = settings.provider if settings and settings.provider in options else "rules"
     installs = list(db.scalars(select(SkillInstall).where(SkillInstall.user_id == uid)))
     entries, balance = ledger(db, uid)
     logs = db.scalars(
@@ -434,7 +452,7 @@ def settings(body: Preferences, db: DB, user: CurrentUser):
         prefs.model_enabled = body.model_enabled
     if prefs.provider == "rules":
         prefs.model_enabled = False
-    if prefs.model_enabled and not provider_choices()[prefs.provider]["available"]:
+    if prefs.model_enabled and not provider_choices().get(prefs.provider, {}).get("available"):
         raise HTTPException(409, "此模型尚未在当前服务中配置")
     db.commit()
     return state(db, user.id)
@@ -523,7 +541,7 @@ def review(body: Review, db: DB, user: CurrentUser):
             not prefs
             or not prefs.model_enabled
             or prefs.provider == "rules"
-            or not provider_choices()[prefs.provider]["available"]
+            or not provider_choices().get(prefs.provider, {}).get("available")
         ):
             raise HTTPException(409, "请先在账号设置中启用可用模型")
         provider = prefs.provider
@@ -579,6 +597,7 @@ def review(body: Review, db: DB, user: CurrentUser):
 
 
 ENDPOINTS = {
+    "Nebius Token Factory": NEBIUS_URL,
     "OpenAI": "https://api.openai.com/v1",
     "DeepSeek": "https://api.deepseek.com",
     "通义千问（中国内地）": "https://dashscope.aliyuncs.com/compatible-mode/v1",

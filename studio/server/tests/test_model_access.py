@@ -182,6 +182,7 @@ def test_rejects_arbitrary_services_and_malformed_keys_without_echo(client):
 @pytest.mark.parametrize(
     "service,url",
     [
+        ("Nebius Token Factory", "https://api.tokenfactory.nebius.com/v1/chat/completions"),
         ("OpenAI", "https://api.openai.com/v1/chat/completions"),
         ("DeepSeek", "https://api.deepseek.com/chat/completions"),
         (

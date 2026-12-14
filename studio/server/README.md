@@ -68,7 +68,7 @@ export INVITE_CODE="$(.venv/bin/python -c 'import secrets;print(secrets.token_ur
 - `POST /api/v1/coaching/run` 指定 skill_id 和 assistant。设置 trial 为 true 仅检查预设样例，不会调用模型。正式运行仅处理本次提交的 text，最多 20,000 字符。运行日志只存时间、技能、助手、模式、试用标记和结果状态，不存输入和回复。
 - 默认只使用内置规则。可选模型需先由部署者显式设置环境变量，再由用户在 `PATCH /api/v1/coaching/settings` 中启用提供商，并在本次请求中同时确认 use_model 与 consent。模型仅获得内置建议与问题，不会收到学生原文或档案。前端可用标识表示环境配置齐全，实际模型状态在执行时检查。
 - Ollama 需设置 `OLLAMA_ENABLED=true` 和 `OLLAMA_MODEL`，仅访问后端本机 127.0.0.1 端口 11434。使用前须先在本机装好模型。服务会检查本机模型信息，不代为下载，也不会自动切换到其他提供商。
-- OpenAI 兼容接口默认关闭。只有配置 `OPENAI_COMPAT_ENABLED=true`、`OPENAI_COMPAT_BASE_URL`（受信任的 HTTPS 根路径，通常以 /v1 结尾）、`OPENAI_COMPAT_MODEL`、`OPENAI_COMPAT_API_KEY` 后才能选择调用。真实模型调用可能产生第三方费用，独立于模拟点数。密钥只通过部署环境注入。测试使用内存 HTTP 替身，不依赖真实凭据。
+- 远程模型使用 Nebius Token Factory（OpenAI 兼容接口，默认 `https://api.tokenfactory.nebius.com/v1`，模型 `openai/gpt-oss-120b`）。部署环境设置 `NEBIUS_API_KEY` 后才能选择，可用 `NEBIUS_BASE_URL`、`NEBIUS_MODEL_ID` 覆盖；也接受主仓库在 Railway 上使用的旧别名 `LLM_API_KEY`、`LLM_BASE_URL`、`LLM_MODEL`。未设置密钥时只运行内置规则。真实模型调用可能产生第三方费用，独立于模拟点数。密钥只通过部署环境注入。测试使用内存 HTTP 替身，不依赖真实凭据。
 
 ## 本机邮箱导入和恢复演练
 

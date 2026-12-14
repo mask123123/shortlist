@@ -10,6 +10,9 @@ x-api: &api
     ALLOWED_ORIGINS: http://127.0.0.1:${SHORTLIST_PORT:-18379},http://localhost:${SHORTLIST_PORT:-18379}
     CATALOG_REPORT: /home/shortlist/monitor/report.json
     COOKIE_SECURE: 'false'
+    NEBIUS_API_KEY: ${NEBIUS_API_KEY:-}
+    NEBIUS_BASE_URL: ${NEBIUS_BASE_URL:-}
+    NEBIUS_MODEL_ID: ${NEBIUS_MODEL_ID:-}
 services:
   db:
     image: postgres:17.6-alpine
