@@ -1,0 +1,12 @@
+node_modules/
+.expo/
+dist/
+ios/
+android/
+.env*
+*.jks
+*.keystore
+*.p12
+*.p8
+*.mobileprovision
+*.tsbuildinfo

@@ -1,0 +1,5065 @@
+[
+  {
+    "slug": "cityu-ma-gbm",
+    "school": "City University of Hong Kong",
+    "name": "MA Global Business Management",
+    "field": "Management",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-management/p07",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$13,300 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 490",
+    "courses": [
+      {
+        "name": "Business Ethics & Social Responsibility",
+        "type": "core"
+      },
+      {
+        "name": "Financial Statement Analysis in Global Context",
+        "type": "core"
+      },
+      {
+        "name": "Finance for the Global Manager",
+        "type": "core"
+      },
+      {
+        "name": "Global Human Resources Management",
+        "type": "core"
+      },
+      {
+        "name": "Cross-Cultural Negotiation",
+        "type": "core"
+      },
+      {
+        "name": "Managing International Business",
+        "type": "core"
+      },
+      {
+        "name": "Strategic Management and Business Policy",
+        "type": "core"
+      },
+      {
+        "name": "Global Business Leadership",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-ma-intacct",
+    "school": "City University of Hong Kong",
+    "name": "MA International Accounting",
+    "field": "Accounting",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-accountancy/p02",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$11,600 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Accounting Information Systems",
+        "type": "core"
+      },
+      {
+        "name": "Advanced International Financial Accounting",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Taxation",
+        "type": "core"
+      },
+      {
+        "name": "Corporate Governance",
+        "type": "core"
+      },
+      {
+        "name": "Financial Management",
+        "type": "core"
+      },
+      {
+        "name": "International Financial Management",
+        "type": "core"
+      },
+      {
+        "name": "International Financial Statement Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Management Accounting Issues in Multinational Enterprises",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-ai",
+    "school": "City University of Hong Kong",
+    "name": "MSc Artificial Intelligence",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p75",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-05-31"
+      }
+    ],
+    "tuition_text": "HK$12,900 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Artificial Intelligence",
+        "type": "core"
+      },
+      {
+        "name": "Intelligent Systems",
+        "type": "core"
+      },
+      {
+        "name": "Machine Learning: Algorithms and Applications",
+        "type": "core"
+      },
+      {
+        "name": "Seminar on AI Ethics",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-aib",
+    "school": "City University of Hong Kong",
+    "name": "MSc Artificial Intelligence in Business",
+    "field": "Information Systems",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p85",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-05-31"
+      }
+    ],
+    "tuition_text": "HK$13,100 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "AI Ethics and Regulations",
+        "type": "core"
+      },
+      {
+        "name": "Generative Artificial Intelligence for Business",
+        "type": "core"
+      },
+      {
+        "name": "Artificial Intelligence for Business Applications",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-bda",
+    "school": "City University of Hong Kong",
+    "name": "MSc Business and Data Analytics",
+    "field": "Business Analytics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/college-of-business/p84",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-04-30"
+      }
+    ],
+    "tuition_text": "HK$12,000 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Database Management Systems",
+        "type": "core"
+      },
+      {
+        "name": "Data Visualization",
+        "type": "core"
+      },
+      {
+        "name": "Statistical Data Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Data Mining",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-bis",
+    "school": "City University of Hong Kong",
+    "name": "MSc Business Information Systems (Financial and Intelligent Technology Stream)",
+    "field": "Information Systems",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-information-systems/p05b",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-05-31"
+      }
+    ],
+    "tuition_text": "HK$11,000 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450"
+  },
+  {
+    "slug": "cityu-msc-bme",
+    "school": "City University of Hong Kong",
+    "name": "MSc Biomedical Engineering",
+    "field": "Biomedical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-biomedicine/department-of-biomedical-engineering/p69",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$7,600 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450"
+  },
+  {
+    "slug": "cityu-msc-cie",
+    "school": "City University of Hong Kong",
+    "name": "MSc Computer and Information Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p59",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$9,300 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450"
+  },
+  {
+    "slug": "cityu-msc-civil-infra",
+    "school": "City University of Hong Kong",
+    "name": "MSc Civil Infrastructure and Building Sustainability",
+    "field": "Civil Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-architecture-and-civil-engineering/p60",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$8,200 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450"
+  },
+  {
+    "slug": "cityu-msc-cs",
+    "school": "City University of Hong Kong",
+    "name": "MSc Computer Science",
+    "field": "Computer Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-computer-science/p53",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-05-31"
+      }
+    ],
+    "tuition_text": "HK$10,100 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Computer Networks and Internets",
+        "type": "core"
+      },
+      {
+        "name": "Software Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Data Engineering",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-ds",
+    "school": "City University of Hong Kong",
+    "name": "MSc Data Science",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-computing/department-of-data-science/p70",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$11,400 per credit",
+    "english_policy": "IELTS 6.5 或 TOEFL iBT 79/4.5 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Exploratory Data Analysis and Visualization",
+        "type": "core"
+      },
+      {
+        "name": "Research Projects for Data Science",
+        "type": "core"
+      },
+      {
+        "name": "Statistical Machine Learning I",
+        "type": "core"
+      },
+      {
+        "name": "Statistical Machine Learning II",
+        "type": "core"
+      },
+      {
+        "name": "Storing and Retrieving Data",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-econ",
+    "school": "City University of Hong Kong",
+    "name": "MSc Applied Economics",
+    "field": "Economics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-economics-and-finance/p13",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$11,800 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 490",
+    "courses": [
+      {
+        "name": "Advanced Econometrics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Microeconomics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Macroeconomics",
+        "type": "core"
+      },
+      {
+        "name": "Professional Seminars in Applied Economics",
+        "type": "core"
+      },
+      {
+        "name": "Quantitative Methods in Economics",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-eee",
+    "school": "City University of Hong Kong",
+    "name": "MSc Electrical and Electronic Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-electrical-engineering/p54",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$9,300 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450"
+  },
+  {
+    "slug": "cityu-msc-engmgmt",
+    "school": "City University of Hong Kong",
+    "name": "MSc Engineering Management",
+    "field": "Industrial Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-systems-engineering/p56",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$8,400 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Operations Management",
+        "type": "core"
+      },
+      {
+        "name": "Engineering Management Principles and Concepts",
+        "type": "core"
+      },
+      {
+        "name": "Technological Innovation and Entrepreneurship",
+        "type": "core"
+      },
+      {
+        "name": "Managerial Decision-making Systems with Artificial Intelligence",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-finance",
+    "school": "City University of Hong Kong",
+    "name": "MSc Finance",
+    "field": "Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-economics-and-finance/p04",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$13,400 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 490",
+    "courses": [
+      {
+        "name": "Corporate Finance",
+        "type": "core"
+      },
+      {
+        "name": "Derivatives and Risk Management",
+        "type": "core"
+      },
+      {
+        "name": "Financial Econometrics",
+        "type": "core"
+      },
+      {
+        "name": "Investments",
+        "type": "core"
+      },
+      {
+        "name": "Professional Seminars in Finance",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Corporate Finance",
+        "type": "core"
+      },
+      {
+        "name": "Fixed Income Securities",
+        "type": "core"
+      },
+      {
+        "name": "International Financial Management",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-marketing",
+    "school": "City University of Hong Kong",
+    "name": "MSc Marketing",
+    "field": "Marketing",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-marketing/p18",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-06-02"
+      }
+    ],
+    "tuition_text": "HK$12,650 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Marketing Strategy and Planning",
+        "type": "core"
+      },
+      {
+        "name": "Consumer/Buyer Behaviour",
+        "type": "core"
+      },
+      {
+        "name": "Applied Marketing Research",
+        "type": "core"
+      },
+      {
+        "name": "Marketing Innovation and Practicum",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Marketing Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Marketing Engineering",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-matsci",
+    "school": "City University of Hong Kong",
+    "name": "MSc Materials Science and Engineering",
+    "field": "Materials Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-materials-science-and-engineering/p58",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$8,300 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Instrumentation for Materials Characterization",
+        "type": "core"
+      },
+      {
+        "name": "Structure and Deformation of Materials",
+        "type": "core"
+      },
+      {
+        "name": "Quantum Theory of Semiconductors",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-mech-eng",
+    "school": "City University of Hong Kong",
+    "name": "MSc Mechanical Engineering",
+    "field": "Mechanical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-engineering/department-of-mechanical-engineering/p66",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-05-31"
+      }
+    ],
+    "tuition_text": "HK$8,600 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Applied Engineering Mechanics",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-mgmt-innov",
+    "school": "City University of Hong Kong",
+    "name": "MSc Management and Innovation",
+    "field": "Management",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/en/pg/programme/program-list/2027/college-of-business/department-of-management/p19",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$13,300 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Management and Organizations",
+        "type": "core"
+      },
+      {
+        "name": "Strategic Management",
+        "type": "core"
+      },
+      {
+        "name": "Global Business Leadership",
+        "type": "core"
+      },
+      {
+        "name": "People Analytics",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-pacg",
+    "school": "City University of Hong Kong",
+    "name": "MSc Professional Accounting and Corporate Governance",
+    "field": "Accounting",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/department-of-accountancy/p10",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$11,600 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Accounting Information Systems",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Taxation",
+        "type": "core"
+      },
+      {
+        "name": "Corporate Governance",
+        "type": "core"
+      },
+      {
+        "name": "Law Relating to Business and Companies",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msc-physics",
+    "school": "City University of Hong Kong",
+    "name": "MSc Physics with Data Modelling and Quantum Technologies",
+    "field": "Physics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-science/department-of-physics/p50",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$7,100 per credit",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 79/4 或 CET-6 450",
+    "courses": [
+      {
+        "name": "Introduction to Quantum Technology",
+        "type": "core"
+      },
+      {
+        "name": "Data Acquisition and Processing Skills for Physicists I",
+        "type": "core"
+      },
+      {
+        "name": "Machine Learning in Physics",
+        "type": "core"
+      },
+      {
+        "name": "Modern Topics in Physics",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "cityu-msfe",
+    "school": "City University of Hong Kong",
+    "name": "MSc Financial Engineering",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cb.cityu.edu.hk/masters/our-programmes/department-of-economics-and-finance/msc-financial-engineering",
+    "duration_months": 12.0,
+    "cycle": "2027",
+    "deadlines": [
+      {
+        "round": "Final (from search snippet)",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$402,000",
+    "english_policy": "TOEFL 79 / IELTS 6.0 / CET6",
+    "requirements": "Bachelor's; strong quantitative foundation; 1+ year work experience preferred"
+  },
+  {
+    "slug": "cityu-msfms",
+    "school": "City University of Hong Kong",
+    "name": "MSc Financial Mathematics and Statistics",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-science/department-of-mathematics/p68",
+    "duration_months": 12.0,
+    "cycle": "2027",
+    "deadlines": [
+      {
+        "round": "Local & non-local",
+        "date": "2027-01-31"
+      }
+    ],
+    "tuition_text": "HK$9,100 per credit (search snippet); 30-31 credits",
+    "english_policy": "TOEFL 79 (or 4 new scale)",
+    "requirements": "Degree in maths, physics, statistics, CS, engineering, or economics / finance / actuarial science"
+  },
+  {
+    "slug": "cuhk-fintech",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Financial Technology",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://fintech.erg.cuhk.edu.hk/",
+    "duration_months": 12.0,
+    "cycle": "2027-28",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-10-02"
+      },
+      {
+        "round": "Round 2",
+        "date": "2026-11-06"
+      },
+      {
+        "round": "Round 3",
+        "date": "2026-12-31"
+      },
+      {
+        "round": "Round 4",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$395,000 (2027-28)",
+    "requirements": "Calculus, linear algebra, probability; one programming language; engineering / science / maths / finance degree",
+    "application_url": "https://fintech.erg.cuhk.edu.hk/node/43"
+  },
+  {
+    "slug": "cuhk-maccountancy",
+    "school": "The Chinese University of Hong Kong",
+    "name": "Master of Accountancy",
+    "field": "Accounting",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/business-administration/master-accountancy",
+    "tuition_text": "HK$420,000 for the whole programme; HK$360,000 for the whole programme",
+    "test_policy": "GMAT/GRE scores are not mandatory, but a good GMAT/GRE score will strengthen the application"
+  },
+  {
+    "slug": "cuhk-msc-ai",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Artificial Intelligence",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-artificial-intelligence",
+    "deadlines": [
+      {
+        "round": "1st round",
+        "date": "2026-10-02"
+      },
+      {
+        "round": "2nd round",
+        "date": "2026-11-06"
+      },
+      {
+        "round": "3rd round",
+        "date": "2026-12-31"
+      },
+      {
+        "round": "Final round",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$395,000 by 3 installments; HK$395,000 by 6 installments",
+    "requirements": "Preferably a bachelor's degree in Engineering or Science discipline, or at least two years of post-qualification working experience for applicants with a Bachelor's degree in other disciplines"
+  },
+  {
+    "slug": "cuhk-msc-bme",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Biomedical Engineering",
+    "field": "Biomedical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-biomedical-engineering",
+    "tuition_text": "HK$240,000 by 2 installments; HK$240,000 by 5 installments",
+    "requirements": "Bachelor's degree in a relevant Engineering, Science, or Medical discipline, or equivalent qualifications or relevant experience"
+  },
+  {
+    "slug": "cuhk-msc-cs",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Computer Science",
+    "field": "Computer Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-computer-science",
+    "tuition_text": "HK$300,000 by 2 installments; HK$260,000 by 4 installments",
+    "requirements": "Bachelor's degree in Computer Science, Computer Engineering or related fields"
+  },
+  {
+    "slug": "cuhk-msc-ee",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Electronic Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-electronic-engineering",
+    "deadlines": [
+      {
+        "round": "1st round",
+        "date": "2026-09-28"
+      },
+      {
+        "round": "2nd round",
+        "date": "2026-10-26"
+      },
+      {
+        "round": "3rd round",
+        "date": "2026-11-20"
+      },
+      {
+        "round": "4th round",
+        "date": "2027-01-18"
+      }
+    ],
+    "tuition_text": "HK$270,000 for the whole programme",
+    "requirements": "Bachelor's degree in Electrical Engineering, Electronic Engineering, Information Engineering or Computer Engineering; other first degrees such as Physics or Mechanical Engineering may be considered with some background in electronic engineering"
+  },
+  {
+    "slug": "cuhk-msc-finance",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Finance",
+    "field": "Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.bschool.cuhk.edu.hk/programmes/mscfin/",
+    "duration_months": 12.0,
+    "test_policy": "GMAT / GRE not mandatory",
+    "requirements": "Bachelor's degree with Second Class honours or an average grade of B from a recognised university, or an equivalent professional qualification",
+    "courses": [
+      {
+        "name": "Advanced Financial Management",
+        "type": "core"
+      },
+      {
+        "name": "Derivatives Markets",
+        "type": "core"
+      },
+      {
+        "name": "Investment and Portfolio Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Quantitative Methods in Finance",
+        "type": "core"
+      },
+      {
+        "name": "Corporate Financial Reporting",
+        "type": "core"
+      },
+      {
+        "name": "Economics for Finance Practice",
+        "type": "core"
+      },
+      {
+        "name": "Python in Finance",
+        "type": "core"
+      },
+      {
+        "name": "Behavioral Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Cases in Corporate Finance & Investment Practices",
+        "type": "elective"
+      },
+      {
+        "name": "Commercial Banking",
+        "type": "elective"
+      },
+      {
+        "name": "Credit & Financing: Flow, Structured and Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Econometrics",
+        "type": "elective"
+      },
+      {
+        "name": "Foreign Exchange in Theory and Practice",
+        "type": "elective"
+      },
+      {
+        "name": "Impact Investment",
+        "type": "elective"
+      },
+      {
+        "name": "Machine Learning in Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Mergers and Acquisitions",
+        "type": "elective"
+      },
+      {
+        "name": "Quantitative Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Wealth Management",
+        "type": "elective"
+      },
+      {
+        "name": "Capital Markets",
+        "type": "elective"
+      },
+      {
+        "name": "China Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Fixed-income Securities Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Fundamentals of Derivatives Trading Strategies",
+        "type": "elective"
+      },
+      {
+        "name": "Law and the Securities Markets",
+        "type": "elective"
+      },
+      {
+        "name": "Mathematical Financial Modeling and Structured Solutions",
+        "type": "elective"
+      },
+      {
+        "name": "Monetary Policy",
+        "type": "elective"
+      },
+      {
+        "name": "Venture Capital & Private Equity",
+        "type": "elective"
+      }
+    ],
+    "credits": "36 credits (full-time)",
+    "structure": "Full-time: 36 credits of coursework, comprising 7 core courses and 15 credits of elective. Part-time: 30 credits, 5 core courses and 15 credits of elective."
+  },
+  {
+    "slug": "cuhk-msc-ie",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Information Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-information-engineering",
+    "deadlines": [
+      {
+        "round": "1st round",
+        "date": "2026-09-30"
+      },
+      {
+        "round": "2nd round",
+        "date": "2026-11-30"
+      },
+      {
+        "round": "3rd round",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$284,000 by 2 installments; HK$242,500 by 3 installments",
+    "requirements": "Bachelor's degree in engineering, science, or related fields, normally with Second Class Honours or higher, or an average grade of B or better"
+  },
+  {
+    "slug": "cuhk-msc-mae",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Mechanical and Automation Engineering",
+    "field": "Mechanical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-mechanical-and-automation-engineering",
+    "tuition_text": "HK$270,778 by 2 installments; HK$270,778 by 4 installments",
+    "requirements": "Bachelor's degree in engineering or a science discipline, normally with Second Class Honours or higher, or an average grade of B or better"
+  },
+  {
+    "slug": "cuhk-msc-marketing",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Marketing",
+    "field": "Marketing",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.bschool.cuhk.edu.hk/programmes/mscmkt/",
+    "duration_months": 12.0,
+    "test_policy": "GMAT / GRE scores are not mandatory, but a good GMAT / GRE score will strengthen the application",
+    "requirements": "A bachelor's degree with Second Class honours or achieving an average grade of B from a recognised university, or an equivalent professional qualification",
+    "courses": [
+      {
+        "name": "Marketing Management",
+        "type": "core"
+      },
+      {
+        "name": "Buyer Behaviour",
+        "type": "core"
+      },
+      {
+        "name": "Marketing Research",
+        "type": "core"
+      },
+      {
+        "name": "Digital Marketing",
+        "type": "core"
+      },
+      {
+        "name": "AI and Machine Learning in Marketing",
+        "type": "core"
+      },
+      {
+        "name": "Customer Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Analytics for Strategic Marketing Decisions",
+        "type": "core"
+      },
+      {
+        "name": "AI and Social Media",
+        "type": "core"
+      },
+      {
+        "name": "Managing Service Excellence",
+        "type": "core"
+      },
+      {
+        "name": "Integrated Marketing Communication",
+        "type": "core"
+      },
+      {
+        "name": "Behavioral Decision Making",
+        "type": "core"
+      },
+      {
+        "name": "Strategic Brand Management",
+        "type": "core"
+      },
+      {
+        "name": "AI and Big Data Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "e-Platform Entrepreneurship",
+        "type": "elective"
+      },
+      {
+        "name": "Global Marketing Management",
+        "type": "elective"
+      },
+      {
+        "name": "Practicum in AI and Quantitative Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Practicum in Strategic Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Art of Sales and Sales Management",
+        "type": "elective"
+      },
+      {
+        "name": "Strategic Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Business Negotiation",
+        "type": "elective"
+      },
+      {
+        "name": "Current Topics in Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Organisational Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Practicum in Managerial Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Pricing Analytics",
+        "type": "elective"
+      },
+      {
+        "name": "Special Topics in Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Business Field Study",
+        "type": "elective"
+      }
+    ],
+    "credits": "36 credits",
+    "structure": "36 credits: 4 core courses, 4 concentration required courses and 4 elective courses worth 3 credits each; concentrations in AI and Quantitative Marketing or Managerial Marketing."
+  },
+  {
+    "slug": "cuhk-msc-math",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Mathematics",
+    "field": "Mathematics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-mathematics",
+    "deadlines": [
+      {
+        "round": "Priority round",
+        "date": "2027-01-31"
+      },
+      {
+        "round": "Final round",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "HK$168,960 per annum"
+  },
+  {
+    "slug": "cuhk-msc-physics",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Physics",
+    "field": "Physics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-physics",
+    "tuition_text": "HK$199,200 per annum",
+    "requirements": "Bachelor's degree in Science or Engineering, or sufficient preparation in Physics if first degree is in other disciplines"
+  },
+  {
+    "slug": "cuhk-msc-seem",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Systems Engineering and Engineering Management",
+    "field": "Industrial Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/engineering/msc-systems-engineering-and-engineering-management",
+    "tuition_text": "HK$280,000 for the whole programme",
+    "requirements": "Bachelor's degree in engineering, science, business administration or related fields, normally with Second Class Honours or higher, or an average grade of B or better"
+  },
+  {
+    "slug": "cuhk-msc-stats-ds",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Advanced Studies in Statistics and Data Science",
+    "field": "Statistics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-advanced-studies-statistics-and-data-science",
+    "deadlines": [
+      {
+        "round": "Priority round",
+        "date": "2026-12-31"
+      },
+      {
+        "round": "Final round",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$231,000 per annum",
+    "requirements": "Bachelor degree with second class honours or above in Statistics or related subjects"
+  },
+  {
+    "slug": "cuhk-rms",
+    "school": "The Chinese University of Hong Kong",
+    "name": "MSc in Risk Management Science and Data Analytics",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.rmda.cuhk.edu.hk",
+    "duration_months": 12.0,
+    "deadlines": [
+      {
+        "round": "Priority",
+        "date": "2026-12-31"
+      },
+      {
+        "round": "Final",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "HK$202,000 per annum (year not stated)",
+    "requirements": "2nd class honours+ in business, science, finance, economics, engineering; interview",
+    "application_url": "https://www.gs.cuhk.edu.hk/programmes/science/msc-risk-management-science-and-data-analytics"
+  },
+  {
+    "slug": "hkbu-mathfin",
+    "school": "Hong Kong Baptist University",
+    "name": "MSc in Mathematical Finance",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://ar.hkbu.edu.hk/tpg-admissions/programmes/master-of-science-msc-in-mathematical-finance",
+    "duration_months": 12.0,
+    "cycle": "Sept 2027",
+    "deadlines": [
+      {
+        "round": "Non-local",
+        "date": "2027-06-07"
+      },
+      {
+        "round": "Local",
+        "date": "2027-07-30"
+      }
+    ],
+    "tuition_text": "HK$230,000 per programme",
+    "english_policy": "TOEFL 79 / IELTS 6.0",
+    "requirements": "Bachelor's in maths, statistics, CS, physics, engineering, business or related"
+  },
+  {
+    "slug": "hku-ftda",
+    "school": "The University of Hong Kong",
+    "name": "MSc in Financial Technology and Data Analytics",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscftda.cds.hku.hk",
+    "cycle": "2027/28",
+    "deadlines": [
+      {
+        "round": "Round (Dec)",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Final round",
+        "date": "2027-04-30"
+      }
+    ],
+    "tuition_text": "HK$375,000 non-local; HK$275,000 local (2027/28)",
+    "application_url": "https://mscftda.cds.hku.hk/Admission/Application"
+  },
+  {
+    "slug": "hku-maccounting",
+    "school": "The University of Hong Kong",
+    "name": "Master of Accounting",
+    "field": "Accounting",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.hkubs.hku.hk/our-programmes/master-of-accounting/",
+    "cycle": "2027 intake",
+    "english_policy": "IELTS/TOEFL taken within two years prior to September 1 of each admissions year if not from an English-medium university",
+    "courses": [
+      {
+        "name": "Financial Accounting Foundation",
+        "type": "core"
+      },
+      {
+        "name": "Management Accounting",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Financial Accounting",
+        "type": "core"
+      },
+      {
+        "name": "Taxation Framework and Planning",
+        "type": "core"
+      },
+      {
+        "name": "Legal and Ethical Environment of Business",
+        "type": "core"
+      },
+      {
+        "name": "Accounting Data and Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Auditing and Corporate Services",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Analytics and Big Data in Accounting",
+        "type": "core"
+      },
+      {
+        "name": "Accounting for Business Valuation and Contracting",
+        "type": "core"
+      },
+      {
+        "name": "ESG Reporting: Concepts and Practices",
+        "type": "core"
+      },
+      {
+        "name": "Financial Markets Regulations and Compliance",
+        "type": "elective"
+      },
+      {
+        "name": "International Tax and Transfer Pricing",
+        "type": "elective"
+      },
+      {
+        "name": "Principles of Management",
+        "type": "elective"
+      },
+      {
+        "name": "Corporate Finance",
+        "type": "elective"
+      }
+    ],
+    "credits": "72 credits",
+    "structure": "Pre-programme boot camp, fundamental core courses, stream core course, electives and a capstone course; 14 courses in total."
+  },
+  {
+    "slug": "hku-meconomics",
+    "school": "The University of Hong Kong",
+    "name": "Master of Economics",
+    "field": "Economics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.hkubs.hku.hk/our-programmes/master-of-economics/",
+    "requirements": "Candidates admitted without an economics background complete a summer preparatory programme",
+    "courses": [
+      {
+        "name": "Applied Econometrics",
+        "type": "core"
+      },
+      {
+        "name": "Microeconomic Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Macroeconomic Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Microeconomics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Macroeconomics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Econometrics",
+        "type": "core"
+      },
+      {
+        "name": "Computation and Analysis of Economic Data",
+        "type": "elective"
+      },
+      {
+        "name": "Causal Inference",
+        "type": "elective"
+      },
+      {
+        "name": "Applied Machine Learning",
+        "type": "elective"
+      },
+      {
+        "name": "Digital Economy and Big Data Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Textual Analysis for Economists",
+        "type": "elective"
+      },
+      {
+        "name": "International Macroeconomics and Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Economic Policy I",
+        "type": "elective"
+      },
+      {
+        "name": "Economic Policy II",
+        "type": "elective"
+      },
+      {
+        "name": "Programme Evaluation for Policy Makers",
+        "type": "elective"
+      },
+      {
+        "name": "Economic Growth and Development",
+        "type": "elective"
+      },
+      {
+        "name": "Introduction to Housing Markets",
+        "type": "elective"
+      },
+      {
+        "name": "Economic Policy III",
+        "type": "elective"
+      },
+      {
+        "name": "Game Theory and Applications",
+        "type": "elective"
+      },
+      {
+        "name": "Selected Topics in Macroeconomics I",
+        "type": "elective"
+      }
+    ],
+    "structure": "Core courses, stream core courses (Data Analysis, Policy Analysis or Theory stream), electives and a capstone course."
+  },
+  {
+    "slug": "hku-mfin",
+    "school": "The University of Hong Kong",
+    "name": "Master of Finance",
+    "field": "Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.hkubs.hku.hk/our-programmes/master-of-finance/",
+    "cycle": "2027 intake",
+    "courses": [
+      {
+        "name": "Financial Statement Analysis and Business Ethical Standards",
+        "type": "core"
+      },
+      {
+        "name": "Investment Analysis and Portfolio Management",
+        "type": "core"
+      },
+      {
+        "name": "Corporate Finance and Asset Valuation",
+        "type": "core"
+      },
+      {
+        "name": "Economics for Financial Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Spreadsheet Modelling in Finance",
+        "type": "core"
+      },
+      {
+        "name": "Derivative Securities",
+        "type": "core"
+      },
+      {
+        "name": "Mathematical Techniques in Finance",
+        "type": "core"
+      },
+      {
+        "name": "Fixed Income Securities and Interest Rate Modelling",
+        "type": "core"
+      },
+      {
+        "name": "Credit Risk",
+        "type": null
+      },
+      {
+        "name": "Green Finance and ESG",
+        "type": "elective"
+      }
+    ],
+    "credits": "72 credits (single concentration)",
+    "structure": "Single concentration requires 12 courses (72 credits) across fundamental core, advanced core, stream core, capstone and elective courses; three streams: Corporate Finance, Financial Engineering, Risk Management."
+  },
+  {
+    "slug": "hku-mfin-fintech",
+    "school": "The University of Hong Kong",
+    "name": "Master of Finance in Financial Technology",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.hkubs.hku.hk/?p=13473",
+    "cycle": "2027",
+    "tuition_text": "HK$508,000 (2027, proposed)",
+    "english_policy": "TOEFL 80 / IELTS 6",
+    "test_policy": "Not required",
+    "requirements": "Bachelor's; CS / engineering / maths / physics / statistics preferred",
+    "application_url": "https://masters.hkubs.hku.hk/admissions/"
+  },
+  {
+    "slug": "hku-msc-ba",
+    "school": "The University of Hong Kong",
+    "name": "MSc in Business Analytics",
+    "field": "Business Analytics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.hkubs.hku.hk/our-programmes/master-of-science-in-business-analytics/",
+    "requirements": "Applicants from all fields welcome; strong STEM and business background an advantage. Optional boot camp covers maths, statistics and programming.",
+    "courses": [
+      {
+        "name": "Python for Data Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Business Statistics",
+        "type": "core"
+      },
+      {
+        "name": "Decision Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Operations Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Capstone Course",
+        "type": "capstone"
+      },
+      {
+        "name": "Deep Learning",
+        "type": "elective"
+      },
+      {
+        "name": "Forecasting and Predictive Analytics",
+        "type": "elective"
+      },
+      {
+        "name": "Machine Learning",
+        "type": "elective"
+      },
+      {
+        "name": "Optimization and Reinforcement Learning",
+        "type": "elective"
+      },
+      {
+        "name": "Applied Large Language Models",
+        "type": "elective"
+      },
+      {
+        "name": "Big Data Analytics on the Cloud",
+        "type": "elective"
+      },
+      {
+        "name": "Ethics in Artificial Intelligence",
+        "type": "elective"
+      },
+      {
+        "name": "Generative Artificial Intelligence",
+        "type": "elective"
+      },
+      {
+        "name": "Quantitative Trading",
+        "type": "elective"
+      },
+      {
+        "name": "A/B Testing in Product Management",
+        "type": "elective"
+      },
+      {
+        "name": "Business Simulation",
+        "type": "elective"
+      },
+      {
+        "name": "Database Design and Management",
+        "type": "elective"
+      },
+      {
+        "name": "Digital Experimentation Methods",
+        "type": "elective"
+      }
+    ],
+    "credits": "60 credits",
+    "structure": "10 courses: core courses, electives (AI stream and Management Consulting stream) and a capstone course, with an optional 36-hour boot camp."
+  },
+  {
+    "slug": "hku-msc-marketing",
+    "school": "The University of Hong Kong",
+    "name": "MSc in Marketing",
+    "field": "Marketing",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://masters.hkubs.hku.hk/our-programmes/master-of-science-in-marketing/",
+    "cycle": "2027 intake",
+    "english_policy": "TOEFL/IELTS required if not from an English-medium university",
+    "test_policy": "GMAT/GRE not required, but good score favourably considered",
+    "courses": [
+      {
+        "name": "Marketing Management",
+        "type": "core"
+      },
+      {
+        "name": "Consumer Insights",
+        "type": "core"
+      },
+      {
+        "name": "Applied Marketing Research and Metrics",
+        "type": "core"
+      },
+      {
+        "name": "Digital Marketing",
+        "type": "core"
+      },
+      {
+        "name": "China Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Organizational Leadership",
+        "type": "elective"
+      },
+      {
+        "name": "Selective Topic in Marketing Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "International Study Field Trip",
+        "type": "elective"
+      },
+      {
+        "name": "Data and AI Transformation",
+        "type": "elective"
+      },
+      {
+        "name": "Service Marketing and Management",
+        "type": "elective"
+      },
+      {
+        "name": "New Product Strategies",
+        "type": "elective"
+      },
+      {
+        "name": "Branding Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "Advertising and Integrated Marketing Communication",
+        "type": "elective"
+      },
+      {
+        "name": "Global Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Entrepreneurial Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Customer Management",
+        "type": "elective"
+      },
+      {
+        "name": "ESG and Marketing for Social Impact",
+        "type": "elective"
+      },
+      {
+        "name": "Platform Business Models and the Sharing Economy",
+        "type": "elective"
+      },
+      {
+        "name": "Big Data Consumer Analytics",
+        "type": "elective"
+      },
+      {
+        "name": "AI, Algorithms, and Online Markets",
+        "type": "elective"
+      },
+      {
+        "name": "Business Simulation",
+        "type": "elective"
+      },
+      {
+        "name": "Pricing Strategies and Tactics",
+        "type": "elective"
+      },
+      {
+        "name": "Foundational Quantitative Skills in Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Social Media Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "A/B Testing in Product Management",
+        "type": "elective"
+      }
+    ],
+    "credits": "60 credits",
+    "structure": "10 courses: core courses, electives and a capstone course."
+  },
+  {
+    "slug": "hku-msceng-civil-eng",
+    "school": "The University of Hong Kong",
+    "name": "MSc(Eng) in Civil Engineering",
+    "field": "Civil Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-civil-engineering-mscengcive/",
+    "cycle": "2027-28 intake",
+    "deadlines": [
+      {
+        "round": "Main Round",
+        "date": "2027-01-04"
+      },
+      {
+        "round": "Clearing Round",
+        "date": "2027-04-09"
+      }
+    ],
+    "tuition_text": "Non-local students: HK$375,000",
+    "requirements": "Bachelor's degree in Civil Engineering, Environmental Engineering, Chemical Engineering, Mechanical Engineering, Environment-related Sciences, Computer Science, Mathematics or Statistics",
+    "credits": "72 (8 courses plus a dissertation)",
+    "structure": "8 courses plus a dissertation."
+  },
+  {
+    "slug": "hku-msceng-eee",
+    "school": "The University of Hong Kong",
+    "name": "MSc(Eng) in Electrical and Electronic Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-electrical-electronic-engineering/",
+    "cycle": "2027-28 intake",
+    "deadlines": [
+      {
+        "round": "Main Round",
+        "date": "2027-01-04"
+      },
+      {
+        "round": "Clearing Round",
+        "date": "2027-04-09"
+      }
+    ],
+    "tuition_text": "Non-local students: HK$395,000",
+    "requirements": "Bachelor's degree in Engineering, Computer Science or related field",
+    "credits": "72 (8–10 courses plus a dissertation/project)",
+    "structure": "8-10 courses plus a dissertation or project."
+  },
+  {
+    "slug": "hku-msceng-ielm",
+    "school": "The University of Hong Kong",
+    "name": "MSc(Eng) in Industrial Engineering and Logistics Management",
+    "field": "Industrial Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-industrial-engineering-logistics-management/",
+    "cycle": "2027-28 intake",
+    "deadlines": [
+      {
+        "round": "Main Round",
+        "date": "2027-01-04"
+      },
+      {
+        "round": "Clearing Round",
+        "date": "2027-04-09"
+      }
+    ],
+    "tuition_text": "Non-local students: HK$395,000",
+    "requirements": "Bachelor's degree in Engineering, Sciences, Mathematics, Statistics, related Business Studies, or an equivalent qualification",
+    "credits": "72 (8–10 courses plus a dissertation/project)",
+    "structure": "8-10 courses plus a dissertation or project."
+  },
+  {
+    "slug": "hku-msceng-materials",
+    "school": "The University of Hong Kong",
+    "name": "MSc(Eng) in Materials Engineering and Advanced Manufacturing",
+    "field": "Materials Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-materials-engineering-advanced-manufacturing/",
+    "cycle": "2027-28 intake",
+    "deadlines": [
+      {
+        "round": "Main Round",
+        "date": "2027-01-04"
+      },
+      {
+        "round": "Clearing Round",
+        "date": "2027-04-09"
+      }
+    ],
+    "tuition_text": "Non-local students: HK$395,000",
+    "requirements": "Bachelor's degree in Engineering or related Science discipline",
+    "credits": "72 (8 courses plus a dissertation)",
+    "structure": "8 courses plus a dissertation."
+  },
+  {
+    "slug": "hku-msceng-mech-eng",
+    "school": "The University of Hong Kong",
+    "name": "MSc(Eng) in Mechanical Engineering",
+    "field": "Mechanical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscadmissions.engg.hku.hk/master-of-science-in-engineering-in-mechanical-engineering/",
+    "cycle": "2027-28 intake",
+    "deadlines": [
+      {
+        "round": "Main Round",
+        "date": "2027-01-04"
+      },
+      {
+        "round": "Clearing Round",
+        "date": "2027-04-09"
+      }
+    ],
+    "tuition_text": "Non-local students: HK$395,000",
+    "requirements": "Bachelor's degree in Engineering or a related Science discipline",
+    "credits": "72 (8 courses plus a dissertation)",
+    "structure": "8 courses plus a dissertation."
+  },
+  {
+    "slug": "hku-mscs",
+    "school": "The University of Hong Kong",
+    "name": "MSc in Computer Science",
+    "field": "Computer Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.msc-cs.hku.hk/",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Main Round",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Clearing Round",
+        "date": "2027-04-30"
+      }
+    ],
+    "tuition_text": "HK$275,000",
+    "english_policy": "TOEFL or IELTS (only for applicants with qualifications from institutions outside HK where the language of instruction and/or examination is not English)",
+    "requirements": "Bachelor’s degree in computer science or related field; basic programming skills; university-level mathematics; for some courses, specific prerequisites such as object-oriented programming, database systems, or Linux experience",
+    "application_url": "https://master.cds.hku.hk/msccs/"
+  },
+  {
+    "slug": "hku-mstat",
+    "school": "The University of Hong Kong",
+    "name": "Master of Statistics",
+    "field": "Statistics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mstat.cds.hku.hk/",
+    "duration_months": 12.0,
+    "cycle": "2027 entrance",
+    "deadlines": [
+      {
+        "round": "Round 1 (Main)",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2 (Clearing)",
+        "date": "2027-04-30"
+      }
+    ],
+    "tuition_text": "$265,000 for Non-local students",
+    "requirements": "A Bachelor's degree or an equivalent qualification",
+    "credits": "60 credits",
+    "structure": "60 credits of courses with a specified theme: Risk Management, Data Analytics or Financial Statistics; optional preparation courses."
+  },
+  {
+    "slug": "hkust-mafm",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Financial Mathematics (MAFM)",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mafm.hkust.edu.hk",
+    "duration_months": 18.0,
+    "cycle": "Fall 2027",
+    "deadlines": [
+      {
+        "round": "Full-time & part-time",
+        "date": "2027-04-30"
+      }
+    ],
+    "tuition_text": "HK$300,000 (2027-28)",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.5 (sub-scores 5.5)",
+    "requirements": "Bachelor's in Mathematics, Engineering or Physical Sciences",
+    "application_url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-mafm"
+  },
+  {
+    "slug": "hkust-msba",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Business Analytics",
+    "field": "Business Analytics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://msba.hkust.edu.hk/",
+    "cycle": "2027/28 intake"
+  },
+  {
+    "slug": "hkust-msc-ai",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Artificial Intelligence",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-ai",
+    "cycle": "2027/28 Fall intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-03-01"
+      }
+    ],
+    "tuition_text": "HK$400,000 (full-time study to be paid in 2 installments and part-time study to be paid in 4 installments)",
+    "requirements": "Bachelor's degree in Computer Engineering, Computer Science or a related discipline; other disciplines need at least two years of relevant post-qualification work experience",
+    "courses": [
+      {
+        "name": "Independent Project",
+        "type": "capstone"
+      }
+    ],
+    "credits": "30 credits",
+    "structure": "12 credits of core courses and 18 credits of elective courses (at least 6 credits of Specialized AI technology Courses and at least 3 credits of Application-oriented AI Courses)."
+  },
+  {
+    "slug": "hkust-msc-bdt",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Big Data Technology",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-bdt",
+    "cycle": "2027/28 Fall intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-03-01"
+      }
+    ],
+    "tuition_text": "HK$350,000 (paid in 2 instalments) full-time; HK$290,000 (paid in 4 installments) part-time",
+    "requirements": "Bachelor's degree in Computer Engineering, Computer Science, Mathematics or a related field; other disciplines need relevant working experience in IT and Mathematics related fields",
+    "credits": "30 credits",
+    "structure": "12 credits of core courses and 18 credits of elective courses; up to 6 credits may be taken from the MSc in Information Technology."
+  },
+  {
+    "slug": "hkust-msc-cee",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Chemical and Energy Engineering",
+    "field": "Chemical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-cee",
+    "cycle": "2027/28 Fall intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-03-01"
+      }
+    ],
+    "tuition_text": "HK$229,000 (paid in 2 installments) full-time; HK$177,000 (paid in 4 installments) part-time",
+    "requirements": "Bachelor's degree in Chemical Engineering, Energy Engineering or a related discipline, or equivalent",
+    "credits": "30 credits",
+    "structure": "At least 12 credits of foundation courses and 6 credits of elective courses (at least 15 foundation credits without a Chemical or Energy Engineering bachelor's); up to 9 credits of non-CEE postgraduate courses."
+  },
+  {
+    "slug": "hkust-msc-econ",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Economics",
+    "field": "Economics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscecon.hkust.edu.hk/",
+    "cycle": "2027/28 intake",
+    "english_policy": "TOEFL / IELTS Academic required if first language is not English and medium of instruction was not English",
+    "test_policy": "GRE/GMAT strongly advised",
+    "requirements": "Bachelor's degree; for non-econ/business majors, a strong quantitative background is expected",
+    "courses": [
+      {
+        "name": "Microeconomic Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Macroeconomic Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Mathematics Foundations for Economic Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Applied Econometrics",
+        "type": "core"
+      },
+      {
+        "name": "MSc Project",
+        "type": "capstone"
+      },
+      {
+        "name": "Independent Project",
+        "type": "capstone"
+      },
+      {
+        "name": "Economics of Financial Technology",
+        "type": "elective"
+      },
+      {
+        "name": "Applied Machine Learning for Economic and Financial Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Econometric Thinking for Business Strategists",
+        "type": "elective"
+      },
+      {
+        "name": "Topics in Monetary Policy and Central Banking",
+        "type": "elective"
+      },
+      {
+        "name": "Macro Investment Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "Business Cycles and Monetary Policy",
+        "type": "elective"
+      },
+      {
+        "name": "International Finance and Open Economy Macro",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Economics: Corporate Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Economics: Portfolio Management",
+        "type": "elective"
+      },
+      {
+        "name": "Banking and Financial Intermediation",
+        "type": "elective"
+      },
+      {
+        "name": "Housing Economics",
+        "type": "elective"
+      },
+      {
+        "name": "Monetary Economics",
+        "type": "elective"
+      },
+      {
+        "name": "Using Data for Economics Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Value Investing from an Economic Perspective",
+        "type": "elective"
+      },
+      {
+        "name": "Policy Evaluation and Evidence Based Policy Making",
+        "type": "elective"
+      },
+      {
+        "name": "The Asset Management Industry",
+        "type": "elective"
+      },
+      {
+        "name": "The Economics of ESG Investing",
+        "type": "elective"
+      },
+      {
+        "name": "Urban Economics",
+        "type": "elective"
+      },
+      {
+        "name": "Macroeconomics and Financial Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Econometrics in Business: Strategy and Decision Making",
+        "type": "elective"
+      },
+      {
+        "name": "AI in Asset Management Industry",
+        "type": "elective"
+      },
+      {
+        "name": "Macroeconomic Policies of China",
+        "type": "elective"
+      },
+      {
+        "name": "Big Data Analytics",
+        "type": "elective"
+      }
+    ],
+    "credits": "30 credits",
+    "structure": "14 core credits and 16 credits of electives or MSc Project; optional professional concentrations or a Research Preparation concentration."
+  },
+  {
+    "slug": "hkust-msc-eee",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Electronic Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-eleg",
+    "cycle": "Fall 2027/28 intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-04-01"
+      }
+    ],
+    "tuition_text": "The nominal program fee of Fall 2027/28 intake for full-time study is HK$298,000 (paid in 2 installments)",
+    "requirements": "Bachelor's degree in Electrical, Electronic, Computer Engineering or a related field, or equivalent",
+    "credits": "24 credits of coursework",
+    "structure": "24 credits of coursework; an Independent Study of up to 3 credits is allowed, and up to 9 credits may come from other MSc programs."
+  },
+  {
+    "slug": "hkust-msc-fina",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Finance (MSc FINA)",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://prog-crs.hkust.edu.hk/pgprog/2027-28/msc-fina",
+    "duration_months": 12.0,
+    "cycle": "Fall 2027",
+    "deadlines": [
+      {
+        "round": "Full-time",
+        "date": "2027-02-28"
+      },
+      {
+        "round": "Part-time",
+        "date": "2027-05-02"
+      }
+    ],
+    "tuition_text": "HK$460,000",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.5",
+    "test_policy": "Not required"
+  },
+  {
+    "slug": "hkust-msc-gom",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Global Operations",
+    "field": "Management",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://msgo.hkust.edu.hk/",
+    "duration_months": 12.0,
+    "requirements": "Recognized bachelor's degree"
+  },
+  {
+    "slug": "hkust-msc-ism",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Information Systems Management",
+    "field": "Information Systems",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscism.hkust.edu.hk/",
+    "cycle": "2027/28 intake"
+  },
+  {
+    "slug": "hkust-msc-it",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Information Technology",
+    "field": "Computer Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-it",
+    "cycle": "2027/28 Fall intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-03-01"
+      }
+    ],
+    "tuition_text": "HK$320,000 (paid in 2 installments) full-time; HK$260,000 (paid in 4 installments) part-time",
+    "requirements": "Bachelor's degree in Computer Engineering or Computer Science, or a related field",
+    "credits": "30 credits",
+    "structure": "At least 30 credits of coursework; up to 3 credits may be taken from the MSc in Big Data Technology."
+  },
+  {
+    "slug": "hkust-msc-mark",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Marketing",
+    "field": "Marketing",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://mscmark.hkust.edu.hk/",
+    "cycle": "2027/28 intake",
+    "deadlines": [
+      {
+        "round": "Priority Round",
+        "date": "2026-08-15"
+      }
+    ],
+    "english_policy": "TOEFL iBT 80 (4.5 from 21 January 2026) / IELTS 6.5 with all sub-scores 5.5",
+    "test_policy": "GMAT/GRE not compulsory but highly recommended and taken into consideration",
+    "requirements": "Bachelor's degree from a recognized university with satisfactory academic performance",
+    "courses": [
+      {
+        "name": "Applied Marketing Research for Managers",
+        "type": "core"
+      },
+      {
+        "name": "Brand Management",
+        "type": "core"
+      },
+      {
+        "name": "Digital Marketing",
+        "type": "core"
+      },
+      {
+        "name": "Global Marketing",
+        "type": "core"
+      },
+      {
+        "name": "Marketing Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Marketing Strategy",
+        "type": "core"
+      },
+      {
+        "name": "Understanding Consumers",
+        "type": "core"
+      },
+      {
+        "name": "Artificial Intelligence in Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "B2B marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Content Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Consumer Recruitment & Loyalty Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "Customer Relationship Management",
+        "type": "elective"
+      },
+      {
+        "name": "Design Thinking for Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Entrepreneurial Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Experience Driven Retail Innovation",
+        "type": "elective"
+      },
+      {
+        "name": "Luxury Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Action Learning Project",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Communication",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Innovation",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Leadership & Professional Skills",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Strategies for Financial Services",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Strategy Simulation",
+        "type": "elective"
+      },
+      {
+        "name": "Pricing Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "Public Relations",
+        "type": "elective"
+      },
+      {
+        "name": "Retailing",
+        "type": "elective"
+      },
+      {
+        "name": "Sustainable Marketing",
+        "type": "elective"
+      }
+    ],
+    "structure": "7 core courses (14 credits) and 16 credits of elective courses."
+  },
+  {
+    "slug": "hkust-msc-mate",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Materials Engineering",
+    "field": "Materials Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-mate",
+    "cycle": "2027/28 Fall intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-03-01"
+      }
+    ],
+    "tuition_text": "HK$220,000 (paid in 2 installments)",
+    "requirements": "Bachelor's degree with second-class honors or higher in Materials Science and Engineering, Chemical Engineering, Electrical Engineering, Energy Engineering, Biological Engineering, Chemistry, Physics, Polymer Science or a related discipline",
+    "credits": "30 credits",
+    "structure": "At least 15 credits of core courses; up to 9 credits of non-MATE postgraduate courses as electives."
+  },
+  {
+    "slug": "hkust-msc-mech",
+    "school": "The Hong Kong University of Science and Technology",
+    "name": "MSc in Mechanical Engineering",
+    "field": "Mechanical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://seng.hkust.edu.hk/academics/taught-postgraduate/msc-mech",
+    "cycle": "2027/28 Fall intake (September 2027)",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-12-01"
+      },
+      {
+        "round": "Round 2",
+        "date": "2027-03-01"
+      },
+      {
+        "round": "Round 3",
+        "date": "2027-06-01"
+      }
+    ],
+    "tuition_text": "HK$249,000 (paid in 2 installments) full-time; HK$216,000 (paid in 4 installments) part-time",
+    "requirements": "Bachelor's degree in Mechanical Engineering / Manufacturing Engineering / Engineering Management / Materials Science and Engineering / Electrical and Electronic Engineering / Civil Engineering, Environmental Engineering or related disciplines with second class honors or above",
+    "credits": "30 credits",
+    "structure": "At least 30 credits of MESF courses; up to 9 credits from IBTM or MECH postgraduate courses."
+  },
+  {
+    "slug": "ntu-msc-accountancy",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Accountancy",
+    "field": "Accounting",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-accountancy/programme-overview",
+    "duration_months": 12.0,
+    "structure": "12-month full-time programme with two tracks: General and Data Analytics."
+  },
+  {
+    "slug": "ntu-msc-ai",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Artificial Intelligence",
+    "field": "Data Science",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-artificial-intelligence",
+    "duration_months": 12.0,
+    "tuition_text": "The tuition fees for Academic Year 2027/2028 and after are as follows: Tuition Fees S$65,748.80",
+    "english_policy": "TOEFL iBT >= 100 / IELTS >= 6.5, or certification of English as medium of instruction",
+    "test_policy": "GRE optional",
+    "requirements": "A good honours degree in computer science, computer engineering or a related discipline with solid mathematical training; or a good bachelor's degree in such a discipline with 2 years relevant industry experience",
+    "credits": "30 Academic Units (AUs)",
+    "structure": "12 AUs from core courses and 18 AUs from master project and elective courses."
+  },
+  {
+    "slug": "ntu-msc-business-analytics",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Business Analytics",
+    "field": "Business Analytics",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-business-analytics/programme-overview",
+    "structure": "Core modules and electives, including a project of at least 12 weeks on data analytics/AI."
+  },
+  {
+    "slug": "ntu-msc-civil-eng",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Civil Engineering",
+    "field": "Civil Engineering",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-civil-engineering",
+    "duration_months": 12.0,
+    "cycle": "AY2027-2028",
+    "tuition_text": "Tuition fee for AY2027-2028 S$59,524",
+    "english_policy": "TOEFL/IELTS required if Bachelor programme not conducted in English; IELTS (Academic) 6.0",
+    "test_policy": "GRE/GMAT not required",
+    "requirements": "Good Bachelor degree in Engineering or equivalent in a related discipline",
+    "courses": [
+      {
+        "name": "Structural Dynamics",
+        "type": "elective"
+      },
+      {
+        "name": "Behaviour and design of steel and composite structures",
+        "type": "elective"
+      },
+      {
+        "name": "Analysis and Design of Tall Buildings",
+        "type": "elective"
+      },
+      {
+        "name": "Advanced Concrete Technology",
+        "type": "elective"
+      },
+      {
+        "name": "Structural Response to Blast Loading",
+        "type": "elective"
+      },
+      {
+        "name": "Soil Behaviour and Engineering Properties",
+        "type": "elective"
+      },
+      {
+        "name": "Slope Stability and Ground Improvement",
+        "type": "elective"
+      },
+      {
+        "name": "Shallow and Deep Foundations",
+        "type": "elective"
+      },
+      {
+        "name": "Excavation & Earth Retaining Systems",
+        "type": "elective"
+      },
+      {
+        "name": "Engineering Geology and Rock Engineering",
+        "type": "elective"
+      },
+      {
+        "name": "Rock Cavern Engineering",
+        "type": "elective"
+      },
+      {
+        "name": "Statistical Methods and Applications",
+        "type": "elective"
+      },
+      {
+        "name": "Statistical and Machine Learning in Civil Engineering",
+        "type": "elective"
+      },
+      {
+        "name": "Digitalization and Automation for Infrastructure Management",
+        "type": "elective"
+      },
+      {
+        "name": "Urban and Regional Transport Planning",
+        "type": "elective"
+      },
+      {
+        "name": "Fatigue and Fracture of Steel Structures",
+        "type": "elective"
+      }
+    ],
+    "credits": "30 AUs (10 courses)",
+    "structure": "30 AUs (10 courses), 15 AUs from the Civil Engineering curriculum; optional Coursework + Dissertation track; specialise in Geotechnical or Structure Engineering."
+  },
+  {
+    "slug": "ntu-msc-comm-eng",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Communications Engineering",
+    "field": "Electrical Engineering",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-communications-engineering",
+    "duration_months": 12.0,
+    "cycle": "August 2027 and January 2028 intakes",
+    "tuition_text": "The minimum programme tuition fee for the August 2027 and January 2028 intakes is S$58,403.07 (inclusive of 9% GST)",
+    "english_policy": "TOEFL/IELTS required for applicants whose native language is not English",
+    "requirements": "A good relevant bachelor's degree",
+    "courses": [
+      {
+        "name": "DIGITAL COMMUNICATION SYSTEMS",
+        "type": "elective"
+      },
+      {
+        "name": "COMPUTER NETWORKS",
+        "type": "elective"
+      },
+      {
+        "name": "5G COMMUNICATION & BEYOND",
+        "type": "elective"
+      },
+      {
+        "name": "OPTICAL FIBRE COMMUNICATIONS",
+        "type": "elective"
+      },
+      {
+        "name": "RF CIRCUITS FOR WIRELESS COMMUNICATIONS",
+        "type": "elective"
+      },
+      {
+        "name": "WIRELESS & MOBILE RADIO SYSTEMS",
+        "type": "elective"
+      },
+      {
+        "name": "COLLABORATIVE RESEARCH & DEVELOPMENT PROJECT",
+        "type": "elective"
+      },
+      {
+        "name": "GRADUATE PROFESSIONAL INTERNSHIP",
+        "type": "elective"
+      },
+      {
+        "name": "PROJECT MANAGEMENT & TECHNOPRENEURSHIP",
+        "type": "elective"
+      },
+      {
+        "name": "CYBER SECURITY & BLOCKCHAIN TECHNOLOGY",
+        "type": "elective"
+      },
+      {
+        "name": "ANTENNAS & PROPAGATION FOR WIRELESS SYSTEMS",
+        "type": "elective"
+      },
+      {
+        "name": "COMPUTER CONTROL NETWORKS",
+        "type": "elective"
+      },
+      {
+        "name": "COMPUTATIONAL INTELLIGENCE",
+        "type": "elective"
+      },
+      {
+        "name": "SMART BIOSENSORS & SYSTEMS FOR HEALTHCARE",
+        "type": "elective"
+      },
+      {
+        "name": "ELECTROMAGNETIC COMPATIBILITY DESIGN",
+        "type": "elective"
+      },
+      {
+        "name": "ADVANCED DIGITAL SIGNAL PROCESSING",
+        "type": "elective"
+      },
+      {
+        "name": "MULTMEDIA SYSTEMS & PROCESSING",
+        "type": "elective"
+      },
+      {
+        "name": "NATURAL LANGUAGE PROCESSING",
+        "type": "elective"
+      },
+      {
+        "name": "ANALYTIC & ENSEMBLE MACHINE LEARNING",
+        "type": "elective"
+      },
+      {
+        "name": "GENETIC ALGORITHMS & MACHINE LEARNING",
+        "type": "elective"
+      },
+      {
+        "name": "VIDEO ANALYSIS & PROCESSING",
+        "type": "elective"
+      },
+      {
+        "name": "ARTIFICIAL INTELLIGENCE & DATA MINING",
+        "type": "elective"
+      }
+    ],
+    "credits": "30 AUs",
+    "structure": "Either 10 courses, or 8 courses plus a dissertation project (6 AUs); at least 4 specialized electives plus general electives."
+  },
+  {
+    "slug": "ntu-msc-fin-eng",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Financial Engineering",
+    "field": "Quantitative Finance",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-financial-engineering/programme-overview",
+    "duration_months": 12.0,
+    "requirements": "Math preparatory course in June before course commencement is compulsory for incoming MFE students",
+    "courses": [
+      {
+        "name": "Calculus & Linear Algebra",
+        "type": null
+      },
+      {
+        "name": "Stochastic Modelling in Asset Pricing",
+        "type": null
+      },
+      {
+        "name": "Stochastic Calculus for Finance",
+        "type": null
+      },
+      {
+        "name": "Probability & Statistics",
+        "type": null
+      },
+      {
+        "name": "Linear Financial Models",
+        "type": null
+      },
+      {
+        "name": "Financial Time Series Analysis",
+        "type": null
+      },
+      {
+        "name": "Simulation Methods",
+        "type": null
+      },
+      {
+        "name": "Corporate Finance",
+        "type": null
+      },
+      {
+        "name": "Asset Pricing Theory",
+        "type": null
+      },
+      {
+        "name": "Bond Portfolio Management",
+        "type": null
+      },
+      {
+        "name": "Equity Portfolio Management",
+        "type": null
+      },
+      {
+        "name": "Derivative Securities",
+        "type": null
+      },
+      {
+        "name": "Interest Rate Derivatives",
+        "type": null
+      },
+      {
+        "name": "Financial Risk Management",
+        "type": null
+      },
+      {
+        "name": "Advanced Risk Management",
+        "type": null
+      },
+      {
+        "name": "Studies in Financial Engineering",
+        "type": null
+      },
+      {
+        "name": "Term Structure: Theory & Practice",
+        "type": null
+      },
+      {
+        "name": "Object Oriented Programming I",
+        "type": null
+      },
+      {
+        "name": "Object Oriented Programming II",
+        "type": null
+      },
+      {
+        "name": "Financial Computing",
+        "type": null
+      },
+      {
+        "name": "Numerical Methods for Financial Instrument Pricing",
+        "type": "elective"
+      },
+      {
+        "name": "Advanced Statistical Modelling",
+        "type": "elective"
+      },
+      {
+        "name": "Optimisation in Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Monetary Economics",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Accounting",
+        "type": "elective"
+      },
+      {
+        "name": "Exotic Options & Structured Products",
+        "type": "elective"
+      },
+      {
+        "name": "Credit Risk - Measurement & Management",
+        "type": "elective"
+      },
+      {
+        "name": "Trading Analytics and Processes",
+        "type": "elective"
+      },
+      {
+        "name": "Programming Web Applications in Finance",
+        "type": "elective"
+      }
+    ],
+    "structure": "Core courses plus four elective courses over 3 trimesters, with an optional Carnegie Mellon University term; exemption from up to three core courses possible."
+  },
+  {
+    "slug": "ntu-msc-ic-microelectronics",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Integrated Circuits and Microelectronics",
+    "field": "Electrical Engineering",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/education/graduate-programme/master-of-science-in-electronics",
+    "duration_months": 12.0,
+    "cycle": "August 2027 and January 2028 intakes",
+    "tuition_text": "The minimum programme tuition fee for the August 2027 and January 2028 intakes is S$58,403.07 (inclusive of 9% GST)",
+    "english_policy": "TOEFL iBT 85 (exams before 21 Jan 2026) / IELTS 6.0",
+    "requirements": "A good relevant bachelor's degree",
+    "application_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-integrated-circuits-and-microelectronics",
+    "courses": [
+      {
+        "name": "DIGITAL INTEGRATED CIRCUIT DESIGN",
+        "type": "elective"
+      },
+      {
+        "name": "ANALOG INTEGRATED CIRCUIT DESIGN",
+        "type": "elective"
+      },
+      {
+        "name": "VLSI SYSTEMS",
+        "type": "elective"
+      },
+      {
+        "name": "ADVANCED WAFER PROCESSING",
+        "type": "elective"
+      },
+      {
+        "name": "ADVANCED TOPICS IN SEMICONDUCTOR DEVICES",
+        "type": "elective"
+      },
+      {
+        "name": "INTEGRATED CIRCUIT (IC) PACKAGING",
+        "type": "elective"
+      },
+      {
+        "name": "COLLABORATIVE RESEARCH & DEVELOPMENT PROJECT",
+        "type": "elective"
+      },
+      {
+        "name": "GRADUATE PROFESSIONAL INTERNSHIP",
+        "type": "elective"
+      },
+      {
+        "name": "PROJECT MANAGEMENT & TECHNOPRENEURSHIP",
+        "type": "elective"
+      },
+      {
+        "name": "CYBER SECURITY & BLOCKCHAIN TECHNOLOGY",
+        "type": "elective"
+      },
+      {
+        "name": "RF CIRCUITS FOR WIRELESS COMMUNICATIONS",
+        "type": "elective"
+      },
+      {
+        "name": "COMPUTER ARCHITECTURE",
+        "type": "elective"
+      },
+      {
+        "name": "COMPUTATIONAL INTELLIGENCE",
+        "type": "elective"
+      },
+      {
+        "name": "SMART BIOSENSORS & SYSTEMS FOR HEALTHCARE",
+        "type": "elective"
+      },
+      {
+        "name": "DIGITAL IC DESIGN FOR TESTABILITY",
+        "type": "elective"
+      },
+      {
+        "name": "ELECTROMAGNETIC COMPATIBILITY DESIGN",
+        "type": "elective"
+      },
+      {
+        "name": "INTEGRATED NANOPHOTONIC DEVICES",
+        "type": "elective"
+      },
+      {
+        "name": "PRINCIPLES & DEVICES OF NANOELECTRONICS",
+        "type": "elective"
+      },
+      {
+        "name": "INTEGRATED CIRCUITS FOR AI",
+        "type": "elective"
+      },
+      {
+        "name": "RF INTEGRATED CIRCUIT DESIGN FOR SMART SYSTEM",
+        "type": "elective"
+      },
+      {
+        "name": "ANALYTIC & ENSEMBLE MACHINE LEARNING",
+        "type": "elective"
+      },
+      {
+        "name": "ARTIFICIAL INTELLIGENCE & DATA MINING",
+        "type": "elective"
+      },
+      {
+        "name": "QUANTUM ALGORITHM & QUANTUM MACHINE LEARNING",
+        "type": "elective"
+      },
+      {
+        "name": "PATTERN RECOGNITION & DEEP LEARNING",
+        "type": "elective"
+      },
+      {
+        "name": "QUANTUM INFORMATION & ENGINEERING",
+        "type": "elective"
+      },
+      {
+        "name": "NEURAL NETWORKS & DEEP LEARNING",
+        "type": "elective"
+      },
+      {
+        "name": "INTEGRATED CIRCUIT TECHNOLOGY",
+        "type": "elective"
+      },
+      {
+        "name": "SEMICONDUCTOR PHYSICS & APPLICATIONS",
+        "type": "elective"
+      },
+      {
+        "name": "DIGITAL IC FRONTEND DESIGN",
+        "type": "elective"
+      },
+      {
+        "name": "DIGITAL IC BACKEND DESIGN",
+        "type": "elective"
+      }
+    ],
+    "credits": "30 AUs",
+    "structure": "Coursework only (10 courses) or coursework plus dissertation (8 courses plus 6 AU dissertation); at least 4 specialized electives.",
+    "curriculum_url": "https://www.ntu.edu.sg/admissions/graduate/programme/master-of-science-in-integrated-circuits-and-microelectronics"
+  },
+  {
+    "slug": "ntu-msc-marketing-science",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Marketing Science",
+    "field": "Marketing",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/business/admissions/graduate-studies/msc-marketing-science/programme-overview",
+    "courses": [
+      {
+        "name": "Strategic Marketing",
+        "type": null
+      },
+      {
+        "name": "Marketing Research",
+        "type": null
+      },
+      {
+        "name": "Digital Marketing",
+        "type": null
+      },
+      {
+        "name": "Integrated Marketing Communication",
+        "type": null
+      },
+      {
+        "name": "Consumer Psychology",
+        "type": null
+      },
+      {
+        "name": "Marketing Analytics",
+        "type": null
+      },
+      {
+        "name": "Branding",
+        "type": null
+      },
+      {
+        "name": "Marketing Sustainability",
+        "type": null
+      },
+      {
+        "name": "B2B Marketing",
+        "type": null
+      },
+      {
+        "name": "Consumer Neuroscience and Neuromarketing",
+        "type": null
+      },
+      {
+        "name": "Ethnography in Practice",
+        "type": null
+      },
+      {
+        "name": "Marketing in the Tech Era",
+        "type": null
+      },
+      {
+        "name": "Finance for Marketing Decisions",
+        "type": null
+      },
+      {
+        "name": "Customer-Driven Entrepreneurship",
+        "type": null
+      },
+      {
+        "name": "Data Driven Marketing",
+        "type": null
+      }
+    ],
+    "structure": "Core and elective courses (the page does not say which of the listed courses are core)."
+  },
+  {
+    "slug": "ntu-msc-materials",
+    "school": "Nanyang Technological University",
+    "name": "MSc in Materials Science and Engineering",
+    "field": "Materials Science",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.ntu.edu.sg/mse/admissions/postgraduates/prospective-students/coursework",
+    "duration_months": 12.0,
+    "cycle": "August 2027 intake",
+    "english_policy": "TOEFL/IELTS required for applicants whose native language is not English",
+    "test_policy": "GRE not required",
+    "requirements": "A good Bachelor's degree in Engineering or equivalent in a related discipline",
+    "courses": [
+      {
+        "name": "Advanced Metallic Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Foundations of Nanomaterials",
+        "type": "elective"
+      },
+      {
+        "name": "Nanobiomaterials",
+        "type": "elective"
+      },
+      {
+        "name": "Application of Patents & Registered Design in Engineering Related Industries",
+        "type": "elective"
+      },
+      {
+        "name": "Appreciating IP in Research & Development",
+        "type": "elective"
+      },
+      {
+        "name": "Polymer Combustion & Flammability",
+        "type": "elective"
+      },
+      {
+        "name": "Professional Attachment Programme",
+        "type": "elective"
+      },
+      {
+        "name": "Materials Laboratory Techniques",
+        "type": "elective"
+      },
+      {
+        "name": "Mechanical Properties of Polymers, Biomaterials & Composites",
+        "type": "elective"
+      },
+      {
+        "name": "Biological & Bio-Inspired Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Surfaces & Colloids",
+        "type": "elective"
+      },
+      {
+        "name": "Optical Materials",
+        "type": "elective"
+      },
+      {
+        "name": "History of Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Inorganic Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Organic Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Chemical Analysis of Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Physical Analysis of Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Biomaterials",
+        "type": "elective"
+      },
+      {
+        "name": "Advanced Topics in Biomaterials",
+        "type": "elective"
+      },
+      {
+        "name": "Polymers in Medicine: Macro/Micro/Nano",
+        "type": "elective"
+      },
+      {
+        "name": "Electronic Properties of Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Magnetic Nanomaterials",
+        "type": "elective"
+      },
+      {
+        "name": "Introduction to Crystal Chemistry",
+        "type": "elective"
+      },
+      {
+        "name": "Nanostructured Materials for Healthcare",
+        "type": "elective"
+      },
+      {
+        "name": "Nanofabrication Engineering",
+        "type": "elective"
+      },
+      {
+        "name": "Carbon Markets: Towards a Low-Carbon Future",
+        "type": "elective"
+      },
+      {
+        "name": "Processing of Organic Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Processing of Inorganic Materials",
+        "type": "elective"
+      },
+      {
+        "name": "Sustainable Polymeric Materials & Polymer Recycling",
+        "type": "elective"
+      },
+      {
+        "name": "Bridging Sustainability & Materials Science: A New Paradigm",
+        "type": "elective"
+      }
+    ],
+    "credits": "30 AUs",
+    "structure": "30 AUs of general electives, with optional specialisations in NanoMaterials or Sustainable Materials, and an optional coursework plus 6 AU dissertation track."
+  },
+  {
+    "slug": "nus-mcomp",
+    "school": "National University of Singapore",
+    "name": "Master of Computing",
+    "field": "Computer Science",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.comp.nus.edu.sg/programmes/pg/mcomp-gen/",
+    "duration_months": 18.0,
+    "cycle": "AY2027",
+    "deadlines": [
+      {
+        "round": "Round 1",
+        "date": "2026-09-30"
+      },
+      {
+        "round": "Round 2",
+        "date": "2026-12-31"
+      },
+      {
+        "round": "Round 3",
+        "date": "2027-03-31"
+      }
+    ],
+    "tuition_text": "S$54,000 for the programme",
+    "english_policy": "TOEFL iBT 90 / IELTS 6.5",
+    "test_policy": "not accepted",
+    "requirements": "Non-computing undergraduate degree"
+  },
+  {
+    "slug": "nus-msba",
+    "school": "National University of Singapore",
+    "name": "MSc in Business Analytics",
+    "field": "Business Analytics",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://msba.nus.edu.sg/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-01-31"
+      }
+    ],
+    "tuition_text": "S$87,550（全程，含 GST）",
+    "english_policy": "强烈建议 GRE/GMAT",
+    "test_policy": "强烈建议 GRE/GMAT",
+    "courses": [
+      {
+        "name": "Analytics in Managerial Economics",
+        "type": "core"
+      },
+      {
+        "name": "Data Management and Warehousing",
+        "type": "core"
+      },
+      {
+        "name": "Operations Research and Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Foundations of Business Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Analytics and Machine Learning",
+        "type": "core"
+      },
+      {
+        "name": "Professional Consulting Capstone Course",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "nus-msc-civil-eng",
+    "school": "National University of Singapore",
+    "name": "MSc in Civil Engineering (coursework)",
+    "field": "Civil Engineering",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://cde.nus.edu.sg/cee/graduate/overview/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "S$53,103.71（全程，含 GST）",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 4.5"
+  },
+  {
+    "slug": "nus-msc-finance",
+    "school": "National University of Singapore",
+    "name": "MSc in Finance",
+    "field": "Finance",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://mscfin.nus.edu.sg/",
+    "duration_months": 16.0,
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "R1",
+        "date": "2026-11-15"
+      },
+      {
+        "round": "Final",
+        "date": "2027-02-15"
+      }
+    ],
+    "tuition_text": "S$77,608.00（全程，含 GST）",
+    "english_policy": "IELTS 7.0 或 TOEFL iBT 5.0，GMAT/GRE 可选",
+    "test_policy": "IELTS 7.0 或 TOEFL iBT 5.0，GMAT/GRE 可选",
+    "courses": [
+      {
+        "name": "Applied Corporate Finance",
+        "type": "core"
+      },
+      {
+        "name": "Foundation of Investments",
+        "type": "core"
+      },
+      {
+        "name": "International Finance and Economics",
+        "type": "core"
+      },
+      {
+        "name": "Options and Fixed Income",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "nus-msc-ise",
+    "school": "National University of Singapore",
+    "name": "MSc in Industrial and Systems Engineering",
+    "field": "Industrial Engineering",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://cde.nus.edu.sg/isem/graduate/coursework/masters-of-science-industrial-and-systems-engineering-programme/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "S$57,300（全程，含 GST）",
+    "english_policy": "IELTS >6.0 或 TOEFL iBT >85"
+  },
+  {
+    "slug": "nus-msc-management",
+    "school": "National University of Singapore",
+    "name": "MSc in Management",
+    "field": "Management",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://mim.nus.edu.sg/",
+    "cycle": "2027 entry",
+    "english_policy": "IELTS 7.0 或 TOEFL iBT 5.0，GMAT/GRE 可选",
+    "test_policy": "IELTS 7.0 或 TOEFL iBT 5.0，GMAT/GRE 可选"
+  },
+  {
+    "slug": "nus-msc-materials",
+    "school": "National University of Singapore",
+    "name": "MSc in Materials Science and Engineering",
+    "field": "Materials Science",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://cde.nus.edu.sg/mse/graduates/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "S$52,100（全程，含 GST）",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 85"
+  },
+  {
+    "slug": "nus-msc-mech-eng",
+    "school": "National University of Singapore",
+    "name": "MSc in Mechanical Engineering",
+    "field": "Mechanical Engineering",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://cde.nus.edu.sg/me/graduate/msc-me/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Deadline",
+        "date": "2027-02-28"
+      }
+    ],
+    "tuition_text": "S$54,100（全程，含 GST）",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 85"
+  },
+  {
+    "slug": "nus-msc-quant-finance",
+    "school": "National University of Singapore",
+    "name": "MSc in Quantitative Finance",
+    "field": "Quantitative Finance",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.math.nus.edu.sg/pg/mqf/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Early",
+        "date": "2026-07-15"
+      },
+      {
+        "round": "Regular",
+        "date": "2027-01-31"
+      }
+    ],
+    "tuition_text": "SGD58,860（全程）",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 4.5 / 85，无需 GRE/GMAT",
+    "test_policy": "IELTS 6.0 或 TOEFL iBT 4.5 / 85，无需 GRE/GMAT",
+    "courses": [
+      {
+        "name": "Structured Products",
+        "type": "core"
+      },
+      {
+        "name": "Risk Management",
+        "type": "core"
+      },
+      {
+        "name": "Financial Derivatives: Modelling and Computation",
+        "type": "core"
+      },
+      {
+        "name": "Financial Time Series: Theory and Computation",
+        "type": "core"
+      },
+      {
+        "name": "Introduction to Quantitative Finance",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "nus-msc-stats",
+    "school": "National University of Singapore",
+    "name": "MSc in Statistics",
+    "field": "Statistics",
+    "country": "Singapore",
+    "city": "Singapore",
+    "url": "https://www.stat.nus.edu.sg/education/graduate/msc-in-statistics/prospective-students/",
+    "cycle": "Fall 2027 entry",
+    "deadlines": [
+      {
+        "round": "Early",
+        "date": "2026-07-15"
+      },
+      {
+        "round": "Regular",
+        "date": "2027-01-31"
+      }
+    ],
+    "tuition_text": "S$52,320（全程）",
+    "english_policy": "IELTS 6.0 或 TOEFL iBT 4.5 / 85",
+    "courses": [
+      {
+        "name": "Statistical Foundations of Data Science",
+        "type": "core"
+      },
+      {
+        "name": "Applied Regression Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Design of Experiments",
+        "type": "core"
+      },
+      {
+        "name": "Analysis of Time Series Data",
+        "type": "core"
+      },
+      {
+        "name": "Sampling from Finite Populations",
+        "type": "core"
+      }
+    ]
+  },
+  {
+    "slug": "polyu-msc-acct",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Accountancy",
+    "field": "Accounting",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/21049-afm-apm",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$369,000* per programme (HK$12,300 per credit) for local and non-local students",
+    "english_policy": "University minimum English requirement for non-native speakers",
+    "requirements": "Bachelor's degree in accounting or other relevant disciplines",
+    "courses": [
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Accounting Theory",
+        "type": "core"
+      },
+      {
+        "name": "Applied Econometric Methods in Accounting and Finance Research",
+        "type": "core"
+      },
+      {
+        "name": "Contemporary Issues in Accounting Information Systems",
+        "type": "core"
+      },
+      {
+        "name": "Theory and Practice of Accounting in China",
+        "type": "core"
+      },
+      {
+        "name": "AC Dissertation",
+        "type": "capstone"
+      },
+      {
+        "name": "Business Analytics in Accounting and Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Contemporary Issues in Attestation and Assurance Services",
+        "type": "elective"
+      },
+      {
+        "name": "Contemporary Issues in Information Systems Audit and Control",
+        "type": "elective"
+      },
+      {
+        "name": "Contemporary Issues in Managerial Accounting",
+        "type": "elective"
+      },
+      {
+        "name": "ESG Investment and Green Finance",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "5 core subjects, 3 elective subjects and either a dissertation or 3 additional electives; full-time in 1 to 1.5 years."
+  },
+  {
+    "slug": "polyu-msc-afa",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Accounting and Finance Analytics",
+    "field": "Accounting",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/21052-fam-pam",
+    "duration_months": 12.0,
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$390,000* per programme (HK$13,000 per credit) for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS Academic 6.0",
+    "requirements": "A Bachelor's degree; preference for business degree with some computing training or background in computing, science or engineering",
+    "courses": [
+      {
+        "name": "Accounting for Business Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Business Analytics in Accounting and Finance",
+        "type": "core"
+      },
+      {
+        "name": "Contemporary Issues in Accounting Information Systems",
+        "type": "core"
+      },
+      {
+        "name": "Data Analytics and AI Applications in Accounting and Finance",
+        "type": "core"
+      },
+      {
+        "name": "Financial Analysis and Valuation with AI",
+        "type": "core"
+      },
+      {
+        "name": "Investments",
+        "type": "core"
+      },
+      {
+        "name": "Machine Learning in Accounting and Finance",
+        "type": "core"
+      },
+      {
+        "name": "Principles of Corporate Finance",
+        "type": "core"
+      },
+      {
+        "name": "Quantitative Methods for Accounting and Finance",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Accounting and Finance Analytics and AI Project",
+        "type": "elective"
+      },
+      {
+        "name": "Artificial Intelligence Concepts",
+        "type": "elective"
+      },
+      {
+        "name": "Artificial Intelligence for Accounting and Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Auditing Framework",
+        "type": "elective"
+      },
+      {
+        "name": "Business Intelligence and Decisions",
+        "type": "elective"
+      },
+      {
+        "name": "Corporate Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Data Structures and Database Systems",
+        "type": "elective"
+      },
+      {
+        "name": "Derivative Securities",
+        "type": "elective"
+      },
+      {
+        "name": "Economics for Financial Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Experiential Learning in AI Practice",
+        "type": "elective"
+      },
+      {
+        "name": "Fixed Income Securities",
+        "type": "elective"
+      },
+      {
+        "name": "Management Accounting",
+        "type": "elective"
+      },
+      {
+        "name": "Security Analysis and Portfolio Management",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "10 compulsory core subjects (28 credits) and 1 elective subject (3 credits); full-time in 1 year."
+  },
+  {
+    "slug": "polyu-msc-ai-bdc",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Artificial Intelligence and Big Data Computing",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62037-fai-pai",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$13,500 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS Academic 6.0",
+    "requirements": "Bachelor's degree in Computing/Computer Science/Engineering, Information Systems, Mathematics or related disciplines; other disciplines with at least 3 years of relevant IT work experience considered",
+    "courses": [
+      {
+        "name": "Academic Integrity and Ethics in Computer and Mathematical Sciences",
+        "type": "core"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "Option 1: 5 compulsory and 5 elective subjects; Option 2: 5 compulsory, 2 elective subjects and a dissertation; plus a 1-credit compulsory ethics subject."
+  },
+  {
+    "slug": "polyu-msc-ba",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Business Analytics",
+    "field": "Business Analytics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/23090-maf-map",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$399,000 per programme (HK$13,300 per credit) for local and non-local students",
+    "english_policy": "University minimum English language requirement for non-native speakers",
+    "requirements": "Bachelor's degree or equivalent, preferably with at least one year of relevant work experience",
+    "courses": [
+      {
+        "name": "Business Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Business Intelligence and Decisions",
+        "type": "core"
+      },
+      {
+        "name": "Management Information Systems",
+        "type": "core"
+      },
+      {
+        "name": "Organization and Management",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Research Methods",
+        "type": "elective"
+      },
+      {
+        "name": "Applications of Decision Making Models",
+        "type": "elective"
+      },
+      {
+        "name": "Business Applications of Blockchain",
+        "type": "elective"
+      },
+      {
+        "name": "Business Forecasting",
+        "type": "elective"
+      },
+      {
+        "name": "Decision Analytics by Machine Learning",
+        "type": "elective"
+      },
+      {
+        "name": "E-Commerce",
+        "type": "elective"
+      },
+      {
+        "name": "Managing Operations Systems",
+        "type": "elective"
+      },
+      {
+        "name": "Social Media Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Textual Analytics in Business",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "4 compulsory subjects, 6 elective subjects and 1 AIE subject, or 4 compulsory, 2 electives, Research Methods and a Dissertation."
+  },
+  {
+    "slug": "polyu-msc-bme",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Biomedical Engineering",
+    "field": "Biomedical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/47002-bmf-bmp",
+    "duration_months": 12.0,
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$7,900 per credit for local and non-local students (Tuition fees will not be charged for the 1-credit Academic Integrity and Ethics (AIE) subject.)",
+    "english_policy": "TOEFL iBT 80 / IELTS Academic 6.0",
+    "requirements": "Bachelor's degree in engineering or applied science, or a degree in a healthcare discipline or closely related field",
+    "courses": [
+      {
+        "name": "Engineering Ethics and Academic Integrity",
+        "type": "core"
+      },
+      {
+        "name": "Research Methods & Biostatistics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Prosthetics and Orthotics",
+        "type": "core"
+      },
+      {
+        "name": "Clinical and Sports Biomechanics",
+        "type": "core"
+      },
+      {
+        "name": "Digital Design and Manufacturing for Biomedical Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Modern Rehabilitation Engineering and Robotics",
+        "type": "core"
+      },
+      {
+        "name": "Biomedical Microdevices",
+        "type": "core"
+      },
+      {
+        "name": "Medical Artificial Intelligence and Data Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Molecular and Functional Imaging: From Body System to Molecules",
+        "type": "core"
+      },
+      {
+        "name": "Wearable Technology for Digital Health",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Topics in Health Technology",
+        "type": "elective"
+      },
+      {
+        "name": "Biomaterials & Tissue Engineering",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "Compulsory ethics subject, research methods, and elective subjects (or electives plus dissertation); Rehabilitation Engineering and Digital Health awards have 5 compulsory subjects."
+  },
+  {
+    "slug": "polyu-msc-civil-eng",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Civil Engineering",
+    "field": "Civil Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/31077-cfm-cpm",
+    "duration_months": 12.0,
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$9,000 per credit for local and non-local students.",
+    "english_policy": "TOEFL iBT 80 / IELTS Academic 6.0",
+    "requirements": "Bachelor's degree with Honours in civil engineering or equivalent",
+    "courses": [
+      {
+        "name": "Advanced Rock Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Analytical and Numerical Methods in Geotechnical Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Coastal Processes and Engineering under Climate Change",
+        "type": "core"
+      },
+      {
+        "name": "Construction Management & Law",
+        "type": "core"
+      },
+      {
+        "name": "Construction Technology",
+        "type": "core"
+      },
+      {
+        "name": "Drainage Design",
+        "type": "core"
+      },
+      {
+        "name": "Geo-hazards Mitigation",
+        "type": "core"
+      },
+      {
+        "name": "Quantitative Techniques in Construction Planning",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Soil Mechanics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Reinforced Concrete",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Structural Design",
+        "type": "core"
+      },
+      {
+        "name": "Bridge Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Facade Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Seismic Design of Building Structures",
+        "type": "core"
+      },
+      {
+        "name": "Smart Infrastructure",
+        "type": "core"
+      },
+      {
+        "name": "Tall Building Structures",
+        "type": "core"
+      },
+      {
+        "name": "Wind Engineering",
+        "type": "core"
+      },
+      {
+        "name": "Development of Transport Infrastructure",
+        "type": "core"
+      },
+      {
+        "name": "Smart Transport",
+        "type": "core"
+      },
+      {
+        "name": "Transport Management",
+        "type": "core"
+      },
+      {
+        "name": "Dissertation",
+        "type": "capstone"
+      },
+      {
+        "name": "Statutory Framework for Construction Practice",
+        "type": "elective"
+      },
+      {
+        "name": "Sustainable Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Low-Carbon Construction Materials",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "10 subjects (at least 7 core, at most 3 elective), or 7 subjects plus a 9-credit dissertation, plus a 1-credit ethics subject; full-time in 1 year."
+  },
+  {
+    "slug": "polyu-msc-dsa",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Data Science and Analytics",
+    "field": "Data Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/62027-dfm-dpm",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$13,500 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS Academic 6.0",
+    "requirements": "Bachelor's degree with Honours in Mathematics, Statistics, Computer Science, I.T., Engineering, Economics, or Science, or equivalent",
+    "courses": [
+      {
+        "name": "Academic Integrity and Ethics in Computer and Mathematical Sciences",
+        "type": "core"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "Option 1: 6 compulsory and 4 elective subjects; Option 2: 6 compulsory, 1 elective and a dissertation; plus a 1-credit ethics subject."
+  },
+  {
+    "slug": "polyu-msc-econ",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Economics",
+    "field": "Economics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/21055-aem-dem",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$382,800* per programme (HK$11,600 per credit) for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS Academic 6.0",
+    "requirements": "A Bachelor's degree from a recognised university",
+    "courses": [
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Topics in Applied Economics",
+        "type": "core"
+      },
+      {
+        "name": "Econometrics for Data Analysis",
+        "type": "core"
+      },
+      {
+        "name": "International Economics",
+        "type": "core"
+      },
+      {
+        "name": "Macroeconomics",
+        "type": "core"
+      },
+      {
+        "name": "Microeconomics",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Topics in Digital Economics",
+        "type": "core"
+      },
+      {
+        "name": "Managerial Economics and Digital Transformation",
+        "type": "core"
+      },
+      {
+        "name": "Development Economics",
+        "type": "elective"
+      },
+      {
+        "name": "Economics of Sustainability",
+        "type": "elective"
+      },
+      {
+        "name": "Labor Economics",
+        "type": "elective"
+      },
+      {
+        "name": "Research Project in Applied Economics",
+        "type": "elective"
+      },
+      {
+        "name": "ESG Investment and Green Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Quantitative Methods for Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Metaverse Economics and Ecosystems",
+        "type": "elective"
+      },
+      {
+        "name": "Research Project in Digital Economics",
+        "type": "elective"
+      }
+    ],
+    "credits": "34 credits",
+    "structure": "6 compulsory core subjects, 2 core elective subjects and 4 free elective subjects, in Applied Economics or Digital Economics streams."
+  },
+  {
+    "slug": "polyu-msc-eie",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Electronic and Information Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/46011-eie-eit",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$9,200 per credit for local and non-local students",
+    "english_policy": "Non-native speakers whose Bachelor's was not taught in English must meet university minimum English requirement (IELTS or TOEFL)",
+    "requirements": "Honours degree in engineering, science or technology, or chartered engineer (CEng) status, or equivalent",
+    "credits": "31",
+    "structure": "7 taught subjects including at least 4 core subjects and a dissertation, or 10 taught subjects including at least 6 core subjects."
+  },
+  {
+    "slug": "polyu-msc-fin-corp",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Finance (Corporate Finance)",
+    "field": "Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/21050-fcf-cfp",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$403,200* per programme (HK$11,200 per credit) for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree from a recognised university, or the equivalent",
+    "courses": [
+      {
+        "name": "Accounting for Business Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Corporate Governance, Disclosures and Implications",
+        "type": "core"
+      },
+      {
+        "name": "Economics for Financial Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Investments",
+        "type": "core"
+      },
+      {
+        "name": "Principles of Corporate Finance",
+        "type": "core"
+      },
+      {
+        "name": "Quantitative Methods for Finance",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Finance and Strategy",
+        "type": "capstone"
+      },
+      {
+        "name": "International Financial Management",
+        "type": "capstone"
+      },
+      {
+        "name": "Business Analytics in Accounting and Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Corporate Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Entrepreneurial Finance",
+        "type": "elective"
+      },
+      {
+        "name": "ESG Investment and Green Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Analysis and Valuation",
+        "type": "elective"
+      },
+      {
+        "name": "International Banking",
+        "type": "elective"
+      },
+      {
+        "name": "Mergers and Acquisitions",
+        "type": "elective"
+      },
+      {
+        "name": "Family Office and Wealth Management",
+        "type": "elective"
+      },
+      {
+        "name": "Project",
+        "type": "elective"
+      }
+    ],
+    "credits": "37 credits",
+    "structure": "7 compulsory subjects (19 credits), 4 elective subjects (12 credits) and 2 compulsory capstone subjects (6 credits)."
+  },
+  {
+    "slug": "polyu-msc-fin-invest",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Finance (Investment Management)",
+    "field": "Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/21050-fim-imp",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$403,200* per programme (HK$11,200 per credit) for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree from a recognised university, or the equivalent",
+    "courses": [
+      {
+        "name": "Accounting for Business Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Economics for Financial Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Investments",
+        "type": "core"
+      },
+      {
+        "name": "Principles of Corporate Finance",
+        "type": "core"
+      },
+      {
+        "name": "Quantitative Methods for Finance",
+        "type": "core"
+      },
+      {
+        "name": "Regulatory Framework",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Finance and Strategy",
+        "type": "capstone"
+      },
+      {
+        "name": "International Financial Management",
+        "type": "capstone"
+      },
+      {
+        "name": "Business Analytics in Accounting and Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Business Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Corporate Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Derivatives Securities",
+        "type": "elective"
+      },
+      {
+        "name": "ESG Investment and Green Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Analysis and Valuation",
+        "type": "elective"
+      },
+      {
+        "name": "Fixed Income Securities",
+        "type": "elective"
+      },
+      {
+        "name": "International Banking",
+        "type": "elective"
+      },
+      {
+        "name": "Family Office and Wealth Management",
+        "type": "elective"
+      },
+      {
+        "name": "Risk Management for Corporations",
+        "type": "elective"
+      },
+      {
+        "name": "Security Analysis and Portfolio Management",
+        "type": "elective"
+      },
+      {
+        "name": "Project",
+        "type": "elective"
+      }
+    ],
+    "credits": "37 credits",
+    "structure": "7 compulsory subjects (19 credits), 4 elective subjects (12 credits) and 2 compulsory capstone subjects (6 credits)."
+  },
+  {
+    "slug": "polyu-msc-iml",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in International Management and Leadership",
+    "field": "Management",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/23090-mlf-mlp",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$417,000 per programme (HK$13,900 per credit) for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree or equivalent academic/professional qualifications",
+    "courses": [
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "International Business Policy",
+        "type": "core"
+      },
+      {
+        "name": "Leading Global Sustainability",
+        "type": "core"
+      },
+      {
+        "name": "Organization and Management",
+        "type": "core"
+      },
+      {
+        "name": "Cross-Cultural Management",
+        "type": "core"
+      },
+      {
+        "name": "Field Study for Business Management",
+        "type": "core"
+      },
+      {
+        "name": "International Management",
+        "type": "core"
+      },
+      {
+        "name": "Global Marketing in Cross-Cultural Perspectives",
+        "type": "core"
+      },
+      {
+        "name": "Global Risk and Decision Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Global Sourcing and Supply",
+        "type": "core"
+      },
+      {
+        "name": "Cross-sectoral Leadership for International Business",
+        "type": "elective"
+      },
+      {
+        "name": "Decision Analytics by Machine Learning",
+        "type": "elective"
+      },
+      {
+        "name": "Decision Making for Leadership",
+        "type": "elective"
+      },
+      {
+        "name": "Entrepreneurship",
+        "type": "elective"
+      },
+      {
+        "name": "Global Economic Environment for Management",
+        "type": "elective"
+      },
+      {
+        "name": "Human Resource Management in China",
+        "type": "elective"
+      },
+      {
+        "name": "Independent Projects",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Management in China",
+        "type": "elective"
+      },
+      {
+        "name": "Managing Volunteerism",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing with Purpose: ESG and Sustainability",
+        "type": "elective"
+      },
+      {
+        "name": "Mediation at Workplace",
+        "type": "elective"
+      },
+      {
+        "name": "Negotiation and Conflict Management",
+        "type": "elective"
+      },
+      {
+        "name": "Research Methods",
+        "type": "elective"
+      },
+      {
+        "name": "Strategic Management",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "4 compulsory subjects, 3 core subjects and 4 elective subjects."
+  },
+  {
+    "slug": "polyu-msc-it",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Information Technology",
+    "field": "Computer Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/61030-fit-pit",
+    "cycle": "Sept 2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$9,500 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree in Computing/Computer Science, Mathematics, Information Systems, Engineering, or other Science disciplines; other disciplines with at least five years significant IT relevant work experience considered",
+    "courses": [
+      {
+        "name": "Academic Integrity and Ethics in Computer and Mathematical Sciences",
+        "type": "core"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "3 P-Core subjects plus electives, the 1-credit Academic Integrity and Ethics subject, and optionally a Dissertation (9 credits) or Project (6 credits)."
+  },
+  {
+    "slug": "polyu-msc-math-ai",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Mathematics for Artificial Intelligence Technology",
+    "field": "Mathematics",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/63031-afm-apm",
+    "cycle": "Sept 2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$14,900 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree with honours in mathematics, statistics, computer science, IT, engineering, and science, or the equivalent",
+    "courses": [
+      {
+        "name": "Deep Learning",
+        "type": "core"
+      },
+      {
+        "name": "Emerging Topics in Mathematics and AI",
+        "type": "core"
+      },
+      {
+        "name": "Generative AI and Foundation Models",
+        "type": "core"
+      },
+      {
+        "name": "Hands-on AI for Science and Technology",
+        "type": "core"
+      },
+      {
+        "name": "Optimization for Machine Learning",
+        "type": "core"
+      },
+      {
+        "name": "Probability and Stochastic Models",
+        "type": "core"
+      },
+      {
+        "name": "Theoretical Aspects of Reinforcement Learning",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Computer and Mathematical Sciences",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Topics in Algorithmic Trading",
+        "type": "elective"
+      },
+      {
+        "name": "Financial Technology",
+        "type": "elective"
+      },
+      {
+        "name": "Learning Theory for AI",
+        "type": "elective"
+      },
+      {
+        "name": "Quantum Computing for Data Science",
+        "type": "elective"
+      },
+      {
+        "name": "Scientific Computing",
+        "type": "elective"
+      },
+      {
+        "name": "Stochastic Models for Carbon Pricing and Trading",
+        "type": "elective"
+      },
+      {
+        "name": "Medical Artificial Intelligence and Data Analytics",
+        "type": "elective"
+      },
+      {
+        "name": "Advanced Artificial Intelligence",
+        "type": "elective"
+      },
+      {
+        "name": "Big Data Computing",
+        "type": "elective"
+      },
+      {
+        "name": "Computer Vision and Image Processing",
+        "type": "elective"
+      },
+      {
+        "name": "Cyber and Internet Security",
+        "type": "elective"
+      },
+      {
+        "name": "Data Structures and Database Systems",
+        "type": "elective"
+      },
+      {
+        "name": "Natural Language Processing",
+        "type": "elective"
+      },
+      {
+        "name": "Advanced High Dimensional Data Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Brain-inspired Computing",
+        "type": "elective"
+      },
+      {
+        "name": "Efficient Data Processing",
+        "type": "elective"
+      },
+      {
+        "name": "Machine Vision and Intelligence",
+        "type": "elective"
+      },
+      {
+        "name": "Trustworthy AI Systems and Technologies",
+        "type": "elective"
+      },
+      {
+        "name": "Visual Data Representation and Processing",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "7 compulsory subjects (21 credits) plus 3 elective subjects (9 credits) or a Dissertation (9 credits), plus a 1-credit Academic Integrity and Ethics subject."
+  },
+  {
+    "slug": "polyu-msc-mech-eng",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Mechanical Engineering",
+    "field": "Mechanical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/43100-me-met",
+    "cycle": "Sept 2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$9,000 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree with Honours in a relevant branch of engineering, or a related science discipline",
+    "courses": [
+      {
+        "name": "Advanced Aircraft Structures",
+        "type": null
+      },
+      {
+        "name": "Advanced Combustion Systems",
+        "type": null
+      },
+      {
+        "name": "Advanced Control Technology",
+        "type": null
+      },
+      {
+        "name": "Advanced Environmental & Transportation Noise Control",
+        "type": null
+      },
+      {
+        "name": "Advanced Materials & Structural Design",
+        "type": null
+      },
+      {
+        "name": "Advanced Product Mechatronics",
+        "type": null
+      },
+      {
+        "name": "Aircraft Design",
+        "type": null
+      },
+      {
+        "name": "Aircraft Noise & Aeroacoustics",
+        "type": null
+      },
+      {
+        "name": "Air Pollution Engineering",
+        "type": null
+      },
+      {
+        "name": "Computer Aided Product Analysis",
+        "type": null
+      },
+      {
+        "name": "Corrosion Control",
+        "type": null
+      },
+      {
+        "name": "Design for Sustainable Development",
+        "type": null
+      },
+      {
+        "name": "Engineering Acoustics",
+        "type": null
+      },
+      {
+        "name": "Integrated Engineering Design",
+        "type": null
+      },
+      {
+        "name": "Product Noise Control",
+        "type": null
+      },
+      {
+        "name": "Project on Product Design & Management",
+        "type": null
+      },
+      {
+        "name": "Thermal Engineering",
+        "type": null
+      },
+      {
+        "name": "Turbulent Flows & Aerodynamics",
+        "type": null
+      },
+      {
+        "name": "Vibration & Structure-borne Noise",
+        "type": null
+      },
+      {
+        "name": "Green Combustion",
+        "type": null
+      }
+    ],
+    "structure": "7 taught subjects including at least 4 core subjects and a Dissertation; or 10 taught subjects including at least 6 core subjects."
+  },
+  {
+    "slug": "polyu-msc-microelec-mat",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Microelectronics Technology and Materials",
+    "field": "Materials Science",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/11044-mft",
+    "cycle": "Sept 2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$8,400 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree with Honours in science, engineering or equivalent qualifications",
+    "courses": [
+      {
+        "name": "Advanced Materials Analysis and Characterization",
+        "type": "core"
+      },
+      {
+        "name": "Integrated Circuits Design",
+        "type": "core"
+      },
+      {
+        "name": "Integrated Circuit Processing and Laboratory",
+        "type": "core"
+      },
+      {
+        "name": "Semiconductor Devices and Systems",
+        "type": "core"
+      },
+      {
+        "name": "Semiconductor Materials and Processing",
+        "type": "core"
+      },
+      {
+        "name": "Statistics and Data Analytics",
+        "type": "core"
+      },
+      {
+        "name": "Engineering Ethics and Academic Integrity",
+        "type": "core"
+      },
+      {
+        "name": "Artificial Intelligence for Materials Science",
+        "type": "elective"
+      },
+      {
+        "name": "Emerging Memory Technologies",
+        "type": "elective"
+      },
+      {
+        "name": "Machine Vision for Semiconductor Manufacturing and Inspections",
+        "type": "elective"
+      },
+      {
+        "name": "Microelectronics Packaging and Reliability",
+        "type": "elective"
+      },
+      {
+        "name": "MEMS (Microelectromechanical Systems) and Sensors",
+        "type": "elective"
+      },
+      {
+        "name": "Thin Film Materials and Preparation Technologies",
+        "type": "elective"
+      },
+      {
+        "name": "Wide Bandgap Semiconductors for Microelectronics",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "18 credits of core subjects, 12 credits of elective subjects, and 1 credit of Academic Integrity and Ethics subject; Project is 6 credits."
+  },
+  {
+    "slug": "polyu-msc-mkt",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Marketing Management",
+    "field": "Marketing",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/23090-mkf-mkp",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$387,000 per programme (HK$12,900 per credit) for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree or equivalent; no restriction on previous background",
+    "courses": [
+      {
+        "name": "Consumer Behaviour",
+        "type": "core"
+      },
+      {
+        "name": "Introduction to Customer Value",
+        "type": "core"
+      },
+      {
+        "name": "Marketing Management",
+        "type": "core"
+      },
+      {
+        "name": "Organization and Management",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Business",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Marketing Research",
+        "type": "elective"
+      },
+      {
+        "name": "Brand Management",
+        "type": "elective"
+      },
+      {
+        "name": "Business Analytics",
+        "type": "elective"
+      },
+      {
+        "name": "Business to Business Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Content Marketing and Storytelling",
+        "type": "elective"
+      },
+      {
+        "name": "Decision Analytics by Machine Learning",
+        "type": "elective"
+      },
+      {
+        "name": "Decision Making for Leadership",
+        "type": "elective"
+      },
+      {
+        "name": "E-Commerce",
+        "type": "elective"
+      },
+      {
+        "name": "Entrepreneurship",
+        "type": "elective"
+      },
+      {
+        "name": "Field Study for Business Management",
+        "type": "elective"
+      },
+      {
+        "name": "Global Marketing in Cross-Cultural Perspectives",
+        "type": "elective"
+      },
+      {
+        "name": "International Management",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Innovation and Industry Leadership",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Management in China",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing Strategy",
+        "type": "elective"
+      },
+      {
+        "name": "Marketing with Purpose: ESG and Sustainability",
+        "type": "elective"
+      },
+      {
+        "name": "Practice of Marketing Management",
+        "type": "elective"
+      },
+      {
+        "name": "Promotion and Advertising",
+        "type": "elective"
+      },
+      {
+        "name": "Quantitative Methods for Marketing Intelligence",
+        "type": "elective"
+      },
+      {
+        "name": "Research Methods",
+        "type": "elective"
+      },
+      {
+        "name": "Sales Management",
+        "type": "elective"
+      },
+      {
+        "name": "Seminars in Emerging Technology",
+        "type": "elective"
+      },
+      {
+        "name": "Services Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Social Media Marketing",
+        "type": "elective"
+      },
+      {
+        "name": "Technology Innovation and Management",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "4 compulsory subjects, 6 elective subjects and 1 AIE subject; or 2 electives plus Research Methods and a Dissertation (9 credits)."
+  },
+  {
+    "slug": "polyu-msc-mqse",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Microelectronics and Quantum Systems Engineering",
+    "field": "Electrical Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/46013-mqs-mqt",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$9,300 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree in electrical and electronic engineering or related disciplines; other disciplines with at least 2 years of relevant work experience considered",
+    "credits": "31 credits",
+    "structure": "18 core credits, 12 elective credits and 1 AIE credit; optional 9-credit Dissertation."
+  },
+  {
+    "slug": "polyu-msc-orra",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Operational Research and Risk Analysis",
+    "field": "Industrial Engineering",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/63024-ofm-opm",
+    "cycle": "2027 entry",
+    "deadlines": [
+      {
+        "round": "Early Round",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main Round",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$11,300 per credit for local and non-local students",
+    "english_policy": "TOEFL iBT 80 / IELTS 6.0 (if Bachelor's not taught in English)",
+    "requirements": "Bachelor's degree with Honours in engineering, computer science, basic science, finance, economics or the equivalent",
+    "courses": [
+      {
+        "name": "Advanced Operations Research Methods",
+        "type": "core"
+      },
+      {
+        "name": "Business Forecasting",
+        "type": "core"
+      },
+      {
+        "name": "Financial Modeling",
+        "type": "core"
+      },
+      {
+        "name": "Operations Research Methods",
+        "type": "core"
+      },
+      {
+        "name": "Principles of Risk Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Probability and Stochastic Models",
+        "type": "core"
+      },
+      {
+        "name": "Simulation and Risk Analysis",
+        "type": "core"
+      },
+      {
+        "name": "Academic Integrity and Ethics in Computer and Mathematical Sciences",
+        "type": "core"
+      },
+      {
+        "name": "Advanced Topics in InsurTech",
+        "type": "elective"
+      },
+      {
+        "name": "Advanced Topics in Quantitative Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Corporate Risk Management",
+        "type": "elective"
+      },
+      {
+        "name": "Economics for Financial Analysis",
+        "type": "elective"
+      },
+      {
+        "name": "Investment Science",
+        "type": "elective"
+      },
+      {
+        "name": "Mathematics of Derivative Pricing",
+        "type": "elective"
+      },
+      {
+        "name": "Mathematics of Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Optimisation Methods",
+        "type": "elective"
+      },
+      {
+        "name": "Principles of Corporate Finance",
+        "type": "elective"
+      },
+      {
+        "name": "Quantum Computing for Data Science",
+        "type": "elective"
+      },
+      {
+        "name": "Scientific Computing",
+        "type": "elective"
+      },
+      {
+        "name": "Statistical Data Mining",
+        "type": "elective"
+      },
+      {
+        "name": "Statistical Inference",
+        "type": "elective"
+      },
+      {
+        "name": "Stochastic Models for Carbon Pricing and Trading",
+        "type": "elective"
+      },
+      {
+        "name": "Supply Chain Management",
+        "type": "elective"
+      }
+    ],
+    "credits": "31 credits",
+    "structure": "7 compulsory subjects (21 credits), and 3 elective subjects (9 credits) or a Dissertation (9 credits), plus a 1-credit Academic Integrity and Ethics subject."
+  },
+  {
+    "slug": "polyu-qff",
+    "school": "The Hong Kong Polytechnic University",
+    "name": "MSc in Quantitative Finance and FinTech",
+    "field": "Quantitative Finance",
+    "country": "Hong Kong",
+    "city": "Hong Kong",
+    "url": "https://www.polyu.edu.hk/study/pg/tpg/2027/63029-qfm-qpm",
+    "duration_months": 18.0,
+    "cycle": "Sept 2027",
+    "deadlines": [
+      {
+        "round": "Early",
+        "date": "2026-10-20"
+      },
+      {
+        "round": "Main",
+        "date": "2027-02-25"
+      }
+    ],
+    "tuition_text": "HK$14,900 per credit; 31 credits",
+    "requirements": "Bachelor's in maths, statistics, business, finance, science, CS, engineering"
+  }
+]

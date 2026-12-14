@@ -2,7 +2,7 @@ const $ = selector => document.querySelector(selector);
 const escape = value => String(value ?? "").replaceAll("&", "&amp;").replaceAll("<", "&lt;")
   .replaceAll(">", "&gt;").replaceAll('"', "&quot;");
 let zh = false;
-try { zh = localStorage.getItem("shortlist.language") === "zh"; } catch { /* Storage disabled. */ }
+try { zh = /^zh(-|$)/.test(localStorage.getItem("shortlist.language") || ""); } catch { /* Storage disabled. */ }
 const t = (en, cn) => zh ? cn : en;
 
 const paths = {

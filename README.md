@@ -142,6 +142,18 @@ lines about dates, costs, tests and stats (~3k characters a page), and makes one
 validated (dates in range, tuition plausible, GPA on 4.0) and stored with the quote they came from. Pages are
 cached in `var/pages/`, so reruns are free. Sites that block bots (HTTP 403) are skipped, not worked around.
 
+## Shortlist Studio beta (`studio/`)
+
+The invite-only Atria beta includes a FastAPI service, a Next.js web client, an Electron Mac app
+and an Expo mobile app. The initial import preserves the private `shortlist-studio` snapshot at
+`06227e4` (upstream range `1e5980a..06227e4`). Later commits cover integration with Shortlist.
+Review eligibility under the Builder Rules before merging.
+
+It runs separately from the iMessage service and is not part of the Railway image (see `studio/README.md` for
+Docker and local setup). Its optional coaching model uses Nebius Token Factory with the same `NEBIUS_*` /
+`LLM_*` variables as `src/advisor`. Its program data comes from its own reviewed files in `studio/server/catalog/`,
+not yet from `data/programs.db`. The web client and the pages above share the `shortlist.language` preference.
+
 ## Prior work disclosure
 
 The 53 quantitative-finance programs in `data/` were collected from official sites before kickoff

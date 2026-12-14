@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'self'; img-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; frame-src 'none'"
+    />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title data-en="Atria · Application assistant">Atria · 辅助网申</title>
+    <link rel="stylesheet" href="portal.css" />
+    <script defer src="portal.js"></script>
+  </head>
+  <body>
+    <aside>
+      <header>
+        <nav>
+          <img src="logo.svg" alt="" width="25" height="25" />
+          <strong data-en="Form assistant">辅助网申</strong>
+          <button id="back" class="icon" aria-label="后退" data-en-label="Back" disabled>
+            <svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" /></svg>
+          </button>
+          <button id="forward" class="icon" aria-label="前进" data-en-label="Forward" disabled>
+            <svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
+          <button
+            id="reload"
+            class="icon"
+            aria-label="重新载入地址"
+            data-en-label="Reload"
+            title="重新打开当前地址，未保存的内容将丢失"
+            data-en-title="Reload this page and discard unsaved changes"
+          >
+            <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.2 6.6M20 4v7h-7" /></svg>
+          </button>
+        </nav>
+        <div class="address">
+          <svg viewBox="0 0 24 24">
+            <rect x="5" y="10" width="14" height="11" rx="3" />
+            <path d="M8 10V7a4 4 0 1 1 8 0v3m-4 4v3" /></svg
+          ><bdi id="host">正在连接</bdi>
+        </div>
+        <div class="project">
+          <small id="school"></small>
+          <h1 id="title"></h1>
+        </div>
+      </header>
+      <main>
+        <p id="message" role="status" aria-live="polite">正在打开学校页面…</p>
+        <section id="home">
+          <h2 data-en="Current page">当前页面</h2>
+          <button id="scan" class="primary" disabled>
+            <svg viewBox="0 0 24 24"><path d="M4 8V4h4m8 0h4v4M4 16v4h4m8 0h4v-4M7 10h10m-10 4h7" /></svg
+            ><span data-en="Scan and fill">识别与填写</span>
+          </button>
+          <p
+            data-en="Sign in to the university website. Scan each page, preview matching profile fields and choose which ones to fill."
+          >
+            在学校页面登录后，逐页识别可填写的档案信息。可先预览，再决定填入哪些内容。
+          </p>
+          <div class="manual">
+            <h2 data-en="Your checklist">由你核对</h2>
+            <ul>
+              <li
+                data-en="Enter passwords and verification codes yourself. Choose files, answer questions and read the declarations."
+              >
+                手动输入密码和验证码，选择附件、回答问题并阅读声明。
+              </li>
+              <li
+                data-en="Save and continue on the university page. Approve only requests you just initiated."
+              >
+                在学校页面保存并继续下一步。发送数据时只批准你刚发起的操作。
+              </li>
+            </ul>
+          </div>
+        </section>
+        <section id="suggestions" hidden>
+          <h2 id="count"></h2>
+          <p
+            id="empty"
+            hidden
+            data-en="No empty fields are available for autofill. Existing entries, login details and declarations stay unchanged."
+          >
+            本页没有可自动填入的空白项。已填值、登录信息和声明会保留原样。
+          </p>
+          <div id="fields"></div>
+          <details id="required">
+            <summary id="missing"></summary>
+            <ul id="manual"></ul>
+          </details>
+          <p
+            id="autosave"
+            data-en="Check the domain first. The university can read and may automatically save the values you fill in."
+          >
+            填入后，学校网页可以读取这些值，也可能自动保存。请核对当前域名。
+          </p>
+        </section>
+        <section id="submission" hidden>
+          <h2 data-en="Review submission">核对递交</h2>
+          <dl>
+            <dt data-en="Destination">接收网站</dt>
+            <dd id="destination"></dd>
+            <dt data-en="Button">页面按钮</dt>
+            <dd id="submit-label"></dd>
+            <dt data-en="Fields">本页字段</dt>
+            <dd id="summary"></dd>
+            <dt data-en="New files">本页新增附件</dt>
+            <dd id="attachments"></dd>
+          </dl>
+          <p
+            data-en="Check your name, program, intake, documents and declarations on the right. Counts exclude previously saved entries."
+          >
+            请在右侧核对姓名、项目、入学时间、已上传材料和所有声明。本页统计不含之前已保存的内容。
+          </p>
+          <label class="consent"
+            ><input type="checkbox" id="confirm" /><span
+              data-en="I have reviewed the university page and authorize clicking Submit. No payment is involved."
+              >我已核对学校页面，确认按下递交按钮。本次操作不涉及付款。</span
+            ></label
+          >
+        </section>
+        <section id="sent" hidden>
+          <h2 data-en="Check for a receipt">请核对学校回执</h2>
+          <p
+            data-en="Automatic actions are paused. Check the university page or email for confirmation and save your application number. Verify the outcome before trying again."
+          >
+            本窗口已暂停自动操作。请查看学校页面或确认邮件，保留申请编号。没有回执时请先核实，避免重复递交。
+          </p>
+          <p data-en="Atria will not automatically mark this application as submitted.">
+            工作台不会自动将申请标记为「已递交」。
+          </p>
+        </section>
+      </main>
+      <footer>
+        <button id="review" disabled data-en="Review submission">核对递交</button>
+        <button id="fill" class="primary" hidden>填入选中项</button>
+        <button id="commit" class="primary" hidden disabled data-en="Submit application">
+          确认递交
+        </button>
+        <button id="cancel" class="plain" hidden data-en="Back">返回</button>
+        <small
+          ><svg viewBox="0 0 24 24">
+            <path d="M12 3 4 6v6c0 4 3 7 8 10 5-3 8-6 8-10V6zM8 12l3 3 5-6" /></svg
+          ><span data-en="Payments off · Session cleared on close"
+            >付款已禁用　关闭窗口后清除登录</span
+          ></small
+        >
+      </footer>
+    </aside>
+  </body>
+</html>

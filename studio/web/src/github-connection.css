@@ -1,0 +1,84 @@
+.gh-account,
+.gh-list article,
+.gh-filters {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+.gh-account {
+  justify-content: space-between;
+  flex-wrap: wrap;
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  padding: 16px;
+  margin: 6px 0 10px;
+}
+.gh-account strong,
+.gh-list strong {
+  overflow-wrap: anywhere;
+}
+.gh-account small,
+.gh-list small {
+  display: block;
+  margin-top: 3px;
+}
+.gh-account p,
+.gh-list p {
+  margin: 3px 0;
+  font-size: 14px;
+}
+.gh-account .row {
+  gap: 16px;
+}
+.gh-linked {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 13px;
+  color: var(--green);
+}
+.gh-filters {
+  margin: 12px 0;
+}
+.gh-filters label {
+  flex: 1;
+  min-width: 0;
+  position: relative;
+}
+.gh-filters label svg {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--muted);
+}
+.gh-filters input {
+  padding-left: 35px;
+  width: 100%;
+  min-width: 0;
+}
+.gh-filters select {
+  width: auto;
+  max-width: 42%;
+}
+.gh-list article {
+  align-items: flex-start;
+  border-bottom: 1px solid var(--line);
+  padding: 13px 2px;
+  overflow-wrap: anywhere;
+}
+.gh-list article > svg {
+  color: var(--muted);
+  margin-top: 3px;
+  flex-shrink: 0;
+}
+.gh-list {
+  max-height: min(49vh, 470px);
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.gh-connect [role='alert'] {
+  color: var(--orange);
+  margin-top: 12px;
+}

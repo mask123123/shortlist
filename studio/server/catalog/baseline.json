@@ -1,0 +1,752 @@
+{
+  "completed_at": "2026-12-14T12:17:18.654877+00:00",
+  "counts": {
+    "failed": 9,
+    "matched": 97
+  },
+  "programs": {
+    "cityu-ma-gbm": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:31.012154+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-ma-intacct": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:43.598559+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-ai": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:41.947706+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cityu-msc-aib": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:31.012154+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-bda": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:36.589806+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cityu-msc-bis": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:31.012154+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-bme": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:29.538915+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-cie": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:48.587307+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cityu-msc-civil-infra": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:32.942828+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-cs": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:44.971725+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cityu-msc-ds": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:35.925757+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-econ": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:31.012154+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-eee": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:52.139802+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cityu-msc-engmgmt": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:50:21.141818+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-finance": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:33.706754+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-marketing": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:31.012154+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-matsci": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:26.736054+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-mech-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:23.894679+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-mgmt-innov": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:31.012154+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msc-pacg": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:46:40.353951+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cityu-msc-physics": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:51:38.809679+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msfe": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:25.351503+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cityu-msfms": {
+      "changed": [],
+      "checked_at": "2026-12-14T11:50:24.726072+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "cuhk-fintech": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-maccountancy": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-ai": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-bme": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-cs": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-ee": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-finance": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-ie": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-mae": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-marketing": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-math": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-physics": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-seem": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-msc-stats-ds": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "cuhk-rms": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.213060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkbu-mathfin": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:23.262646+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "hku-ftda": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-maccounting": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:14.482152+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 3
+    },
+    "hku-meconomics": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:14.482152+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 3
+    },
+    "hku-mfin": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:14.482152+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 3
+    },
+    "hku-mfin-fintech": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:14.482152+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-msc-ba": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:14.482152+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 3
+    },
+    "hku-msc-marketing": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:14.482152+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 3
+    },
+    "hku-msceng-civil-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-msceng-eee": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-msceng-ielm": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-msceng-materials": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-msceng-mech-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-mscs": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hku-mstat": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:14.161660+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-mafm": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:16.698364+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "hkust-msba": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:13.330817+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 4
+    },
+    "hkust-msc-ai": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:31.384654+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-bdt": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:33.658813+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-cee": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:44.564327+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-econ": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:18.833146+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "hkust-msc-eee": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:42.205770+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-fina": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:41:01.700616+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "hkust-msc-gom": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:22.964473+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "hkust-msc-ism": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:50.814875+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-it": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:35.661832+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-mark": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:20.912785+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-mate": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:40.048743+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "hkust-msc-mech": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:37.838477+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "ntu-msc-accountancy": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:51.658060+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "ntu-msc-ai": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:24.013400+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "ntu-msc-business-analytics": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:13.803076+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "ntu-msc-civil-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:28.424206+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "ntu-msc-comm-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:30.510594+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "ntu-msc-fin-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:49.221280+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "ntu-msc-ic-microelectronics": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:38.508751+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "ntu-msc-marketing-science": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:45:53.816221+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "ntu-msc-materials": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:43.367575+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 1
+    },
+    "nus-mcomp": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:47:19.816686+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 4
+    },
+    "nus-msba": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:32.796411+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-civil-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:34.116973+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-finance": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:36.894707+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-ise": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:36.895571+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-management": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:38.828960+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-materials": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:38.829492+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-mech-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:38.829794+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-quant-finance": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:41.250003+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "nus-msc-stats": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:40:43.107516+00:00",
+      "failed": 1,
+      "status": "failed",
+      "total": 1
+    },
+    "polyu-msc-acct": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-afa": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-ai-bdc": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-ba": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-bme": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-civil-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-dsa": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-econ": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-eie": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-fin-corp": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-fin-invest": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-iml": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-it": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-math-ai": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-mech-eng": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-microelec-mat": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-mkt": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-mqse": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-msc-orra": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    },
+    "polyu-qff": {
+      "changed": [],
+      "checked_at": "2026-12-14T10:42:15.456617+00:00",
+      "failed": 0,
+      "status": "matched",
+      "total": 2
+    }
+  },
+  "release": "5ec318184041ba372d19b35289fca4f2032bda2c0043bdf2c4dd50c8c6b1cf1a"
+}

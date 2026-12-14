@@ -1,0 +1,882 @@
+[
+  {
+    "domain": "princeton.edu",
+    "name": "Architecture",
+    "degree": "M.Arch.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/architecture",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Chemical and Biological Engineering",
+    "degree": "M.S.E.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/chemical-and-biological-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Chemical and Biological Engineering",
+    "degree": "M.Eng.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/chemical-and-biological-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Chemistry",
+    "degree": "M.S.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/chemistry",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Civil and Environmental Engineering",
+    "degree": "M.S.E.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Civil and Environmental Engineering",
+    "degree": "M.Eng.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/civil-and-environmental-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Computer Science",
+    "degree": "M.S.E.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/computer-science",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Electrical and Computer Engineering",
+    "degree": "M.Eng.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/electrical-and-computer-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Finance",
+    "degree": "M.Fin.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/finance",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Mechanical and Aerospace Engineering",
+    "degree": "M.S.E.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/mechanical-and-aerospace-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Mechanical and Aerospace Engineering",
+    "degree": "M.Eng.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/mechanical-and-aerospace-engineering",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Princeton School of Public and International Affairs",
+    "degree": "M.P.A.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/princeton-school-public-and-international-affairs",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "princeton.edu",
+    "name": "Princeton School of Public and International Affairs",
+    "degree": "M.P.P.",
+    "source": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "url": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study/princeton-school-public-and-international-affairs",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Semiconductors and",
+    "degree": "Microelectronics",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Aerospace Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/aerospace-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Automotive Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Biomedical Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/biomedical-engineering-meng/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Biomedical Engineering",
+    "degree": "MS",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/biomedical-engineering-ms/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Biomedical Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/biomedical-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Chemical Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/chemical-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Civil Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/civil-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Climate Impacts & Solutions",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Computer Science and Engineering",
+    "degree": "MS",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Computer Science and Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Construction Engineering and Management",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/construction-engineering-and-management-meng/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Construction Engineering and Management",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Data Science",
+    "degree": "MS",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/data-science-ms/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Design Science",
+    "degree": "MS",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/design-science-ms/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Electrical & Computer Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Electrical & Computer Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Energy Systems Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/energy-systems-engineering-meng-online-on-campus/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Engineering Education Research",
+    "degree": "MS",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Environmental Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/environmental-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Global Automotive & Manufacturing Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Industrial & Operations Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/industrial-operations-engineering-meng-online-on-campus/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Industrial & Operations Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/industrial-operations-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Macromolecular Science and Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Manufacturing",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Materials Science and Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Mechanical Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "fetched": "2026-12-14",
+    "url": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Naval Architecture and Marine Engineering",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/naval-architecture-and-marine-engineering-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Nuclear Engineering and Radiological Sciences",
+    "degree": "MSE",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/nuclear-engineering-and-radiological-sciences-mse/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Robotics",
+    "degree": "MS",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/robotics-ms/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Smart Infrastructure Finance",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/smart-infrastructure-finance-meng/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Space Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/space-engineering-meng/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Structural Engineering",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/structural-engineering-meng/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "umich.edu",
+    "name": "Systems Engineering Design",
+    "degree": "MEng",
+    "source": "https://www.engin.umich.edu/majors-programs/graduate-professional/masters/",
+    "url": "https://www.engin.umich.edu/offerings/systems-engineering-design-meng-online-on-campus/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Arts (Earth and Atmospheric Sciences) and Master of Science (Earth and Atmospheric Sciences)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-earth-and-atmospheric-sciences-and-master-of-science-earth-and-atmospheric-sciences.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-earth-and-atmospheric-sciences-and-master-of-science-earth-and-atmospheric-sciences.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science in Integrated Petroleum Geosciences (Earth and Atmospheric Sciences)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-integrated-petroleum-geosciences-earth-and-atmospheric-sciences.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-integrated-petroleum-geosciences-earth-and-atmospheric-sciences.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science (Computing Science)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-computing-science.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-computing-science.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science (Kinesiology, Sport, and Recreation)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-kinesiology-sport-and-recreation.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-kinesiology-sport-and-recreation.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science (Medical Sciences)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-medical-sciences.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-medical-sciences.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science in Urban and Regional Planning (Accelerated 1 year)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-urban-and-regional-planning-accelerated-1-year.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-urban-and-regional-planning-accelerated-1-year.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Engineering (Electrical and Computer Engineering)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-electrical-and-computer-engineering.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-electrical-and-computer-engineering.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Engineering (Civil and Environmental Engineering)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Engineering (Chemical and Materials Engineering)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-chemical-and-materials-engineering.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-chemical-and-materials-engineering.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Engineering (Civil and Environmental Engineering) in the research area of Construction Engineering and Management",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering-construction-engineering-and-management.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-civil-and-environmental-engineering-construction-engineering-and-management.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Engineering (Mechanical Engineering)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-mechanical-engineering.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-engineering-mechanical-engineering.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Business Administration Master of Engineering Combined Degrees Program (Chemical and Materials Engineering)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-master-of-engineering-combined-degrees-program-chemical-and-materials-engineering.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-master-of-engineering-combined-degrees-program-chemical-and-materials-engineering.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Business Administration Master of Engineering Combined Degrees Program (Electrical and Computer Engineering)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-master-of-engineering-combined-degrees-program-electrical-and-computer-engineering.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-master-of-engineering-combined-degrees-program-electrical-and-computer-engineering.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Arts in the History of Art, Design, and Visual Culture (Art and Design)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-in-the-history-of-art-design-and-visual-culture-art-and-design.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-in-the-history-of-art-design-and-visual-culture-art-and-design.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Arts (Economics)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-economics.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-economics.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Arts (Modern Languages and Cultural Studies)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-modern-languages-and-cultural-studies.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-modern-languages-and-cultural-studies.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Arts (Digital Humanities)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-digital-humanities.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-digital-humanities.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Arts Master of Library and Information Studies (Digital Humanities)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-master-of-library-and-information-studies-digital-humanities.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-arts-master-of-library-and-information-studies-digital-humanities.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Educational Studies)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-studies.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-studies.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Educational Policy Studies)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-policy-studies.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-policy-studies.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Elementary Education)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-elementary-education.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-elementary-education.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Educational Studies)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-studies-online.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-studies-online.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Secondary Education)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-secondary-education.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-secondary-education.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Health Sciences Education)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-health-sciences-education.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-health-sciences-education.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Education (Educational Psychology)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-psychology.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-education-educational-psychology.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Business Administration (Business)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-business.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-business.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Accounting (Business)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-accounting-business.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-accounting-business.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Management Analytics (Business)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-management-analytics-business.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-management-analytics-business.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Business Administration Master in Urban and Regional Planning Combined Program (Business)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-master-in-urban-and-regional-planning-combined-program-business.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-business-administration-master-in-urban-and-regional-planning-combined-program-business.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Nursing",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-nursing.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-nursing.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Nurse Practitioner Practice",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-nurse-practitioner-practice.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-nurse-practitioner-practice.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Public Health (course-based)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-public-health-course-based.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-public-health-course-based.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Public Health in General Public Health (course-based)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-public-health-in-general-public-health-course-based.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-public-health-in-general-public-health-course-based.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science in Public Health in General Public Health (thesis-based)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-public-health-in-general-public-health-thesis-based.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-public-health-in-general-public-health-thesis-based.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science in Public Health in Environmental Health Sciences (thesis-based)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-public-health-in-environmental-health-sciences-thesis-based.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-public-health-in-environmental-health-sciences-thesis-based.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Science in Public Health in Epidemiology (thesis-based)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-public-health-in-epidemiology-thesis-based.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-science-in-public-health-in-epidemiology-thesis-based.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Design (Art and Design)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-design-art-and-design.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-design-art-and-design.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Laws",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-laws.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-laws.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Fine Arts (Art and Design)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-art-and-design.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-art-and-design.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Fine Arts with a specialization in Design (Drama)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-with-a-specialization-in-design-drama.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-with-a-specialization-in-design-drama.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Fine Arts with a specialization in Directing (Drama)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-with-a-specialization-in-directing-drama.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-with-a-specialization-in-directing-drama.html"
+  },
+  {
+    "domain": "ualberta.ca",
+    "name": "Master of Fine Arts with a specialization in Theatre Practice (Drama)",
+    "degree": "Master",
+    "source": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-with-a-specialization-in-theatre-practice-drama.html",
+    "fetched": "2026-12-14",
+    "url": "https://www.ualberta.ca/en/graduate-programs/master-of-fine-arts-with-a-specialization-in-theatre-practice-drama.html"
+  },
+  {
+    "name": "Museum Studies (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/museum-studies-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/museum-studies-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "English (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/english-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/english-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Global Development Practice (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/global-development-practice-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/global-development-practice-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Finance (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/finance-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/finance-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Systems Engineering (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/systems-engineering-masters-degree-program/",
+    "url": "https://extension.harvard.edu/academics/programs/systems-engineering-masters-degree-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Government (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/government-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/government-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Management (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/management-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/management-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Computer Science (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/computer-science-masters-degree-program/",
+    "url": "https://extension.harvard.edu/academics/programs/computer-science-masters-degree-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "International Relations (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/international-relations-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/international-relations-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Creative Writing and Literature (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/creative-writing-and-literature-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/creative-writing-and-literature-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Cybersecurity (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/cybersecurity-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/cybersecurity-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Data Science and Artificial Intelligence (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/data-science-artificial-intelligence-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/data-science-artificial-intelligence-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "History (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/history-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/history-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Journalism (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/journalism-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/journalism-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Biology (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/biology-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/biology-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Anthropology (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/anthropology-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/anthropology-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Biotechnology (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/biotechnology-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/biotechnology-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Psychology (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/psychology-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/psychology-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Sustainability (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/sustainability-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/sustainability-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Industrial-Organizational Psychology (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/industrial-organizational-psychology-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/industrial-organizational-psychology-graduate-program/",
+    "fetched": "2026-12-14"
+  },
+  {
+    "name": "Mathematics for Teaching (Harvard Extension School)",
+    "degree": "Master",
+    "domain": "harvard.edu",
+    "source": "https://extension.harvard.edu/academics/programs/mathematics-for-teaching-graduate-program/",
+    "url": "https://extension.harvard.edu/academics/programs/mathematics-for-teaching-graduate-program/",
+    "fetched": "2026-12-14"
+  }
+]
