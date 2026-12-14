@@ -13,6 +13,8 @@
   main { max-width:720px; margin:0 auto; padding:24px 20px 64px; }
   .brand { font-weight:800; letter-spacing:-.02em; font-size:20px; }
   .brand span { color:var(--accent); }
+  header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+  header a { color:var(--accent); font-size:14px; font-weight:600; text-underline-offset:4px; }
   h1 { font-size:clamp(30px,6vw,44px); line-height:1.1; letter-spacing:-.03em; margin:28px 0 12px; }
   .sub { color:var(--muted); font-size:18px; margin:0 0 24px; }
   .cta { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:18px; border-radius:16px;
@@ -38,7 +40,10 @@
 </head>
 <body>
 <main>
-  <div class="brand">Short<span>list</span></div>
+  <header>
+    <div class="brand">Short<span>list</span></div>
+    <a href="/materials">Organize files</a>
+  </header>
 
   <h1>Your AI admissions agent.<br>Just text it.</h1>
   <p class="sub">Send your major, GPA and goals. Get a reach / target / safety list of master's programs with real deadlines,

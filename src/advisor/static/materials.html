@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Organize application files · Shortlist</title>
+  <link rel="stylesheet" href="/materials.css">
+  <script type="module" src="/materials.mjs"></script>
+</head>
+<body>
+<main>
+  <header>
+    <a class="brand" href="/">Short<span>list</span></a>
+    <a href="/">← Back to advisor</a>
+  </header>
+  <h1>Organize your application files</h1>
+  <p class="intro">Check your drafts, test scores and letters in one place. Shortlist suggests categories from file and folder names in English or Chinese.</p>
+
+  <section aria-label="Choose application materials">
+    <div class="picker">
+      <svg class="folder" width="104" height="90" viewBox="0 0 104 90" aria-hidden="true">
+        <path d="M5 22Q5 16 11 16H35L44 24H89Q95 24 95 30V76H5Z" fill="#14213d"/>
+        <g transform="rotate(-9 47 38)">
+          <rect x="20" y="8" width="50" height="57" rx="4" fill="#e8efff" stroke="#14213d" stroke-width="2"/>
+          <path d="M28 18H48M28 25H58M28 32H58" fill="none" stroke="#7097e7" stroke-width="3"/>
+        </g>
+        <g transform="rotate(9 64 44)">
+          <rect x="40" y="9" width="47" height="60" rx="4" fill="#fff" stroke="#14213d" stroke-width="2"/>
+          <path d="M49 20H65M49 27H77M49 34H77" fill="none" stroke="#1d4ed8" stroke-width="3"/>
+        </g>
+        <path d="M4 37Q4 33 9 33H39L46 41H96Q101 41 100 46L95 74Q94 80 88 80H15Q9 80 8 74Z" fill="#1d4ed8" stroke="#14213d" stroke-width="2"/>
+        <path d="M43 60L50 67L64 52" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" stroke-width="4"/>
+      </svg>
+      <div>
+        <div class="actions">
+          <button type="button" id="choose-files" disabled>Choose files</button>
+          <button type="button" id="choose-folder" disabled>Choose folder</button>
+        </div>
+        <input type="file" id="files" multiple hidden>
+        <input type="file" id="folder" webkitdirectory multiple hidden>
+        <p id="hint">Choose several documents or images, or add one folder at a time.</p>
+      </div>
+    </div>
+    <p class="privacy">
+      <svg width="17" height="19" viewBox="0 0 17 19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+        <rect x="2" y="8" width="13" height="10" rx="2"/><path d="M5 8V5a3.5 3.5 0 0 1 7 0v3M8.5 12v3"/>
+      </svg>
+      <span><strong>Only in this tab.</strong> The page never opens or uploads your files. Names and corrections disappear when you leave or reload.</span>
+    </p>
+    <noscript>Enable JavaScript to organize files in your browser.</noscript>
+  </section>
+
+  <section id="review" aria-labelledby="review-title" hidden>
+    <div class="spread">
+      <h2 id="review-title">Review categories</h2>
+      <button type="button" id="clear" class="link">Clear list</button>
+    </div>
+    <p id="summary"></p>
+    <p id="skipped" hidden></p>
+    <div id="results" hidden>
+      <label class="spread" for="filter">Filter by category
+        <select id="filter" autocomplete="off"></select>
+      </label>
+      <ul id="list"></ul>
+      <p id="empty" hidden>No files in this category. Choose another filter or add more files.</p>
+      <button type="button" id="more" class="link" hidden>Show more</button>
+    </div>
+  </section>
+  <p class="sr-only" id="announcement" role="status"></p>
+
+  <details>
+    <summary>Which files appear here?</summary>
+    <p>Choose PDF, Word, RTF, Markdown, text, JPEG, PNG, WebP or HEIC files. Use a descriptive name such as <bdi>Personal statement.docx</bdi> or <bdi>成绩单.pdf</bdi>. For folders, a name like <bdi>Transcripts/scan.pdf</bdi> also works.</p>
+    <p>Shortlist skips unrecognized names, hidden files, suspected backups, credentials and scripts. The list holds up to 500 files. A browser may call its folder chooser “Upload” even though all sorting happens here.</p>
+    <p>Change a label to correct it. A possible offer still needs verification with the school. Nothing here changes an application, moves files or sends a message.</p>
+  </details>
+</main>
+</body>
+</html>

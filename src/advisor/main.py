@@ -1,6 +1,7 @@
 """HTTP surface. Every route the Linq playbook asks for lives here.
 
   GET  /                   companion page (no login): Text START button + live mirror
+  GET  /materials          local, filename-only review (no uploads or analytics)
   GET  /api/health         200 + what is configured
   POST /webhooks/linq      inbound iMessage -> 200 at once, reply in the background
   GET  /api/turns          last 5 turns, redacted (public mirror)
@@ -18,7 +19,7 @@ import time
 from pathlib import Path
 
 from fastapi import BackgroundTasks, FastAPI, Header, HTTPException, Request
-from fastapi.responses import HTMLResponse, JSONResponse
+from fastapi.responses import FileResponse, HTMLResponse, JSONResponse
 from pydantic import BaseModel, Field
 
 from . import brain, catalog, reminders, store, telemetry
@@ -50,6 +51,30 @@ def home() -> str:
     return (html.replace("{{PHONE}}", phone)
                 .replace("{{PHONE_PRETTY}}", settings.linq_phone or "number coming soon")
                 .replace("{{MS_SLUG}}", settings.ms_project_slug or ""))
+
+
+# Serve only these three files. Keep this document separate from the mirror, chat and site counter.
+@app.get("/materials")
+def materials() -> FileResponse:
+    return FileResponse(STATIC / "materials.html", media_type="text/html", headers={
+        "Content-Security-Policy": (
+            "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; "
+            "base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        ),
+        "Referrer-Policy": "no-referrer",
+        "Cache-Control": "no-store",
+        "X-Content-Type-Options": "nosniff",
+    })
+
+
+@app.get("/materials.mjs")
+def materials_script() -> FileResponse:
+    return FileResponse(STATIC / "materials.mjs", media_type="text/javascript")
+
+
+@app.get("/materials.css")
+def materials_style() -> FileResponse:
+    return FileResponse(STATIC / "materials.css", media_type="text/css")
 
 
 @app.get("/api/health")

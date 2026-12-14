@@ -47,6 +47,22 @@ Live proof, all from real calls (nothing hardcoded):
   share under 2 s, over the last 50 AI-generated iMessage replies.
 - The companion page shows both as badges; `POST /api/brain` returns `runtime` with each web reply.
 
+## Review application files in your browser
+
+Choose **Organize files** on the companion page or open `/materials`. Pick several files or,
+where supported, choose an application folder. You can add another folder to the same list.
+Filter the suggestions and change individual labels. Check possible offers with the school.
+The reviewer cannot confirm an admission decision or update an application.
+
+The separate page uses English and Chinese names and relative paths only. It never reads
+file contents or sends selections to the advisor. No analytics or external libraries run on
+this page. Its security policy blocks network connections after the static assets load.
+Clear the list, reload or leave to discard names and edits. Your original files stay in place.
+
+Up to 500 documents and images fit in a list. Hidden entries, likely credentials, backups,
+scripts and unrecognized names are skipped. Name matching can make mistakes, so choose
+only folders you intend to review. A browser may label its folder chooser “Upload”.
+
 ## Layout
 
 | File | Job |
@@ -62,6 +78,7 @@ Live proof, all from real calls (nothing hardcoded):
 | `src/advisor/telemetry.py` | Merry Shipmas user counter (hashed IDs only) |
 | `src/advisor/reminders.py` | Deadline reminders 14 and 3 days before |
 | `src/advisor/static/index.html` | Companion page: Text START button, web demo, live mirror, model badge |
+| `src/advisor/static/materials.*` | Local file reviewer, category rules and styles |
 | `data/` | Catalog seeds (`seed_*.json`) → `load_seed.py` → `programs.db` |
 
 ## Run locally
@@ -70,6 +87,7 @@ Live proof, all from real calls (nothing hardcoded):
 cp .env.example .env          # fill what you have; everything is optional locally
 uv sync
 uv run pytest -q
+node --test tests/materials.test.mjs  # offline filename checks, no npm packages
 uv run uvicorn advisor.main:app --reload
 ```
 

@@ -293,6 +293,12 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - First review received (@danvers, on v4): "Yes, smooth" / "it need more work but it is good in general" /
   loved "the global design and color palette". Feedback gate now: given 2/2, received 1/2, linked 0/1.
 
+**Day 3, Dec 14 (branch `feat/local-materials-review`, pending review):**
+- Added the companion page's **Organize files** link and `/materials`. English and Chinese names
+  and relative folder paths drive editable suggestions in the current tab. The page has no uploads,
+  analytics, model calls or persistent storage. Use `node --test tests/materials.test.mjs` for offline
+  classification checks and `uv run pytest -q` for the page and its network policy.
+
 ---
 
 ## 8. Next steps (pick from the top)
