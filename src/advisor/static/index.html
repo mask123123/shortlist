@@ -164,7 +164,7 @@ $("language").onclick = () => {
   setLanguage(document.documentElement.lang !== "zh");
   localStorage.setItem("shortlist.language", document.documentElement.lang);
 };
-window.addEventListener("pageshow", () => setLanguage(localStorage.getItem("shortlist.language") === "zh"));
+window.addEventListener("pageshow", () => setLanguage(/^zh(-|$)/.test(localStorage.getItem("shortlist.language") || "")));
 loadMirror(); setInterval(loadMirror, 5000);
 fetch("/api/runtime").then(r => r.json()).then(d => { replies = d.imessage_replies; showBadge(d.last); }).catch(() => {});
 </script>

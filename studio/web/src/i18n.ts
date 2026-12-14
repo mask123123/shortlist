@@ -47,6 +47,8 @@ function desktop() {
 }
 
 function valid(value: string | null): LanguageChoice {
+  // The FastAPI pages (/ and /workspace/) store 'zh' under the same key.
+  if (value === 'zh') return 'zh-CN'
   return value === 'en' || value === 'zh-CN' ? value : 'auto'
 }
 function apply(choice: LanguageChoice) {
