@@ -1,0 +1,82 @@
+.sl-backup {
+  margin-top: 12px;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  color: var(--ink);
+  background: var(--panel);
+}
+.sl-backup > button {
+  padding: 12px 15px;
+  width: 100%;
+  font-weight: 560;
+  font-size: 14px;
+}
+.sl-backup > button svg:first-child {
+  color: var(--blue);
+}
+.sl-backup > button svg:last-child {
+  margin-left: auto;
+}
+.sl-backup > button[aria-expanded='true'] svg:last-child {
+  transform: rotate(180deg);
+}
+.sl-backup-panel {
+  padding: 0 15px 13px;
+  font-size: 14px;
+}
+.sl-backup-panel p {
+  margin: 6px 0 12px;
+}
+.sl-backup-panel [aria-pressed='true'] {
+  background: var(--soft);
+  border-color: var(--blue);
+}
+.sl-backup-panel fieldset {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  border: none;
+  min-width: 0;
+  padding: 16px 0;
+  margin: 0;
+}
+.sl-backup-list {
+  max-height: 182px;
+  overflow: auto;
+  border-block: 1px solid var(--line);
+}
+.sl-backup-list > * {
+  padding: 9px 4px;
+}
+.sl-backup-list span {
+  overflow-wrap: anywhere;
+}
+.sl-backup-list small {
+  margin-left: auto;
+  flex: none;
+}
+.sl-backup-list input {
+  accent-color: var(--blue);
+  width: 17px;
+  height: 17px;
+  flex: none;
+}
+.sl-backup-panel .block-label {
+  margin: 0;
+}
+.sl-backup-panel .block-label input {
+  width: 100%;
+  min-width: 0;
+  font-size: 14px;
+}
+.sl-backup-fields {
+  display: grid;
+  gap: 10px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+}
+.sl-backup-panel [role='status'] {
+  color: var(--green);
+}
+.sl-backup-panel .error {
+  color: var(--orange);
+}

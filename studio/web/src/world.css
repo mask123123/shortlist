@@ -1,0 +1,281 @@
+.world-switch,
+.world-bookmark,
+.world-pages button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border-radius: 10px;
+  font-weight: 600;
+  min-height: 35px;
+  padding: 6px 12px;
+  color: var(--blue2);
+  background: var(--soft);
+}
+.world-switch {
+  box-shadow: 0 1px 5px #18335812;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  flex: none;
+}
+.world-switch:hover,
+.world-pages button:hover,
+.world-bookmark:hover {
+  background: var(--hover);
+}
+.world {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  --pad: clamp(14px, 2.2vw, 32px);
+  color: var(--ink);
+}
+.world-title {
+  padding: 18px var(--pad) 16px;
+  border-bottom: 1px solid var(--line);
+}
+.world-title > .link {
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.world-summary,
+.world-filters,
+.world-actions,
+.world-actions > div,
+.world-meta,
+.world-pages {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.world-summary {
+  margin: 8px 0 16px;
+  gap: 4px 16px;
+  align-items: baseline;
+}
+.world-summary h1,
+.world-caption h2,
+.world-course h3 {
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+.world-summary h1 {
+  font-size: 27px;
+}
+.world-caption h2 {
+  font-size: 19px;
+}
+.world-summary span,
+.world-caption p,
+.world small,
+.world-meta,
+.world-pages {
+  font-size: 13px;
+  color: var(--muted);
+}
+.world-filters .search {
+  flex: 1;
+  min-width: 0;
+}
+.world-filters select {
+  width: auto;
+  max-width: 40%;
+  font-size: 14px;
+  padding: 8px 12px;
+  color: var(--ink);
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.world-mobile {
+  display: none;
+}
+.world-grid {
+  display: grid;
+  grid-template-columns: minmax(214px, 28%) 1fr;
+  flex: 1;
+  min-height: 0;
+}
+.world-schools,
+.world-results {
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+.world-schools {
+  padding: 10px;
+  background: var(--panel2);
+  border-right: 1px solid var(--line);
+}
+.world-schools button {
+  display: grid;
+  grid-template-columns: 34px 1fr auto;
+  align-items: center;
+  text-align: left;
+  gap: 8px;
+  border-radius: 11px;
+  width: 100%;
+  padding: 12px 8px;
+  color: var(--ink);
+  overflow-wrap: anywhere;
+}
+.world-schools button strong {
+  font-size: 14px;
+  line-height: 1.35;
+  display: block;
+}
+.world-schools button small {
+  font-size: 12px;
+}
+.world-schools button[aria-pressed='true'] {
+  background: var(--soft);
+  color: var(--blue2);
+}
+.world-schools button:hover {
+  background: var(--hover);
+}
+.world-rank {
+  color: var(--blue2);
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+}
+.world-right {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  min-width: 0;
+}
+.world-caption {
+  padding: 16px var(--pad) 13px;
+  border-bottom: 1px solid var(--line);
+}
+.world-caption p {
+  margin: 5px 0 0;
+  line-height: 1.5;
+}
+.world-results {
+  padding: 0 var(--pad);
+  flex: 1;
+}
+.world-course {
+  padding: 19px 0;
+  border-bottom: 1px solid var(--line);
+}
+.world-course:last-child {
+  border: none;
+}
+.world-course h3 {
+  font-size: 17px;
+  margin: 6px 0 12px;
+}
+.world-actions {
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 13px;
+}
+.world-actions .secondary,
+.world-bookmark {
+  font-size: 13px;
+  min-height: 34px;
+  padding: 5px 10px;
+}
+.world-bookmark {
+  background: transparent;
+  color: var(--muted);
+}
+.world-bookmark.saved {
+  color: var(--blue2);
+}
+.world-meta .link,
+.world-actions .link,
+.world-caption .link {
+  font-size: 13px;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.world-pages {
+  border-top: 1px solid var(--line);
+  padding: 9px var(--pad);
+  justify-content: flex-end;
+}
+.world-pages button {
+  min-width: 35px;
+  padding: 6px;
+}
+.world-pages button:disabled {
+  opacity: 0.42;
+}
+@media (max-width: 940px) {
+  .world-schools {
+    display: none;
+  }
+  .world-mobile {
+    display: block;
+  }
+  .world-grid {
+    grid-template-columns: 100%;
+  }
+  .world-filters {
+    gap: 8px;
+  }
+  .world-filters .search {
+    flex-basis: 100%;
+    width: 100%;
+  }
+  .world-filters select {
+    max-width: none;
+    width: 0;
+    flex: 1;
+    min-width: 0;
+  }
+  .world-filters select.world-mobile {
+    flex: 1.5;
+  }
+}
+@media (max-width: 660px) {
+  .banner:has(.world-switch) {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .world-title {
+    padding: 10px var(--pad);
+  }
+  .world-summary {
+    margin: 3px 0 9px;
+  }
+  .world-summary h1 {
+    font-size: 21px;
+  }
+  .world-caption {
+    padding: 9px var(--pad);
+  }
+  .world-caption h2 {
+    font-size: 16px;
+  }
+  .world-summary span,
+  .world-caption p,
+  .world small {
+    font-size: 12px;
+  }
+  .world-course {
+    padding: 14px 0;
+  }
+  .world-actions > div {
+    gap: 8px;
+  }
+  .world-course h3 {
+    font-size: 16px;
+  }
+  .world-pages {
+    padding: 6px var(--pad);
+  }
+}

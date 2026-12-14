@@ -1,0 +1,248 @@
+{
+  "mit.edu": {
+    "directory": "https://oge.mit.edu/graduate-admissions/programs/",
+    "pages": {
+      "mit4": "https://catalog.mit.edu/degree-charts/",
+      "mitp0": "https://oge.mit.edu/programs/aeronautics-and-astronautics/",
+      "mitp1": "https://oge.mit.edu/programs/architecture/",
+      "mitp2": "https://oge.mit.edu/programs/biological-engineering-2/",
+      "mitp6": "https://oge.mit.edu/programs/chemical-engineering/",
+      "mitp12": "https://oge.mit.edu/programs/earth-atmospheric-and-planetary-sciences/",
+      "mitp18": "https://oge.mit.edu/programs/leaders-for-global-operations/",
+      "mitp20": "https://oge.mit.edu/programs/materials-science-and-engineering/",
+      "mitp22": "https://oge.mit.edu/programs/mechanical-engineering/",
+      "mitp25": "https://oge.mit.edu/programs/mit-sloan-evening-mba-program/",
+      "mitp26": "https://oge.mit.edu/programs/mit-sloan-executive-mba-program/",
+      "mitp27": "https://oge.mit.edu/programs/mit-sloan-fellows-mba-program/",
+      "mitp28": "https://oge.mit.edu/programs/mit-sloan-master-of-business-analytics/",
+      "mitp29": "https://oge.mit.edu/programs/mit-sloan-master-of-finance/",
+      "mitp30": "https://oge.mit.edu/programs/mit-sloan-master-of-science-in-management-studies/",
+      "mitp31": "https://oge.mit.edu/programs/mit-sloan-phd-program/",
+      "mitp32": "https://oge.mit.edu/programs/mit-sloan-mba-program/",
+      "mitp35": "https://oge.mit.edu/programs/nuclear-science-and-engineering/"
+    },
+    "scope": "MIT Course Catalog and Office of Graduate Education department pages. Some options require current MIT enrolment."
+  },
+  "stanford.edu": {
+    "directory": "https://applygrad.stanford.edu/portal/explore-programs?cmd=grad-program-list",
+    "pages": {
+      "stanford3": "https://applygrad.stanford.edu/portal/explore-programs?cmd=grad-program-list"
+    },
+    "scope": "Stanford graduate admissions directory. Does not cover all professional schools."
+  },
+  "harvard.edu": {
+    "directory": "https://www.harvard.edu/programs/",
+    "pages": {
+      "harvard7": "https://seas.harvard.edu/academics?field_degree_types%5B31%5D=31",
+      "gsas0": "https://gsas.harvard.edu/programs?f%5B0%5D=degrees_offered%3A158",
+      "gsas1": "https://gsas.harvard.edu/programs?f%5B0%5D=degrees_offered%3A160",
+      "gsas2": "https://gsas.harvard.edu/programs?f%5B0%5D=degrees_offered%3A159",
+      "hgsd": "https://www.gsd.harvard.edu/",
+      "hmpp": "https://www.hks.harvard.edu/admissions-aid/masters-program-admissions",
+      "hsph2": "https://hsph.harvard.edu/program-finder/?pf_degree_type=masters-degrees",
+      "hed": "https://www.gse.harvard.edu/degrees/masters"
+    },
+    "scope": "Harvard Griffin GSAS degree filters, SEAS, Design, Education, Kennedy School and selected Harvard Extension School programmes."
+  },
+  "caltech.edu": {
+    "directory": "https://gradoffice.caltech.edu/academics/degrees",
+    "pages": {
+      "caltech3": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/aerospace-ae/",
+      "caltechp4": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/applied-mechanics-am/",
+      "caltechp12": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/civil-engineering-ce/",
+      "caltechp18": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/electrical-engineering-ee/",
+      "caltechp26": "https://www.catalog.caltech.edu/current/information-for-graduate-students/special-regulations-for-graduate-options/mechanical-engineering-me/"
+    },
+    "scope": "Selected engineering options with explicit master’s programmes. Admission restrictions apply. PhD-only options excluded."
+  },
+  "upenn.edu": {
+    "directory": "https://catalog.upenn.edu/graduate/programs/",
+    "pages": {
+      "penn3": "https://www.lps.upenn.edu/graduate-programs",
+      "pge": "https://www.gse.upenn.edu/academics/find-your-program?credential=Master%27s&format=&interest_area=&location=",
+      "pdesign": "https://www.design.upenn.edu/degrees",
+      "pnurse": "https://www.nursing.upenn.edu/academics/masters-programs/"
+    },
+    "scope": "Liberal and Professional Studies, Graduate School of Education, Weitzman, Nursing and Online Engineering."
+  },
+  "cornell.edu": {
+    "directory": "https://gradschool.cornell.edu/academics/fields-of-study/fields/",
+    "pages": {
+      "cornell": "https://gradschool.cornell.edu/academics/fields-of-study/fields/"
+    },
+    "scope": "Graduate School fields of study."
+  },
+  "yale.edu": {
+    "directory": "https://gsas.yale.edu/programs-of-study",
+    "pages": {
+      "yale": "https://gsas.yale.edu/programs-of-study"
+    },
+    "scope": "Graduate School of Arts and Sciences only."
+  },
+  "jhu.edu": {
+    "directory": "https://e-catalogue.jhu.edu/programs/",
+    "pages": {
+      "jhu": "https://e-catalogue.jhu.edu/programs/"
+    },
+    "scope": "Academic Catalogue. Excludes certificates and combined bachelor’s degrees."
+  },
+  "berkeley.edu": {
+    "directory": "https://grad.berkeley.edu/admissions/our-programs/",
+    "pages": {
+      "berkeley": "https://grad.berkeley.edu/admissions/our-programs/"
+    },
+    "scope": "Graduate Division. Explicit master’s credentials only."
+  },
+  "uchicago.edu": {
+    "directory": "https://grad.uchicago.edu/admissions/programs/",
+    "pages": {
+      "chicago": "https://grad.uchicago.edu/admissions/programs/"
+    },
+    "scope": "UChicagoGRAD. Includes fields, concentrations and degree pathways."
+  },
+  "princeton.edu": {
+    "directory": "https://gradschool.princeton.edu/academics/degrees-requirements/fields-study",
+    "pages": {},
+    "scope": "Graduate School fields of study. Dated references from the public directory."
+  },
+  "mcgill.ca": {
+    "directory": "https://www.mcgill.ca/gradapplicants/programs",
+    "pages": {
+      "mcgill3": "https://www.mcgill.ca/students/courses/files/students.courses/graduate_course_catalogue_26-27.pdf"
+    },
+    "scope": "2026–27 graduate catalogue PDF degree bookmarks. May include non-admitting options."
+  },
+  "utoronto.ca": {
+    "directory": "https://www.sgs.utoronto.ca/programs/",
+    "pages": {
+      "toronto": "https://www.sgs.utoronto.ca/programs/"
+    },
+    "scope": "School of Graduate Studies."
+  },
+  "columbia.edu": {
+    "directory": "https://www.gsas.columbia.edu/content/masters-programs",
+    "pages": {
+      "columbia5": "https://sps.columbia.edu/academics/masters",
+      "columbia6": "https://www.engineering.columbia.edu/sites/default/files/2026-03/MS%20Express%20Chart_2026.pdf"
+    },
+    "scope": "School of Professional Studies plus MS titles on Columbia Engineering’s 2026 MS Express eligibility chart."
+  },
+  "northwestern.edu": {
+    "directory": "https://www.tgs.northwestern.edu/admission/academic-programs/explore-programs/",
+    "pages": {
+      "northwestern2": "https://www.tgs.northwestern.edu/admission/academic-programs/explore-programs/"
+    },
+    "scope": "The Graduate School program finder."
+  },
+  "ubc.ca": {
+    "directory": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs",
+    "pages": {
+      "ubc": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs",
+      "ubc1": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=1",
+      "ubc2": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=2",
+      "ubc3": "https://www.grad.ubc.ca/prospective-students/graduate-degree-programs?page=3"
+    },
+    "scope": "UBC Vancouver graduate degree directory."
+  },
+  "ucla.edu": {
+    "directory": "https://grad.ucla.edu/programs/",
+    "pages": {
+      "ucla": "https://grad.ucla.edu/"
+    },
+    "scope": "Graduate program listing. Excludes explicit PhD-track only entries."
+  },
+  "umich.edu": {
+    "directory": "https://rackham.umich.edu/programs-of-study/",
+    "pages": {},
+    "scope": "College of Engineering only. Dated references from the public directory."
+  },
+  "cmu.edu": {
+    "directory": "https://www.cmu.edu/graduate/prospective/",
+    "pages": {
+      "cmu4": "https://www.cs.cmu.edu/education/masters/"
+    },
+    "scope": "School of Computer Science only."
+  },
+  "nyu.edu": {
+    "directory": "https://bulletins.nyu.edu/programs/",
+    "pages": {
+      "nyu": "https://bulletins.nyu.edu/programs/"
+    },
+    "scope": "University Bulletins graduate program finder."
+  },
+  "brown.edu": {
+    "directory": "https://graduateprograms.brown.edu/graduate_programs",
+    "pages": {
+      "brown2": "https://graduateprograms.brown.edu/graduate_programs"
+    },
+    "scope": "Graduate programs explicitly tagged as master’s."
+  },
+  "duke.edu": {
+    "directory": "https://gradschool.duke.edu/academics/programs-and-degrees/",
+    "pages": {
+      "duke3": "https://gradschool.duke.edu/academics/programs-and-degrees/masters-programs/"
+    },
+    "scope": "The Graduate School master’s page only."
+  },
+  "utexas.edu": {
+    "directory": "https://catalog.utexas.edu/graduate/graduate-study/degree-programs/",
+    "pages": {
+      "utexas2": "https://catalog.utexas.edu/graduate/graduate-study/degree-programs/"
+    },
+    "scope": "Graduate catalog overview. Standalone programs only."
+  },
+  "illinois.edu": {
+    "directory": "https://grad.illinois.edu/admissions/programs",
+    "pages": {
+      "uiuc3": "https://grad.illinois.edu/admissions/programs",
+      "uiucp1": "https://grad.illinois.edu/admissions/programs?page=1",
+      "uiucp2": "https://grad.illinois.edu/admissions/programs?page=2",
+      "uiucp3": "https://grad.illinois.edu/admissions/programs?page=3",
+      "uiucp4": "https://grad.illinois.edu/admissions/programs?page=4",
+      "uiucp5": "https://grad.illinois.edu/admissions/programs?page=5",
+      "uiucp6": "https://grad.illinois.edu/admissions/programs?page=6"
+    },
+    "scope": "Graduate College program directory. Only titles with explicit master’s credentials."
+  },
+  "ucsd.edu": {
+    "directory": "https://catalog.ucsd.edu/graduate/degrees-offered/index.html",
+    "pages": {
+      "ucsd2": "https://catalog.ucsd.edu/graduate/degrees-offered/index.html"
+    },
+    "scope": "2026–27 graduate degrees offered. May include internal degrees."
+  },
+  "psu.edu": {
+    "directory": "https://bulletins.psu.edu/graduate/programs/",
+    "pages": {
+      "pennstate": "https://bulletins.psu.edu/graduate/programs/",
+      "pennstate3": "https://bulletins.psu.edu/pdf/graduate.pdf"
+    },
+    "scope": "Graduate majors cross-referenced with Degrees Conferred in the 2026–27 Graduate Bulletin."
+  },
+  "washington.edu": {
+    "directory": "https://www.washington.edu/students/gencat/degree_programs.html",
+    "pages": {
+      "uw4": "https://www.washington.edu/students/gencat/degree_programs.html"
+    },
+    "scope": "Seattle campus. Individual department pages in the General Catalog."
+  },
+  "bu.edu": {
+    "directory": "https://www.bu.edu/academics/degree-programs/",
+    "pages": {
+      "bu": "https://www.bu.edu/academics/degree-programs/"
+    },
+    "scope": "Academics degree programs directory."
+  },
+  "ualberta.ca": {
+    "directory": "https://www.ualberta.ca/en/graduate-programs/index.html",
+    "pages": {},
+    "scope": "Dated references from publicly indexed official graduate program pages."
+  },
+  "purdue.edu": {
+    "directory": "https://www.purdue.edu/academics/ogsps/program-search/",
+    "pages": {
+      "purdue2": "https://www.purdue.edu/academics/ogsps/program-search/"
+    },
+    "scope": "West Lafayette master’s program filter. May include online offerings."
+  }
+}

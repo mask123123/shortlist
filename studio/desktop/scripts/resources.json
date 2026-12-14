@@ -1,0 +1,44 @@
+{
+  "shell": [
+    "domains.json", "directory-links.json", "english.json", "language.cjs", "logo.svg", "main.cjs", "local.cjs", "offline.css", "offline.html",
+    "offline.js", "policy.cjs", "services.cjs", "preload.cjs", "workbench.cjs",
+    "portal.cjs", "portal-fields.cjs", "portal-guard.cjs", "portal-policy.cjs",
+    "portal-panel.cjs", "portal.html", "portal.js", "portal.css"
+  ],
+  "server": [
+    "local_github.py", "local_mailbox.py", "mac_keychain.py", "mac_mail.py", "mail_sync.py",
+    "accounts.py", "inbox.py", "coaching.py", "community.py", "integrations.py", "main.py", "programs.py", "records.py", "scheduler.py", "storage.py", "workspace.py",
+    "catalog/__init__.py", "catalog/matching.py", "catalog/local_check.py", "catalog/monitor.py",
+    "catalog/world.py", "catalog/audit.py", "catalog/verify.py"
+  ],
+  "serverData": [
+    "alembic.ini", "migrations/env.py",
+    "migrations/versions/0001_user_workspace.py",
+    "migrations/versions/0002_progress_calendar_and_writing.py",
+    "migrations/versions/0003_mail_summaries_and_automation_runs.py",
+    "migrations/versions/0004_coaching_settings_and_demo_ledger.py",
+    "migrations/versions/0005_scoped_integrations.py",
+    "migrations/versions/0006_daily_schedules.py",
+    "migrations/versions/0007_community.py",
+    "migrations/versions/0008_deadline_origin.py",
+    "migrations/versions/0009_private_filing.py",
+    "catalog/program_names_zh.json", "catalog/masters.json", "catalog/qs2027.json", "catalog/leads.json", "catalog/reviewed.json", "catalog/baseline.json"
+  ],
+  "web": [
+    "server.js", "package.json", ".next/BUILD_ID", ".next/app-path-routes-manifest.json",
+    ".next/build-manifest.json", ".next/package.json", ".next/prerender-manifest.json",
+    ".next/react-loadable-manifest.json", ".next/required-server-files.json", ".next/routes-manifest.json"
+  ],
+  "webModules": [
+    "@emnapi/runtime", "@img/colour", "@img/sharp-wasm32", "@img/sharp-libvips-darwin-arm64",
+    "@img/sharp-darwin-arm64", "@img/sharp-libvips-darwin-x64", "@img/sharp-darwin-x64",
+    "@next/env", "@swc/helpers", "baseline-browser-mapping", "caniuse-lite", "client-only",
+    "detect-libc", "next", "picocolors", "postcss", "react", "react-dom", "semver", "sharp",
+    "source-map-js", "styled-jsx"
+  ],
+  "public": [
+    "art/campus.webp", "art/quad.svg", "art/logo.svg", "pdf.worker.min.mjs", "marks/nus.png", "marks/cityu.ico", "marks/hkbu.png",
+    "marks/ntu.png", "marks/polyu.ico", "marks/hku.png", "marks/hkust.ico", "marks/cuhk.png",
+    "marks/hkust-gz.png", "marks/cuhk-sz.png"
+  ]
+}

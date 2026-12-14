@@ -1,0 +1,25 @@
+{
+  "name": "shortlist-desktop",
+  "productName": "Shortlist",
+  "version": "0.3.2",
+  "private": true,
+  "description": "Shortlist 申请工作台",
+  "author": "Shortlist",
+  "main": "src/main.cjs",
+  "scripts": {
+    "prepare": "node scripts/domains.cjs",
+    "prestart": "node scripts/domains.cjs",
+    "start": "electron .",
+    "test": "node scripts/domains.cjs && node --test test/policy.test.cjs test/portal-policy.test.cjs test/portal-fields.test.cjs test/installation.test.cjs test/local-check.test.cjs",
+    "test:desktop": "node scripts/domains.cjs && node test/desktop.cjs && node test/switch.cjs && node test/portal.cjs",
+    "package:mac": "npm run runtime && node scripts/package.mjs",
+    "test:package": "node test/package.cjs",
+    "setup:api": "uv venv .venv --python 3.12 --allow-existing && uv pip install --python .venv/bin/python -r ../server/requirements.txt pyinstaller==6.22.3",
+    "runtime": "node scripts/domains.cjs && .venv/bin/python -B scripts/backend.py && node scripts/runtime.mjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "electron": "45.7.0",
+    "playwright-core": "1.66.0"
+  }
+}

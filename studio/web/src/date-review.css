@@ -1,0 +1,72 @@
+.monitor-stats:has(> button:nth-child(5)) {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+.snapshot .probe-help {
+  margin-top: 10px;
+}
+.snapshot .probe-feedback {
+  color: var(--ink);
+  margin: 8px 0 0;
+  font-size: 14px;
+}
+.review-date,
+.review-queue {
+  padding: 14px;
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--orange) 6%, var(--panel));
+  border: 1px solid color-mix(in srgb, var(--orange) 20%, var(--line));
+  overflow-wrap: anywhere;
+}
+.pane .review-date {
+  margin-top: 14px;
+}
+.review-date strong,
+.review-date label,
+.review-queue summary {
+  color: var(--orange);
+  font-weight: 600;
+  font-size: 14px;
+}
+.review-date label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--ink);
+  cursor: pointer;
+}
+.review-date input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  padding: 0;
+  margin: 0;
+  flex: none;
+  accent-color: var(--blue);
+}
+.review-date p,
+.review-date small,
+.review-queue p {
+  font-size: 13px;
+  display: block;
+  margin: 6px 0;
+}
+.review-queue summary {
+  cursor: pointer;
+}
+.review-queue .task,
+.review-queue .list-entry {
+  padding-inline: 0;
+}
+.review-queue .list-entry > span {
+  text-align: left;
+}
+@media (max-width: 450px) {
+  .monitor-stats:has(> button:nth-child(5)) {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+  .monitor-stats button {
+    grid-column: span 2;
+  }
+  .monitor-stats button:nth-child(n + 4) {
+    grid-column: span 3;
+  }
+}
