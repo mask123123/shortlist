@@ -278,3 +278,117 @@ async def test_new_countries_replace_old_unless_adding():
     assert countries() == ["USA"]
     await brain.respond("u_c", "also Canada")
     assert countries() == ["Canada", "USA"]
+
+
+# ---- Private workspace grants (mock signed webhooks, no outgoing requests) ----
+
+def _private_client(monkeypatch):
+    from dataclasses import replace
+    from advisor import privacy, sharing
+
+    config = replace(settings, linq_api_key="test", linq_phone="test", linq_webhook_secret=SECRET,
+                     hash_secret="h"*32, share_key="ab"*32)
+    for module in (main, privacy, sharing):
+        monkeypatch.setattr(module, "settings", config)
+
+    sent = []
+
+    async def send(self, chat_id, bubbles):
+        sent.extend(bubbles)
+        return bubbles
+
+    def unexpected(*args, **kwargs):
+        raise AssertionError("Private requests must not call external services")
+
+    monkeypatch.setattr(main.LinqClient, "send_bubbles", send)
+    monkeypatch.setattr(main.LinqClient, "typing", unexpected)
+    monkeypatch.setattr(main.telemetry, "ping_user", unexpected)
+    monkeypatch.setattr(brain.llm, "chat_json", unexpected)
+    client = TestClient(main.app)
+
+    def receive(text, event_id, sender="+15551234567", group=False):
+        event = inbound(text, event_id)
+        event["data"]["sender_handle"]["handle"] = sender
+        event["data"]["chat"]["is_group"] = group
+        body = json.dumps(event).encode()
+        sent.clear()
+        assert client.post("/webhooks/linq", content=body, headers=sign(body)).status_code == 200
+        return "\n".join(sent)
+
+    return client, receive
+
+
+def test_linked_data_never_enters_public_chat(monkeypatch):
+    from advisor import sharing
+
+    client, receive = _private_client(monkeypatch)
+    uid = user_id("+15551234567")
+    assert client.post("/webhooks/linq", json=inbound("LINK")).status_code == 401
+    assert not receive("LINK", "group", group=True)
+    assert not receive("LINK", "unknown", group=None)
+    assert not store.db().execute("SELECT * FROM pairing_codes").fetchall()
+    code = receive("LINK", "pair").splitlines()[-1]
+    assert code.startswith("SL-") and not receive("LINK", "pair")
+    assert code not in str(tuple(store.db().execute("SELECT * FROM pairing_codes").fetchone()))
+    assert client.post("/api/brain", json={"text":code}).status_code == 400
+    fields = {"gpa":3.72, "target_field":"Data Science", "undergrad_major":"Statistics",
+              "cv_summary":"Built synthetic forecasts"}
+    grant = {"code":code, "consent":True, "fields":fields}
+    assert client.post("/api/sharing", json=grant).json() == {"ok":True}
+    assert client.post("/api/sharing", json=grant).status_code == 403
+    assert client.get("/api/sharing").json() == {"phone":"test"}
+    assert not receive("CV", "ambiguous", group=None)
+    assert "No CV" in receive("CV", "other", "+15550001111")
+    assert receive("简历", "resume") == fields["cv_summary"]
+    assert "GPA 3.72" in receive("START", "start")
+    assert "UK" in receive("in the UK", "countries")
+    assert "🔗" in receive("1", "details")
+    linked = sharing.read(uid)
+    assert linked.fields == fields and linked.chat["countries"] == ["UK"]
+    assert b"synthetic" not in linked.sealed and b"3.72" not in linked.sealed
+    assert json.loads(store.get_user(uid)["profile"]) == {}
+    assert not store.recent_turns(uid) and not client.get("/api/turns").json()["turns"]
+    assert "revoked" in receive("UNLINK", "unlink")
+    linked.save({"gpa":3.8})
+    assert sharing.read(uid) is None and "No CV" in receive("CV", "after")
+    assert not store.recent_turns(uid)
+
+
+def test_grant_whitelist_expiry_and_revocation(monkeypatch):
+    from advisor import sharing
+
+    client, receive = _private_client(monkeypatch)
+    uid = user_id("+15551234567")
+    code = receive("LINK", "first").splitlines()[-1]
+    grant = {"code":code, "consent":True, "fields":{"cv_summary":"Sample only"}}
+    for invalid in ({"consent":False}, {"consent":1}, {"uid":"other"}, {"fields":{}},
+                    {"fields":{"passport":"do-not-reflect"}}, {"fields":{"address":"do-not-reflect"}},
+                    {"fields":{"cv_summary":"do-not-reflect@example.invalid"}},
+                    {"fields":{"cv_summary":"ID AB1234567"}}, {"fields":{"target_field":"fake"}},
+                    {"fields":{"gpa":4.1}}, {"fields":{"cv_summary":code}}):
+        response = client.post("/api/sharing", json={**grant, **invalid})
+        assert response.status_code == 400 and "do-not-reflect" not in response.text and code not in response.text
+    assert client.post("/api/sharing", content="x"*16385, headers={"Content-Type":"application/json"}).status_code == 413
+    with store.db() as db:
+        db.execute("UPDATE pairing_codes SET expires=0")
+    assert client.post("/api/sharing", json=grant).status_code == 403
+    grant["code"] = receive("LINK", "next").splitlines()[-1]
+    assert client.post("/api/sharing", json=grant).is_success
+    grant.update(code=receive("LINK", "new").splitlines()[-1], fields={"gpa":3.2})
+    assert client.post("/api/sharing", json=grant).is_success
+    assert sharing.read(uid).fields == {"gpa":3.2}
+    assert "No CV" in receive("CV", "after-change")
+    with store.db() as db:
+        db.execute("UPDATE shared_profiles SET sealed=randomblob(50)")
+    assert "unavailable" in receive("START", "damaged")
+    assert not store.recent_turns(uid)
+    grant["code"] = receive("LINK", "last").splitlines()[-1]
+    assert not receive("STOP", "stop-private")
+    assert not sharing.read(uid) and not store.recent_turns(uid)
+    assert client.post("/api/sharing", json=grant).status_code == 403
+
+
+def test_sharing_off_without_configuration():
+    client = TestClient(main.app)
+    assert client.get("/api/sharing").json() == {"phone":None}
+    assert client.post("/api/sharing", json={}).status_code == 503

@@ -5,13 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shortlist — your AI admissions agent, by text</title>
 <meta name="description" content="Text your background, get a reach/target/safety list of master's programs with real deadlines, tuition and official links.">
-<script defer src="https://app.merryshipmas.com/u.js" data-project="{{MS_SLUG}}"></script>
+{{MS_SCRIPT}}
 <style>
   :root { --ink:#14213d; --muted:#5c677d; --bg:#f7f5f0; --card:#fff; --accent:#1d4ed8; --ok:#15803d; --line:#e5e1d8; }
   * { box-sizing:border-box; }
   body { margin:0; font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,sans-serif; color:var(--ink); background:var(--bg); }
   main { max-width:720px; margin:0 auto; padding:24px 20px 64px; }
   .brand { font-weight:800; letter-spacing:-.02em; font-size:20px; }
+  html:lang(en) body [lang="zh"], html:lang(zh) body [lang="en"] { display:none; }
+  header { display:flex; align-items:center; flex-wrap:wrap; gap:12px; }
+  header .brand { margin-right:auto; }
+  #language { padding:6px 11px; font-size:14px; border:1px solid var(--line); background:white; color:var(--ink); }
+  .workspace { color:var(--accent); text-decoration:none; font-size:14px; font-weight:650; padding:5px 0; }
+  @media(max-width:440px) { .workspace { order:1; width:100%; } }
+  .workspace:hover { text-decoration:underline; }
   .brand span { color:var(--accent); }
   h1 { font-size:clamp(30px,6vw,44px); line-height:1.1; letter-spacing:-.03em; margin:28px 0 12px; }
   .sub { color:var(--muted); font-size:18px; margin:0 0 24px; }
@@ -28,7 +35,7 @@
   .b.advisor { align-self:flex-start; background:#ecebe6; border-bottom-left-radius:4px; }
   .meta { font-size:12px; color:var(--muted); }
   form { display:flex; gap:8px; margin-top:12px; }
-  input { flex:1; padding:12px 14px; border:1px solid var(--line); border-radius:12px; font-size:16px; }
+  input { flex:1; min-width:0; padding:12px 14px; border:1px solid var(--line); border-radius:12px; font-size:16px; }
   button { padding:12px 16px; border:0; border-radius:12px; background:var(--ink); color:#fff; font-weight:600; font-size:15px; cursor:pointer; }
   .badge { display:inline-flex; gap:6px; align-items:center; font:12px ui-monospace,monospace; background:#eef2ff; color:#3730a3;
            padding:4px 8px; border-radius:999px; }
@@ -38,43 +45,60 @@
 </head>
 <body>
 <main>
-  <div class="brand">Short<span>list</span></div>
+  <header>
+    <div class="brand">Short<span>list</span></div>
+    <a class="workspace" href="/workspace/"><span lang="en">Application workspace →</span><span lang="zh">进入申请工作台 →</span></a>
+    <button id="language" type="button">中文</button>
+  </header>
 
-  <h1>Your AI admissions agent.<br>Just text it.</h1>
-  <p class="sub">Send your major, GPA and goals. Get a reach / target / safety list of master's programs with real deadlines,
+  <h1 lang="en">Your AI admissions agent.<br>Just text it.</h1>
+  <h1 lang="zh">你的 AI 留学顾问。<br>发条消息，开始选校。</h1>
+  <p lang="en" class="sub">Send your major, GPA and goals. Get a reach / target / safety list of master's programs with real deadlines,
     tuition and official links, then reminders before each deadline. Free, no app, no sign-up.</p>
+  <p lang="zh" class="sub">告诉我你的专业、GPA 和申请目标。我会按冲刺、匹配、保底推荐硕士项目，附上截止日期、学费和官网链接，还可以提醒你按时申请。免费使用，无需下载或注册。</p>
 
-  <a class="cta" id="cta" href="sms:{{PHONE}}?&body=START">💬 Text START</a>
-  <p class="num">or text <b>START</b> to {{PHONE_PRETTY}} from iMessage</p>
+  <a class="cta" id="cta" href="sms:{{PHONE}}?&body=START"><span lang="en">💬 Text START</span><span lang="zh">💬 发送 START</span></a>
+  <p class="num" lang="en">or text <b>START</b> to {{PHONE_PRETTY}} from iMessage</p>
+  <p class="num" lang="zh">或在 iMessage 中向 {{PHONE_ZH}} 发送 <b>START</b></p>
 
   <section>
-    <h2>How it works</h2>
-    <ol class="steps">
+    <h2><span lang="en">How it works</span><span lang="zh">使用方法</span></h2>
+    <ol class="steps" lang="en">
       <li>Text <b>START</b>, then your background in one message.</li>
       <li>Get 5 programs matched to you: every number comes from the program's official site.</li>
       <li>Reply a number for details, or <b>REMIND</b> to get deadline texts.</li>
     </ol>
+    <ol class="steps" lang="zh">
+      <li>发送 <b>START</b>，然后用一条消息介绍你的背景。</li>
+      <li>查看最多 5 个推荐项目，数据来自项目官网。</li>
+      <li>回复序号查看详情，或发送 <b>REMIND</b> 订阅截止日期提醒。</li>
+    </ol>
   </section>
 
   <section>
-    <h2>No iPhone? Try it here</h2>
-    <div class="chat" id="try"></div>
+    <h2><span lang="en">No iPhone? Try it here</span><span lang="zh">没有 iPhone？在这里试用</span></h2>
+    <div class="chat" id="try">
+      <div class="b advisor" lang="en">Hi! Tell me what you want to study, your GPA, and where you'd like to go.</div>
+      <div class="b advisor" lang="zh">你好！你想读什么专业？GPA 是多少？希望去哪里留学？</div>
+    </div>
     <form id="tryForm">
       <input id="tryInput" autocomplete="off" placeholder="e.g. quant finance in the US, math major, GPA 3.7">
-      <button>Send</button>
+      <button><span lang="en">Send</span><span lang="zh">发送</span></button>
     </form>
     <p class="meta" id="badge"></p>
   </section>
 
   <section>
-    <h2>Live from iMessage <span class="meta">(last 5 messages, personal details hidden)</span></h2>
-    <div class="chat" id="mirror"><span class="meta">No messages yet. Be the first.</span></div>
+    <h2 lang="en">Live from iMessage <span class="meta">(last 5 messages, personal details hidden)</span></h2>
+    <h2 lang="zh">iMessage 实时动态 <span class="meta">（近 5 条消息，已隐藏个人信息）</span></h2>
+    <div class="chat" id="mirror"><span class="meta" lang="en">No messages yet. Be the first.</span><span class="meta" lang="zh">暂无消息，来发第一条吧。</span></div>
   </section>
 
-  <footer>
+  <footer lang="en">
     Program data is collected from official program websites and shown with its source link; always confirm on the official page before applying.
     Phone numbers are hashed on our server and never shown or shared. Text STOP to stop messages anytime.
   </footer>
+  <footer lang="zh">项目数据附有官网来源，申请前请到官网核对。服务器对手机号进行哈希处理，不公开或分享原号码。随时发送 STOP 即可退订。</footer>
 </main>
 
 <script>
@@ -94,7 +118,9 @@ async function loadMirror() {
   } catch (_) {}
 }
 
+let lastRuntime;
 function showBadge(rt) {
+  lastRuntime = rt;
   if (!rt) { $("badge").textContent = ""; return; }
   $("badge").innerHTML = "";
   const b = document.createElement("span"); b.className = "badge";
@@ -103,8 +129,10 @@ function showBadge(rt) {
   $("badge").append(b);
   if (replies) {
     const r = document.createElement("span"); r.className = "badge";
-    r.textContent = `iMessage reply, text in → answer out: median ${(replies.median_ms / 1000).toFixed(1)}s`
-      + ` · ${Math.round(replies.under_2s * 100)}% under 2s · last ${replies.n} AI replies`;
+    const seconds = (replies.median_ms / 1000).toFixed(1), percent = Math.round(replies.under_2s * 100);
+    r.textContent = document.documentElement.lang === "zh"
+      ? `iMessage 回复中位耗时 ${seconds} 秒 · ${percent}% 在 2 秒内 · 最近 ${replies.n} 次 AI 回复`
+      : `iMessage reply, text in → answer out: median ${seconds}s · ${percent}% under 2s · last ${replies.n} AI replies`;
     $("badge").append(" ", r);
   }
 }
@@ -124,7 +152,19 @@ $("tryForm").addEventListener("submit", async (e) => {
   showBadge(data.runtime);
 });
 
-$("try").append(bubble("advisor", "Hi! Tell me what you want to study, your GPA, and where you'd like to go."));
+const englishTitle = document.title, englishHint = $("tryInput").placeholder;
+function setLanguage(zh) {
+  document.documentElement.lang = zh ? "zh" : "en";
+  document.title = zh ? "Shortlist — 你的 AI 留学顾问" : englishTitle;
+  $("language").textContent = zh ? "English" : "中文";
+  $("tryInput").placeholder = zh ? "例如：数学本科，GPA 3.7，想去美国读金工" : englishHint;
+  showBadge(lastRuntime);
+}
+$("language").onclick = () => {
+  setLanguage(document.documentElement.lang !== "zh");
+  localStorage.setItem("shortlist.language", document.documentElement.lang);
+};
+window.addEventListener("pageshow", () => setLanguage(localStorage.getItem("shortlist.language") === "zh"));
 loadMirror(); setInterval(loadMirror, 5000);
 fetch("/api/runtime").then(r => r.json()).then(d => { replies = d.imessage_replies; showBadge(d.last); }).catch(() => {});
 </script>

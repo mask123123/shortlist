@@ -12,7 +12,7 @@ import json
 import re
 from dataclasses import dataclass
 
-from . import catalog, llm, store
+from . import catalog, llm, sharing, store
 from .catalog import Program
 from .profile import COUNTRY_ALIASES, Profile, extract, match_alias, normalize_field
 
@@ -131,7 +131,14 @@ def _gap_message(profile: Profile) -> str:
     )
 
 
-def _show_shortlist(uid: str, profile: Profile, more: bool = False) -> Reply:
+def _save(uid: str, data: dict, shared: sharing.Linked | None) -> None:
+    if shared:
+        shared.save(data)
+    else:
+        store.save_profile(uid, data)
+
+
+def _show_shortlist(uid: str, profile: Profile, more: bool = False, shared: sharing.Linked | None = None) -> Reply:
     exclude = set(profile.shown) if more else set()
     picks = catalog.shortlist(profile, exclude=exclude)
     if not picks:
@@ -140,37 +147,46 @@ def _show_shortlist(uid: str, profile: Profile, more: bool = False) -> Reply:
         return Reply([_gap_message(profile)])
     profile.shortlist = [p.slug for p, _ in picks]
     profile.shown = sorted(set(profile.shown) | set(profile.shortlist))
-    store.save_profile(uid, profile.to_dict())
+    _save(uid, profile.to_dict(), shared)
     return Reply(format_shortlist(profile, picks))
 
 
-async def respond(uid: str, text: str) -> Reply:
-    user = store.get_user(uid)
-    profile = Profile.from_dict(json.loads(user["profile"]) if user else {})
+async def respond(uid: str, text: str, *, shared: sharing.Linked | None = None) -> Reply:
+    if shared:
+        profile = Profile.from_dict(shared.chat or shared.fields)
+    else:
+        user = store.get_user(uid)
+        profile = Profile.from_dict(json.loads(user["profile"]) if user else {})
     cmd = text.strip().lower()
 
     # 1. commands
+    if shared and cmd in {"start", "shortlist", "选校", "推荐"}:
+        if q := _next_question(profile):
+            return Reply([q])
+        return _show_shortlist(uid, profile, shared=shared)
     if cmd in {"start", "hi", "hello", "hey", "你好"} and not profile.target_field:
         return Reply([WELCOME])
     if cmd in {"help", "?"}:
-        return Reply([HELP])
+        return Reply([HELP + ("\n• CV for your summary, UNLINK to revoke sharing" if shared else "")])
     if cmd in {"reset", "restart", "start over"}:
-        store.save_profile(uid, {})
+        _save(uid, {}, shared)
+        if shared:
+            return Reply(["Chat reset. Send START to use shared defaults or UNLINK to revoke sharing."])
         return Reply(["Fresh start. " + WELCOME])
     if re.fullmatch(r"[1-9]", cmd) and profile.shortlist:
         i = int(cmd) - 1
         if i < len(profile.shortlist) and (p := catalog.by_slug(profile.shortlist[i])):
             return Reply([format_program(p), "Want reminders for this one? Reply REMIND."])
     if cmd in {"more", "more options", "next"}:
-        return _show_shortlist(uid, profile, more=True)
+        return _show_shortlist(uid, profile, more=True, shared=shared)
     if cmd in {"remind", "remind me", "reminders"}:
         return _remind(uid, profile)
 
     # 2. understand
     updates = extract(text)
     history = [{"role": "assistant" if t["role"] == "advisor" else "user", "content": t["text"]}
-               for t in store.recent_turns(uid, 6)]
-    llm_out = await llm.chat_json(
+               for t in ([] if shared else store.recent_turns(uid, 6))]
+    llm_out = None if shared else await llm.chat_json(
         SYSTEM_PROMPT + f"\nCurrent profile: {profile.summary() or 'empty'}",
         history + [{"role": "user", "content": text}],
     )
@@ -187,13 +203,13 @@ async def respond(uid: str, text: str) -> Reply:
 
     adding = bool(re.search(r"(?i)\b(also|too|as well|add|plus)\b|另外|也", text))
     changed = profile.merge(updates, add_countries=adding)
-    store.save_profile(uid, profile.to_dict())
+    _save(uid, profile.to_dict(), shared)
 
     # 3. act
     if intent == "remind":
         return _remind(uid, profile)
     if intent == "more":
-        return _show_shortlist(uid, profile, more=True)
+        return _show_shortlist(uid, profile, more=True, shared=shared)
     if intent == "program_question" or (profile.shortlist and _mentions_shortlist(profile, text)):
         ref = (llm_out or {}).get("program") or text
         p = _from_shortlist(profile, ref) or catalog.find_by_name(ref) or catalog.find_by_name(text)
@@ -202,7 +218,7 @@ async def respond(uid: str, text: str) -> Reply:
     if changed or intent in {"profile", "shortlist"}:
         if q := _next_question(profile):
             return Reply([("Got it. " if changed else "") + q])
-        return _show_shortlist(uid, profile)
+        return _show_shortlist(uid, profile, shared=shared)
     if llm_out and llm_out.get("answer"):
         return Reply([llm_out["answer"]])
     if q := _next_question(profile):

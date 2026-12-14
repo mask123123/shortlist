@@ -12,6 +12,12 @@ from datetime import datetime, timezone
 from .config import settings
 
 SCHEMA = """
+CREATE TABLE IF NOT EXISTS pairing_codes (
+    uid TEXT PRIMARY KEY, digest TEXT UNIQUE NOT NULL, expires INTEGER NOT NULL
+);
+CREATE TABLE IF NOT EXISTS shared_profiles (
+    uid TEXT PRIMARY KEY, sealed BLOB NOT NULL, granted_at INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS users (
     id          TEXT PRIMARY KEY,           -- u_<24 hex>
     channel     TEXT NOT NULL,              -- linq | web
@@ -55,7 +61,7 @@ CREATE TABLE IF NOT EXISTS llm_calls (
 );
 """
 
-_lock = threading.Lock()
+_lock = threading.RLock()  # Writers call db() while holding this lock.
 _conn: sqlite3.Connection | None = None
 
 
@@ -65,13 +71,16 @@ def now() -> str:
 
 def db() -> sqlite3.Connection:
     global _conn
-    if _conn is None:
-        settings.db_path.parent.mkdir(parents=True, exist_ok=True)
-        _conn = sqlite3.connect(settings.db_path, check_same_thread=False)
-        _conn.row_factory = sqlite3.Row
-        _conn.execute("PRAGMA journal_mode=WAL")
-        _conn.executescript(SCHEMA)
-    return _conn
+    with _lock:
+        if _conn is None:
+            settings.db_path.parent.mkdir(parents=True, exist_ok=True)
+            conn = sqlite3.connect(settings.db_path, check_same_thread=False)
+            conn.row_factory = sqlite3.Row
+            conn.execute("PRAGMA journal_mode=WAL")
+            conn.executescript(SCHEMA)
+            _conn = conn
+        return _conn
+
 
 
 def reset_for_tests(path) -> None:

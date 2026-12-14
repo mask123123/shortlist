@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import re
 import sqlite3
+from contextlib import closing
 from dataclasses import dataclass
 from datetime import date
 from functools import lru_cache
@@ -201,3 +202,48 @@ def shortlist(profile: Profile, k: int = 5, exclude: set[str] | None = None) -> 
         if item not in picked:
             picked.append(item)
     return sorted(picked, key=lambda x: TIER_ORDER[x[1]])
+
+
+@lru_cache(maxsize=1)
+def _program_sources() -> dict[str, dict]:
+    """Keep the workspace's supporting evidence separate from the text advisor."""
+    with closing(sqlite3.connect(f"file:{settings.catalog_db}?mode=ro", uri=True)) as con:
+        con.row_factory = sqlite3.Row
+        rows = con.execute("""
+            SELECT p.slug, a.application_cycle AS cycle, a.source_url AS fees_url,
+                   a.retrieved_at AS fees_date, c.courses, c.source_url AS courses_url,
+                   c.retrieved_at AS courses_date
+            FROM programs p
+            LEFT JOIN application_info a ON a.program_id = p.id
+            LEFT JOIN curriculum c ON c.program_id = p.id
+        """).fetchall()
+    sources = {}
+    for row in rows:
+        info = dict(row)
+        courses = json.loads(info["courses"] or "[]") if info["courses_url"] else []
+        info["courses"] = [c["name"] for c in courses if c.get("name")]
+        sources[row["slug"]] = info
+    return sources
+
+
+def workspace_matches(profile: Profile, fields: list[str]) -> list[dict]:
+    sources = _program_sources()
+    matches = []
+    for p in candidates(profile):
+        if fields and p.field not in fields:
+            continue
+        # The web filter is a hard cap, unlike the advisor's flexible budget.
+        if profile.budget_usd and p.tuition_usd and p.tuition_usd > profile.budget_usd:
+            continue
+        source = sources[p.slug]
+        deadline = p.next_deadline()
+        matches.append({
+            **source, "school": p.school, "name": p.name, "field": p.field, "country": p.country,
+            "typical_gpa": typical_gpa(p)[0], "selective": p.acceptance_rate is not None and p.acceptance_rate < 0.10,
+            "url": p.url, "fit": tier(profile, p), "months": p.duration_months,
+            "tuition": p.tuition_usd if source["fees_url"] else None,
+            "deadline": deadline[1] if deadline and source["fees_url"] else None,
+        })
+    # Prefer records with course evidence and upcoming dates for the drafting demo.
+    return sorted(matches, key=lambda m: (not m["courses"], not m["deadline"],
+                                         m["tuition"] is None, -len(m["courses"])))

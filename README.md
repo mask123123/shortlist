@@ -4,7 +4,47 @@ Text your background over iMessage and get a reach / target / safety list of mas
 deadlines, tuition, class profiles and official links. Text REMIND to get reminders before deadlines.
 Built for Merry Shipmas 2026 (Linq · One Text Away).
 
-## How a message flows
+## Application workspace and private profiles
+
+Open `/workspace/` for the sample applicant or `/workspace/?private=1` for a blank private profile.
+Both use the real catalog, editable local writing templates and a review-only application form.
+The profile follows the sections visible on the NTU profile summary. Conditional questions, official
+declarations and school-specific requirements need separate verification. There is no submission integration.
+
+The private page requests the catalog with an empty filter object and matches locally. Saving the profile
+encrypts the fields and CV text in IndexedDB under this site and browser. A 15-minute idle timeout locks
+the page. Filters, drafts and document checks clear on lock or reload. Download an encrypted JSON backup
+and keep its passphrase separately. Restore it in a browser with no existing profile at this origin.
+Clearing site data removes the local copy. Lost passphrases cannot be recovered.
+
+The browser uses [Web Crypto key derivation](https://developer.mozilla.org/en-US/docs/Web/API/SubtleCrypto/deriveKey)
+with PBKDF2-SHA256, 600,000 iterations and a random 16-byte salt. Each save uses
+[AES-256-GCM with a fresh 12-byte IV](https://developer.mozilla.org/en-US/docs/Web/API/AesGcmParams).
+The server never receives that key or passphrase. Treat an unlocked browser as sensitive.
+Keep third-party scripts out of the private workspace and isolate its origin before production.
+
+### Optional iMessage connection
+
+Configure Linq credentials, a signed inbound webhook, a stable `APP_HASH_SECRET` of at least 32 characters,
+and a separate 32-byte `PROFILE_SHARE_KEY` encoded as 64 hex characters. Generate each secret independently
+with `python3 -c "import secrets; print(secrets.token_hex(32))"`. Keep keys outside the repository and database.
+Use HTTPS, disable request-body capture and verify real direct-chat payloads and retention policies before release.
+
+1. Send LINK in a private iMessage chat. Enter the one-time code in the unlocked workspace within 10 minutes.
+2. Check the values to share and confirm. The allowed fields are major, matching GPA, first selected field
+   and a manually reviewed CV summary. Free text can still disclose private information. Check it carefully.
+3. START uses these defaults. CV returns the shared summary. Repeat LINK and grant again to replace the snapshot.
+   UNLINK deletes the grant and private matching context. STOP also opts out. These actions cannot erase messages
+   already delivered or previous device and database backups. Reminder subscriptions are managed separately.
+
+The service can decrypt granted data for the sender using
+[authenticated encryption](https://cryptography.io/en/latest/hazmat/primitives/aead/).
+Linked matching uses rules. Pairing and linked replies bypass the public mirror, model and telemetry.
+Ordinary unlinked messages can appear in the redacted public mirror. Never paste confidential data into the demo.
+Run `uv run pytest -q` for signed mock webhooks. With local Playwright Chromium and WebKit installed and the
+server on port 8017, run `python3 tests/private_browser.py` for isolated browser checks.
+
+## How an unlinked message flows
 
 ```
 iMessage ──► Linq ──► POST /webhooks/linq ──► verify signature, dedupe event, 200 at once
@@ -32,13 +72,13 @@ All inference goes to `https://api.tokenfactory.nebius.com/v1` through the OpenA
 
 | Loop | Model | Why | Measured |
 |---|---|---|---|
-| Every iMessage reply (hot path) | `openai/gpt-oss-120b` | One JSON call reads the student's profile and intent; speed is the UX | ~1.0–1.3 s per call, ~220–300 tok/s |
+| Unlinked iMessage interpretation | `openai/gpt-oss-120b` | One JSON call reads the student's profile and intent; speed is the UX | ~1.0–1.3 s per call, ~220–300 tok/s |
 | Building the first catalog (80 programs) from official program pages (batch) | `Qwen/Qwen3-30B-A3B-Instruct-2507` | Accurate structured extraction of deadlines, tuition, requirements | 35 pages, avg 5.2 s, 74 tok/s |
 
 The catalog is offline data, not part of the reply loop. The QS-top-100 expansion (Dec 13) was extracted offline by
 Claude agents from the same saved official-page text, with the same prompt and the same validation (`ingest prepare` /
 `assemble`, below). About 120 programs on sites that block bots were entered by hand from the official pages.
-Every student-facing reply still runs on Nebius `gpt-oss-120b`.
+Private matching and workspace drafts run without model calls.
 
 Live proof, all from real calls (nothing hardcoded):
 

@@ -27,6 +27,7 @@ class Settings:
     llm_model: str
     ingest_model: str
     llm_timeout: float
+    share_key: str
     hash_secret: str
     ms_project_id: str
     ms_project_slug: str
@@ -61,6 +62,7 @@ def load() -> Settings:
         llm_model=_env("NEBIUS_MODEL_ID") or _env("LLM_MODEL"),
         ingest_model=_env("INGEST_MODEL") or _env("NEBIUS_MODEL_ID") or _env("LLM_MODEL"),
         llm_timeout=float(_env("LLM_TIMEOUT_SECONDS", "8")),
+        share_key=_env("PROFILE_SHARE_KEY"),
         hash_secret=_env("APP_HASH_SECRET", "dev-only-not-secret"),
         ms_project_id=_env("MS_PROJECT_ID"),
         ms_project_slug=_env("MS_PROJECT_SLUG"),
