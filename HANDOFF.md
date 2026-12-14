@@ -73,6 +73,9 @@ It can also:
   - live Nebius badges.
 - **Repo:** https://github.com/mask123123/shortlist (public; required by Nebius).
 
+It is a hackathon entry, but the goal is a real, usable AI product, and we plan to commercialise it
+afterwards. Every iteration has to ship a feature people can actually use, not stop at a demo.
+
 ### Core design rule
 **The LLM never states program facts.** It does one JSON call per message to read the student's
 profile and intent. Every number shown (deadlines, tuition, GPA, rates) comes from `data/programs.db`, which
@@ -292,6 +295,12 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Site update v4 posted:** 80 → 974 programs in 20 fields, course lists, home-student fees dropped.
 - First review received (@danvers, on v4): "Yes, smooth" / "it need more work but it is good in general" /
   loved "the global design and color palette". Feedback gate now: given 2/2, received 1/2, linked 0/1.
+
+**Day 3, Dec 14 (Studio beta, PR #4 based on PR #2):**
+- Imported the private `shortlist-studio` snapshot at `06227e4` unchanged into `studio/`.
+  Review against the Builder Rules is pending.
+- studio coaching model moved to Nebius (`NEBIUS_*`, `LLM_*` aliases, rules-only without a key). The
+  `shortlist.language` preference is now read the same way by `/`, `/workspace/` and studio web.
 
 ---
 
