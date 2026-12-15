@@ -28,6 +28,7 @@ type Request = {
   profile: Record<string, string | number>
 }
 type Desktop = {
+  supportedPrograms?: string[]
   openPortal?: (url: string) => Promise<void>
   startApplication?: (request: Request) => Promise<void>
 }
@@ -251,6 +252,7 @@ function Start({
 export function Portal(ctx: Shared) {
   const [query, change] = useState('')
   const [selected, select] = useState<Program>()
+  const [demo, preview] = useState<Program>()
   const app =
     typeof window === 'undefined' ? undefined : (window as Window & { shortlist?: Desktop }).shortlist
   const start = app?.startApplication
@@ -333,6 +335,7 @@ export function Portal(ctx: Shared) {
       {visible.slice(0, limit).map((p) => {
         const a = ctx.data.applications.find((item) => item.slug === p.slug)
         const status = progress(a)
+        const supported = !app?.supportedPrograms || app.supportedPrograms.includes(p.slug)
         return (
           <article key={p.slug} className="portal-program">
             <Mark p={p} />
@@ -353,7 +356,7 @@ export function Portal(ctx: Shared) {
               <small>{p.url.split('/')[2]}</small>
             </div>
             <div className="portal-actions row">
-              {app?.openPortal ? (
+              {app?.openPortal && supported ? (
                 <Action notify={ctx.notify} className="link" run={() => app.openPortal!(p.url)}>
                   <Globe />
                   {tr('只读官网')}{' '}
@@ -361,12 +364,12 @@ export function Portal(ctx: Shared) {
               ) : (
                 <LinkOut href={p.url}>{tr('打开官网')}</LinkOut>
               )}
-              {!app?.openPortal && !start && a && (
-                <button className="secondary" onClick={() => select(p)}>
+              {a && (
+                <button className="secondary" onClick={() => preview(p)}>
                   {isEnglish() ? 'Demo prefill' : '演示预填'}
                 </button>
               )}
-              {start && (
+              {start && supported && (
                 <button className="secondary" onClick={() => select(p)}>
                   {tr('辅助网申')} <ArrowUpRight />
                 </button>
@@ -380,13 +383,13 @@ export function Portal(ctx: Shared) {
           {isEnglish() ? 'Show more' : '加载更多'} · {limit} / {visible.length}
         </button>
       )}
-      {!start && selected && (
+      {demo && (
         <ReviewForm
-          key={selected.slug}
-          program={selected}
+          key={demo.slug}
+          program={demo}
           profile={ctx.data.profile}
-          application={ctx.data.applications.find((a) => a.slug === selected.slug)!}
-          close={() => select(undefined)}
+          application={ctx.data.applications.find((a) => a.slug === demo.slug)!}
+          close={() => preview(undefined)}
         />
       )}
       {start && selected && (
