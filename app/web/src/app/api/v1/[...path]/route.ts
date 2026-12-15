@@ -16,6 +16,8 @@ async function proxy(req: NextRequest) {
   const path = req.nextUrl.pathname
   if (!/^\/api\/v1\/[a-zA-Z0-9_./-]+$/.test(path) || path.includes('..'))
     return new Response(null, { status: 400 })
+  // Private service callbacks never go through the browser gateway.
+  if (path.startsWith('/api/v1/internal/')) return new Response(null, { status: 404 })
   const target = new URL(process.env.API_ORIGIN || 'http://127.0.0.1:18378')
   target.pathname = path
   target.search = req.nextUrl.search

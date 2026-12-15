@@ -1,0 +1,11 @@
+# Service root /, config file /app/server/railway.toml.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "app/server/Dockerfile"
+watchPatterns = ["/app/server/**", "/data/programs.db", "/deploy/serve.py", "/.dockerignore"]
+
+[deploy]
+preDeployCommand = ["python railway_predeploy.py"]
+preDeployTimeoutSeconds = 300
+healthcheckPath = "/api/v1/health"
+healthcheckTimeout = 120

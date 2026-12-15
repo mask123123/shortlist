@@ -4,6 +4,11 @@ Text your background over iMessage and get a reach / target / safety list of mas
 deadlines, tuition, class profiles and official links. Text REMIND to get reminders before deadlines.
 Built for Merry Shipmas 2026 (Linq · One Text Away).
 
+## Deploying the signed-in app
+
+Follow the [Railway setup and verification guide](deploy/railway.md) to connect the public advisor,
+Next.js workspace, private API and PostgreSQL. Merging the repository does not create Railway services.
+
 ## Shortlist web app · local beta
 
 The signed-in workspace lives in `app/web` and `app/server`. It shares the advisor's program IDs
@@ -50,8 +55,8 @@ This setup does not change the public Docker deployment.
    reporting Linq users or writing to the public mirror. Only the local launcher enables this channel.
 
 For separate services set `WORKSPACE_URL` on the advisor to the public web app and
-`WORKSPACE_API_ORIGIN` to the private application API. Set `ADVISOR_ORIGIN` and an absolute read-only
-`CATALOG_DB` on the application API. Set `API_ORIGIN` on Next.js. Both Python services need the same
+`WORKSPACE_API_ORIGIN` to the private application API. Set `ADVISOR_ORIGIN` for server traffic,
+`ADVISOR_PUBLIC_URL` for browser links and an absolute read-only `CATALOG_DB` on the application API. Set `API_ORIGIN` on Next.js. Both Python services need the same
 independent random `WORKSPACE_BRIDGE_KEY` of at least 32 characters. Keep internal traffic private,
 use HTTPS and disable the local test channel. Use the Linq configuration below for real messages.
 Progress queries return a program ID and stage. Preference queries return only approved profile fields
