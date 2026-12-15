@@ -1,7 +1,7 @@
 # Shortlist — team handoff
 
-Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-12, end of
-day 1** of the build week. Keep this file current: add to the log at the bottom whenever you ship.
+Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-15, day 4**
+of the build week (site at **v5**). Keep this file current: add to the log at the bottom whenever you ship.
 
 ---
 
@@ -11,8 +11,7 @@ day 1** of the build week. Keep this file current: add to the log at the bottom 
   (sign in, then **Project**, **Feedback**, **Challenges** and **Team** in the bottom nav).
 - **Build week:** Dec 12–19, 2026. **Submissions close Sat Dec 19, 23:59 Pacific** (= Dec 20, 07:59 GMT,
   = Dec 20, 15:59 Beijing time).
-- **Teams:** solo or 2 people. Project page shows "1/2 · One spot open" until the second member joins
-  (Project → Manage team).
+- **Teams:** solo or 2 people. Our team is full: @yukun (owner) and @gong (Yakou207 on GitHub, leads web/app).
 - **Our entry:** Main challenge **Linq "One Text Away"** (USD 2,000: 1st 1,500, 2nd 500) + Power-up
   **Nebius "Run it on open models"** (Token Factory credits: 1st 1,000, 2nd 500). One more Power-up slot is free
   (Shelled AI or Luxor); not added. The Main can still be switched until the deadline, but don't.
@@ -30,23 +29,25 @@ day 1** of the build week. Keep this file current: add to the log at the bottom 
 - Help channels are on Alook (the event community, linked in the site header), e.g. `#help-nebius`.
 
 ### Gates still open before we can submit
-The submit page says "Not yet. Feedback first." Status now:
+The submit page (Project → **Final submission**) says "Not yet. Feedback first." and **3 / 7** done.
+Status as of 2026-12-15:
 
 | Requirement | Status |
 |---|---|
 | 2 qualifying reviews **given** by us (≥45 s testing + ≥80 chars) | **2/2 done** |
-| 2 reviews **received** from other builders | **1/2** |
-| 1 **linked change**: ship a version that fixes something a reviewer said, and press "Link to feedback" on that update | **0/1** |
-| Submission form: "What it does" ✅, "Live link" ✅, **"What Feedback taught you" (≥40 chars)**: empty | |
+| 2 reviews **received** from other builders | **1/2**: need 1 more from a different builder, outside our team |
+| 1 **linked change**: ship a version that fixes something a reviewer said, and pick that review in the ship form | **0/1** |
+| Submission form: "What it does" ✅, "Live link" ✅ | done |
+| **"What Feedback taught you" (≥40 chars)** | **missing** |
+| **Nebius · Code repository** (public GitHub repo showing Token Factory use) | **missing on the submit page**: paste `https://github.com/mask123123/shortlist` |
 | Optional: 60-second video, traction | not done |
-| **Sponsor proof** (submit page → Version and challenge proof): Linq = companion page + iMessage number; Nebius = public repo URL | **both saved**, "awaiting review" by staff |
 
-The submit page (Project → Review submission, or `?tab=submit`) also has **Version for judges**: currently
-**Follow latest**, so judges always open the newest version. Near the deadline, pin a known-good version if the
-latest is shaky. **Don't press "Continue to final submit"** until the feedback gates are done and both of us agree.
+The submit page also has **Version for final judges**, now showing **v5**. Near the deadline, pin a known-good
+version if the latest is shaky. **Don't press the final submit button** until the gates are done and both of us agree.
+Submissions close **Sun Dec 20, 07:59 GMT**.
 
-Use **Ask for feedback** on the project page to get reviews. Do **not** press "Link to feedback" on an update that
-wasn't driven by real feedback (v2 and v3 below were not), so the one linked change is genuine.
+Use **Feedback → Copy review link** to get reviews. Only pick a review in the ship form ("Which review did you
+address?") when the version really fixes what that reviewer said (v2–v5 were not linked), so the linked change is genuine.
 
 ---
 
@@ -128,7 +129,7 @@ works on rules alone. This is how we avoid the "thin Q&A wrapper" disqualifier a
 
 | Service | What it's for | Owner | Teammate access |
 |---|---|---|---|
-| Merry Shipmas site | team, updates, feedback, submission | project owner | invite via Project → **Manage team** (pending) |
+| Merry Shipmas site | team, updates, feedback, submission | project owner | @gong has joined the team |
 | GitHub `mask123123/shortlist` | code; Railway deploys from `main` | project owner | invited as collaborator, **write** (the max for a personal-account repo). Accept at github.com/mask123123/shortlist/invitations |
 | Railway project `content-adventure` | hosting, env vars, logs | project owner (Trial plan) | invited as member. **Production secrets are readable in shortlist → Variables**, so nothing needs to be sent over chat |
 | Linq (linqapp.com) | the iMessage number and API key | project owner | via the owner. The account also has a default sandbox webhook (`chat.created` → webhook.linqapp.com) that we leave alone |
@@ -180,7 +181,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (30 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (50 tests, all passing).
 
 ---
 
@@ -193,7 +194,7 @@ git clone https://github.com/mask123123/shortlist && cd shortlist
 # install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
 uv sync
 cp .env.example .env      # then fill in values from the project owner (shared securely)
-uv run pytest -q          # 23 passed
+uv run pytest -q          # 50 passed
 uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
 ```
 
@@ -212,8 +213,9 @@ uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it 
   Tell each other before merging.
 - Test end to end by texting the number from a real iPhone. Each real new sender counts as a real user,
   which is good. Never automate senders.
-- After each shipped improvement: Project page → **+ New update** (what changed ≤200 chars, why it's better
-  ≤500). It becomes the next version (v4, v5…).
+- After each shipped improvement: Project page → **Ship vN**. The form has three fields: public demo URL
+  (prefilled with the companion page), **What changed?** (≤200 chars, the only text judges see) and an optional
+  **Which review did you address?**. There is no separate "why it's better" field any more.
 
 ### Adding a field to the catalog
 ```bash
@@ -237,8 +239,11 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Site proof form wants E.164 numbers** (`+14152946302`, no spaces). With spaces it says "This proof doesn't look right".
 - **Challenges page project dropdown** (top left) can show an empty draft called "New project". Power-up buttons are
   greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
-- **Ship-update form**: after shipping, the page jumps to a celebration view; reopen **+ New update** for the next one.
-  Updates are numbered automatically (v4 next).
+- **Ship form**: after shipping, the page jumps to a "vN shipped!" view; use **Ship vN** on the project page for
+  the next one. Versions are numbered automatically (v6 next).
+- **Railway services**: only `shortlist` (the advisor) and `Postgres` exist so far. The signed-in `web`, `api` and
+  `scheduler` services from PR #5/#6 are **not created yet**; follow `deploy/railway.md` to add them.
+  A README-only merge (like PR #8) does not trigger a new advisor deploy.
 - **Redaction**: names and links are hidden only in *user* messages. Bot messages keep official links, and only phone
   numbers with 10+ digits are masked, so dates survive.
 - **GPA parsing**: regex alternation order matters ("88/100" was once read as 0.32). Tests cover it.
@@ -293,20 +298,39 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - First review received (@danvers, on v4): "Yes, smooth" / "it need more work but it is good in general" /
   loved "the global design and color palette". Feedback gate now: given 2/2, received 1/2, linked 0/1.
 
+**Day 3–4, Dec 14–15 (web/app work led by @gong):**
+- `7fc94ae`: bilingual guest application workspace at `/workspace/`: compare programs, start a PS/SOP draft,
+  passphrase-encrypted profile kept in the browser, opt-in iMessage snapshot sharing (LINK / UNLINK).
+- PR #5 (`51900bb`): signed-in web app (Next.js + FastAPI) synced with the advisor; the advisor reads only the
+  preferences and up to five application stages the user approved (START, STATUS / 进度).
+- PR #6 (`bb9e307`): Railway config for web, PostgreSQL API, scheduler and the iMessage bridge; auth rate limits per
+  verified Railway visitor. The advisor redeployed at `bb9e307`; the web/api/scheduler services are not created yet.
+- PR #8 (`3fba21e`): README rewritten around the Web, Mac, mobile and iMessage surfaces, with the service diagram
+  and the pairing flow. README only; the Mac and mobile source is in PR #7, still open.
+- Tests: 50 passing.
+- **Site update v5 posted** (Dec 15, not linked to feedback): "New bilingual guest workspace at /workspace/: compare
+  programs, start a statement draft, keep a passphrase-encrypted profile in your browser, and optionally share it
+  with the iMessage advisor."
+- Submit page check: given 2/2, received 1/2, linked 0/1; "What Feedback taught you" and the Nebius code
+  repository field are both missing.
+
 ---
 
 ## 8. Next steps (pick from the top)
 
-1. **Get 2 reviews**, then ship one fix that answers a reviewer and press **Link to feedback** on it. Then fill
-   "What Feedback taught you". This unblocks submission.
-2. **Daily reminders cron:** `POST /api/jobs/reminders` with `Authorization: Bearer $JOBS_TOKEN` once a day (Railway
+1. **Unblock submission:** get 1 more review from a builder outside the team, ship a fix that answers a reviewer
+   and pick that review in the ship form, fill "What Feedback taught you", and paste the repo URL into
+   "Nebius · Code repository".
+2. **Deploy the signed-in app** (web, api, scheduler) per `deploy/railway.md`, then merge PR #7 (Mac and mobile
+   clients) so the README's `app/desktop/` and `app/mobile/` paths exist on `main`.
+3. **Daily reminders cron** (check whether it is already set up): `POST /api/jobs/reminders` with `Authorization: Bearer $JOBS_TOKEN` once a day (Railway
    cron service or any external scheduler). Without it, REMIND never sends.
-3. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
+4. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
    it yet. Add a short course list to program details (`brain.format_program`).
    Small bug seen while testing: "I want to study in the US" is parsed as undergrad_major "In The Us".
    Each is a CSV + extract + review. Ship one version per field.
-4. Fix the 14 outdated program URLs (find the current official pages).
-5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
-6. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
-7. Demo: 60-second screen recording of a real iMessage conversation + the companion page badges.
-8. Submission: description, live link, repo URL (for Nebius), prior-work note, real user count.
+5. Fix the 14 outdated program URLs (find the current official pages).
+6. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
+7. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
+8. Demo: 60-second screen recording of a real iMessage conversation + the companion page badges.
+9. Submission: description, live link, repo URL (for Nebius), prior-work note, real user count.
