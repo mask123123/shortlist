@@ -15,21 +15,26 @@ import json
 import logging
 import secrets
 import time
+from html import escape
 from pathlib import Path
+from typing import Annotated, Literal
 
 from fastapi import BackgroundTasks, FastAPI, Header, HTTPException, Request
 from fastapi.responses import HTMLResponse, JSONResponse
-from pydantic import BaseModel, Field
+from fastapi.staticfiles import StaticFiles
+from pydantic import BaseModel, Field, field_validator
 
-from . import brain, catalog, reminders, store, telemetry
+from . import brain, catalog, reminders, sharing, store, telemetry
 from .config import settings
 from .linq import LinqClient, parse_inbound, verify_webhook
 from .privacy import redact, user_id
+from .profile import Profile
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
 log = logging.getLogger("advisor")
 
 app = FastAPI(title="Shortlist", docs_url=None, redoc_url=None)
+app.include_router(sharing.router)
 STATIC = Path(__file__).parent / "static"
 
 # Exact opt-out keywords Linq enforces (case-sensitive), plus "opt out" in any form.
@@ -41,15 +46,84 @@ def is_opt_out(text: str) -> bool:
     return t in OPT_OUT or t.upper() in OPT_OUT or t.lower().replace("-", " ").replace("  ", " ") == "opt out"
 
 
+@app.post("/api/sharing/local")
+async def local_pairing(request: Request, command: Literal["LINK", "STATUS", "进度", "START"]):
+    """Loopback-only test channel. Never send, mirror, or count a Linq message."""
+    handle = sharing.workspace_handle(request)
+    if not (sharing.local_mode() and handle and request.client and request.client.host == "127.0.0.1"):
+        raise HTTPException(404)
+    uid = "local_" + handle
+    if command == "LINK":
+        return {"code": sharing.issue(uid)}
+    shared = sharing.read(uid)
+    if not shared:
+        raise HTTPException(409)
+    reply = await sharing.private_command(uid, command, shared)
+    if reply is None:
+        reply = (await brain.respond(uid, command, shared=shared)).bubbles[0]
+    return {"reply": reply}
+
+
 # ---- pages --------------------------------------------------------------
 
 @app.get("/", response_class=HTMLResponse)
 def home() -> str:
     html = (STATIC / "index.html").read_text()
     phone = settings.linq_phone or "+10000000000"
+    slug = escape(settings.ms_project_slug)
+    script = f'<script defer src="https://app.merryshipmas.com/u.js" data-project="{slug}"></script>' if slug else ""
+    if settings.workspace_url:
+        html = html.replace('href="/workspace/"', f'href="{escape(settings.workspace_url)}/"')
+        demo = ('<a class="workspace" href="/workspace/"><span lang="en">Try without an account →</span>'
+                '<span lang="zh">免登录体验 →</span></a>')
+        html = html.replace('<footer lang="en">', demo + '<footer lang="en">')
     return (html.replace("{{PHONE}}", phone)
                 .replace("{{PHONE_PRETTY}}", settings.linq_phone or "number coming soon")
-                .replace("{{MS_SLUG}}", settings.ms_project_slug or ""))
+                .replace("{{PHONE_ZH}}", settings.linq_phone or "（号码待开通）")
+                .replace("{{MS_SCRIPT}}", script))
+
+
+class WorkspaceFiles(StaticFiles):
+    async def get_response(self, path, scope):
+        response = await super().get_response(path, scope)
+        response.headers["Content-Security-Policy"] = (
+            "default-src 'self'; base-uri 'none'; object-src 'none'; "
+            "frame-ancestors 'none'; form-action 'none'"
+        )
+        response.headers["Referrer-Policy"] = "no-referrer"
+        response.headers["Cache-Control"] = "no-store"
+        return response
+
+
+app.mount("/workspace", WorkspaceFiles(directory=STATIC / "workspace", html=True), name="workspace")
+
+
+Choice = Annotated[str, Field(min_length=1, max_length=80)]
+
+
+class Preferences(BaseModel):
+    field: list[Choice] = Field(default_factory=list, max_length=80)
+    country: list[Choice] = Field(default_factory=list, max_length=80)
+    gpa: float | None = Field(default=None, ge=0, le=4)
+    budget: int | None = Field(default=None, gt=0)
+
+    @field_validator("field", "country", mode="before")
+    @classmethod
+    def accept_single_choice(cls, value):
+        if isinstance(value, str):
+            return [value] if value else []
+        return value
+
+
+@app.post("/api/programs")
+def programs(filters: Preferences) -> dict:
+    profile = Profile(countries=filters.country, gpa=filters.gpa, budget_usd=filters.budget)
+    return {
+        "fields": catalog.fields_covered(),
+        "countries": sorted({p.country for p in catalog.all_programs() if p.country}),
+        "schools": sorted({p.school for p in catalog.all_programs()}),
+        "matches": catalog.workspace_matches(profile, filters.field),
+    }
 
 
 @app.get("/api/health")
@@ -67,17 +141,30 @@ def health() -> dict:
 
 async def handle_inbound(msg: dict) -> None:
     uid = user_id(msg["sender"])
-    store.upsert_user(uid, "linq", msg["chat_id"])
     text = msg["text"]
-    asyncio.create_task(telemetry.ping_user(msg["sender"]))
+    shared = sharing.read(uid)
+    if not msg.get("direct") and not is_opt_out(text) and (
+        shared or text.strip().upper() in {"LINK", "UNLINK", "STATUS", "进度", "CV", "RESUME", "简历"} or sharing.contains_code(text)
+    ):
+        return  # A missing group flag is insufficient for private replies.
+    store.upsert_user(uid, "linq", msg["chat_id"])
 
     if is_opt_out(text):
+        sharing.revoke(uid)
         store.set_opted_out(uid, True)
-        store.add_turn(uid, "user", text, redact(text))
+        if not shared:
+            store.add_turn(uid, "user", text, redact(text))
         return  # Linq blocks sends to opted-out recipients; stay silent.
     store.set_opted_out(uid, False)  # any other inbound resumes the chat
 
     client = LinqClient()
+    private_reply = await sharing.private_command(uid, text, shared)
+    if private_reply is not None or shared is not None:
+        # No pairing codes, shared data, or linked conversations in public turns or LLM history.
+        bubbles = [private_reply] if private_reply else (await brain.respond(uid, text, shared=shared)).bubbles
+        await client.send_bubbles(msg["chat_id"], bubbles)
+        return
+    asyncio.create_task(telemetry.ping_user(msg["sender"]))
     await client.typing(msg["chat_id"])
     store.add_turn(uid, "user", text, redact(text))
     before = (store.last_llm_call() or {}).get("id")
@@ -100,7 +187,7 @@ async def linq_webhook(request: Request, background: BackgroundTasks) -> dict:
         raise HTTPException(401, "bad signature")
     event = json.loads(body)
     msg = parse_inbound(event)
-    if msg and store.first_time_seen(msg["event_id"]):
+    if msg and store.first_time_seen(msg["event_id"] or request.headers["webhook-id"]):
         msg["received_at"] = received_at
         background.add_task(handle_inbound, msg)
     return {"ok": True}  # answer Linq fast; the reply goes out in the background
@@ -120,6 +207,8 @@ class BrainIn(BaseModel):
 
 @app.post("/api/brain")
 async def brain_api(body: BrainIn) -> JSONResponse:
+    if sharing.contains_code(body.text) or sharing.contains_code(body.session or ""):
+        raise HTTPException(400, "Pair in the private workspace")
     session = body.session or secrets.token_hex(8)
     uid = "web_" + "".join(c for c in session if c.isalnum())[:32]
     store.upsert_user(uid, "web")

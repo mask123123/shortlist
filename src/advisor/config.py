@@ -9,6 +9,7 @@ from dotenv import load_dotenv
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
+NEBIUS_URL = "https://api.tokenfactory.nebius.com/v1"
 
 
 def _env(name: str, default: str = "") -> str:
@@ -18,6 +19,7 @@ def _env(name: str, default: str = "") -> str:
 @dataclass(frozen=True)
 class Settings:
     public_url: str
+    workspace_url: str
     linq_api_key: str
     linq_webhook_secret: str
     linq_phone: str
@@ -27,6 +29,7 @@ class Settings:
     llm_model: str
     ingest_model: str
     llm_timeout: float
+    share_key: str
     hash_secret: str
     ms_project_id: str
     ms_project_slug: str
@@ -50,17 +53,21 @@ def _path(value: str) -> Path:
 
 
 def load() -> Settings:
+    model = _env("NEBIUS_MODEL_ID") or _env("LLM_MODEL") or "openai/gpt-oss-120b"
+    nebius_key = _env("NEBIUS_API_KEY")
     return Settings(
+        workspace_url=_env("WORKSPACE_URL").rstrip("/"),
         public_url=_env("PUBLIC_URL", "http://localhost:8000"),
         linq_api_key=_env("LINQ_API_KEY"),
         linq_webhook_secret=_env("LINQ_WEBHOOK_SECRET"),
         linq_phone=_env("LINQ_PHONE"),
         linq_base_url=_env("LINQ_BASE_URL", "https://api.linqapp.com/api/partner/v3"),
-        llm_base_url=_env("NEBIUS_BASE_URL") or _env("LLM_BASE_URL", "https://api.tokenfactory.nebius.com/v1"),
-        llm_api_key=_env("NEBIUS_API_KEY") or _env("LLM_API_KEY"),
-        llm_model=_env("NEBIUS_MODEL_ID") or _env("LLM_MODEL"),
-        ingest_model=_env("INGEST_MODEL") or _env("NEBIUS_MODEL_ID") or _env("LLM_MODEL"),
+        llm_base_url=_env("NEBIUS_BASE_URL") or (not nebius_key and _env("LLM_BASE_URL")) or NEBIUS_URL,
+        llm_api_key=nebius_key or _env("LLM_API_KEY"),
+        llm_model=model,
+        ingest_model=_env("INGEST_MODEL") or model,
         llm_timeout=float(_env("LLM_TIMEOUT_SECONDS", "8")),
+        share_key=_env("PROFILE_SHARE_KEY"),
         hash_secret=_env("APP_HASH_SECRET", "dev-only-not-secret"),
         ms_project_id=_env("MS_PROJECT_ID"),
         ms_project_slug=_env("MS_PROJECT_SLUG"),

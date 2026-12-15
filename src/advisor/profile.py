@@ -56,12 +56,15 @@ COUNTRY_ALIASES: dict[str, list[str]] = {
 @dataclass
 class Profile:
     target_field: str | None = None      # canonical discipline, e.g. "Data Science"
+    target_fields: list[str] = field(default_factory=list)
+    original_grade: str | None = None
+    budget_label: str | None = None
     undergrad_major: str | None = None
     gpa: float | None = None             # always stored on a 4.0 scale
     gre_quant: int | None = None
     english_test: str | None = None      # e.g. "IELTS 7.0" / "TOEFL 105"
     countries: list[str] = field(default_factory=list)
-    budget_usd: int | None = None        # max total tuition
+    budget_usd: float | None = None        # max total tuition
     intake: str | None = None            # e.g. "Fall 2027"
     goal: str | None = None              # career goal, free text
     # bookkeeping, not shown to the user
@@ -88,6 +91,13 @@ class Profile:
                 continue
             if k == "countries":
                 v = sorted(set(self.countries) | set(v)) if add_countries else sorted(set(v))
+            if k == "target_field" and self.target_fields:
+                self.target_fields = []
+                changed.append("target_fields")
+            elif k == "budget_usd":
+                self.budget_label = None
+            elif k == "gpa":
+                self.original_grade = None
             if getattr(self, k) != v:
                 setattr(self, k, v)
                 changed.append(k)
@@ -96,16 +106,17 @@ class Profile:
     @property
     def ready(self) -> bool:
         """Enough to produce a first shortlist."""
-        return bool(self.target_field and (self.gpa or self.undergrad_major))
+        return bool(self.target_field and (self.gpa is not None or self.original_grade or self.undergrad_major))
 
     def summary(self) -> str:
         bits = [
-            self.target_field and f"{self.target_field}",
-            self.gpa and f"GPA {self.gpa:.2f}/4",
+            "/".join(self.target_fields) or self.target_field,
+            f"GPA {self.gpa:.2f}/4" if self.gpa is not None else self.original_grade,
+            self.intake,
             self.gre_quant and f"GRE Q{self.gre_quant}",
             self.english_test,
             self.countries and "/".join(self.countries),
-            self.budget_usd and f"budget ≤${self.budget_usd:,}",
+            self.budget_label or (f"budget ≤${self.budget_usd:,.0f}" if self.budget_usd is not None else None),
         ]
         return " · ".join(b for b in bits if b)
 

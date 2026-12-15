@@ -1,0 +1,213 @@
+.sl-tracker {
+  --tr-soft: color-mix(in srgb, var(--blue) 7%, var(--panel));
+  --tr-danger: #bb353a;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.5;
+  min-width: 0;
+  margin: 12px 0;
+  text-align: left;
+}
+.sl-tracker * {
+  box-sizing: border-box;
+  min-width: 0;
+}
+.sl-tracker details {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-top: 1px solid var(--line);
+}
+.sl-tracker details:last-child {
+  border-bottom: 1px solid var(--line);
+}
+.sl-tracker summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 13px 0;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+}
+.sl-tracker summary::-webkit-details-marker {
+  display: none;
+}
+.sl-tracker summary > span {
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 400;
+}
+.sl-tracker svg {
+  flex: none;
+}
+.sl-tracker summary > svg:first-child {
+  color: var(--blue);
+}
+.sl-tracker summary > svg:last-child {
+  margin-left: auto;
+  color: var(--muted);
+}
+.sl-tracker details[open] > summary > svg:last-child {
+  transform: rotate(90deg);
+}
+.sl-tracker p,
+.sl-tracker small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--muted);
+  margin: 0 0 6px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.sl-tracker p[role='alert'],
+.sl-tracker .tr-remove {
+  color: var(--tr-danger);
+}
+.sl-tracker form,
+.sl-tracker .tr-records {
+  display: block;
+  padding: 0 0 13px;
+  margin: 0;
+  width: 100%;
+}
+.sl-tracker fieldset {
+  min-inline-size: 0;
+  border: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 10px;
+  margin: 0;
+}
+.sl-tracker label {
+  display: block;
+  text-align: left;
+  font-size: 12px;
+  color: var(--muted);
+}
+.sl-tracker input,
+.sl-tracker select,
+.sl-tracker textarea {
+  display: block;
+  font: inherit;
+  font-size: 13px;
+  color: var(--ink);
+  width: 100%;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 6px 8px;
+  min-height: 34px;
+  margin: 4px 0 0;
+}
+.sl-tracker textarea {
+  resize: vertical;
+}
+.sl-tracker .tr-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(122px, 100%), 1fr));
+  gap: 9px;
+}
+.sl-tracker select {
+  appearance: auto;
+  cursor: pointer;
+}
+.sl-tracker :is(summary, button, input, textarea, select):focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+.sl-tracker button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  justify-content: center;
+  min-height: 28px;
+  color: var(--blue);
+  background: transparent;
+  font: inherit;
+  padding: 3px;
+  border: 0;
+  cursor: pointer;
+  margin: 0;
+  width: auto;
+}
+.sl-tracker button:hover:not(:disabled) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.sl-tracker button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+.sl-tracker .tr-primary {
+  background: var(--blue);
+  color: #fff;
+  padding: 6px 11px;
+  border-radius: 8px;
+  font-weight: 550;
+}
+.sl-tracker .tr-title,
+.sl-tracker .tr-actions {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.sl-tracker .tr-actions small {
+  margin: 0 auto 0 0;
+}
+.sl-tracker .tr-title {
+  justify-content: space-between;
+  margin-bottom: 5px;
+}
+.sl-tracker strong {
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+.sl-tracker .tr-title span {
+  font-size: 12px;
+  color: var(--blue);
+}
+.sl-tracker .tr-entry,
+.sl-tracker .tr-record-form {
+  padding: 11px 12px;
+  margin: 9px 0;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.sl-tracker button.tr-add {
+  margin-top: 3px;
+  background: var(--tr-soft);
+  border-radius: 8px;
+  width: 100%;
+  min-height: 34px;
+  font-weight: 550;
+}
+.sl-tracker .tr-confirm {
+  border-top: 1px solid var(--line);
+  margin-top: 8px;
+  padding-top: 8px;
+}
+@media (prefers-color-scheme: dark) {
+  .sl-tracker {
+    --tr-danger: #ff9899;
+    color-scheme: dark;
+  }
+  .sl-tracker .tr-primary {
+    background: #1660d5;
+  }
+}
+@media (max-width: 680px) {
+  .sl-tracker button {
+    min-height: 36px;
+  }
+  .sl-tracker :is(input, textarea, select) {
+    font-size: 16px;
+  }
+}

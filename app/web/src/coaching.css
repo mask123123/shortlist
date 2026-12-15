@@ -1,0 +1,102 @@
+.hub .seg {
+  min-width: min(440px, 100%);
+  max-width: 100%;
+}
+.hub .seg button {
+  flex: auto;
+}
+.skill-filter {
+  color: var(--muted);
+  padding: 5px 11px;
+  border-radius: 12px;
+  font-size: 14px;
+}
+.skill-filter[aria-pressed='true'] {
+  color: var(--blue);
+  background: var(--soft);
+}
+.skill-cards {
+  margin-top: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(min(345px, 100%), 1fr));
+}
+.skill-cards .card {
+  display: flex;
+  flex-direction: column;
+  padding: 21px;
+  box-shadow: 0 4px 16px #3b5eb308;
+}
+.skill-cards h3 {
+  margin: 0 0 3px;
+}
+.skill-icon {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  color: #085aca;
+  background: #dfecff;
+  border-radius: 14px;
+  margin-right: 4px;
+}
+.skill-icon.followup,
+.skill-icon.concise {
+  color: #784ac3;
+  background: #f2eaff;
+}
+.skill-icon.evidence,
+.skill-icon.planning {
+  color: #057568;
+  background: #d8f8ee;
+}
+.skill-cards p {
+  font-size: 14px;
+  margin: 17px 0;
+}
+.skill-links {
+  margin-top: auto;
+  font-size: 14px;
+}
+.skill-links > .row {
+  border-top: 1px solid var(--line);
+  padding: 10px 0 6px;
+}
+.coaching-result ul {
+  padding-left: 1.35em;
+}
+.coaching-result li {
+  margin-bottom: 7px;
+}
+.coaching-result h3 {
+  margin-top: 22px;
+}
+.hub .lesson {
+  margin: 16px 0;
+}
+.lesson blockquote {
+  font:
+    18px/1.65 Georgia,
+    serif;
+  margin: 15px 0;
+  padding-left: 18px;
+  border-left: 3px solid var(--blue);
+}
+dialog .model-consent {
+  display: flex;
+  align-items: flex-start;
+  margin-top: 15px;
+}
+@media (max-width: 600px) {
+  .skill-filter {
+    padding: 6px 8px;
+    font-size: 13px;
+  }
+  .skill-cards .card {
+    padding: 16px;
+  }
+  .hub .seg button {
+    font-size: 13px;
+  }
+  .hub .seg {
+    margin: 6px 0;
+  }
+}

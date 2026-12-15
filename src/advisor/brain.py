@@ -12,8 +12,9 @@ import json
 import re
 from dataclasses import dataclass
 
-from . import catalog, llm, store
+from . import catalog, llm, sharing, store
 from .catalog import Program
+from .config import settings
 from .profile import COUNTRY_ALIASES, Profile, extract, match_alias, normalize_field
 
 WELCOME = (
@@ -28,6 +29,7 @@ HELP = (
     "• a number (1-5) for details on a program\n"
     "• MORE for more options\n"
     "• REMIND to get deadline reminders\n"
+    "• LINK to share from Shortlist, STATUS to check progress\n"
     "• RESET to start over"
 )
 
@@ -62,29 +64,36 @@ def _deadline(p: Program) -> str:
     return f"{nd[1]:%b %-d, %Y} ({nd[0]})" if nd else "check site"
 
 
-def _line(i: int, p: Program, tier: str) -> str:
+def _line(i: int, p: Program, tier: str, fees: dict | None, budgeted: bool) -> str:
     facts = [f"next deadline {_deadline(p)}"]
-    if p.tuition_usd:
-        facts.append(f"tuition ~{_money(p.tuition_usd)}")
+    if fees and p.slug in fees:
+        cost, currency = fees[p.slug]
+        facts.append(f"tuition {currency} {cost:,.0f}")
+    elif p.tuition_usd:
+        facts.append(f"tuition ~USD {p.tuition_usd:,.0f}")
+    elif budgeted:
+        facts.append("tuition unverified · check budget")
     if p.avg_gpa:
         facts.append(f"avg GPA {p.avg_gpa:g}")
     mark = "≈" if tier != "Fit unknown" and catalog.is_estimate(p) else ""
     return f"{i}. {p.school} — {p.name} [{mark}{tier}]\n   " + " · ".join(facts)
 
 
-def format_shortlist(profile: Profile, picks: list[tuple[Program, str]]) -> list[str]:
+def format_shortlist(profile: Profile, picks: list[tuple[Program, str]], fees: dict | None = None) -> list[str]:
     head = f"Your shortlist ({profile.summary()}):" if profile.summary() else "Your shortlist:"
-    body = "\n".join(_line(i + 1, p, t) for i, (p, t) in enumerate(picks))
+    body = "\n".join(_line(i + 1, p, t, fees, profile.budget_usd is not None) for i, (p, t) in enumerate(picks))
     nudge = "Reply 1-%d for details, MORE for other options, or REMIND for deadline texts." % len(picks)
     if any(t != "Fit unknown" and catalog.is_estimate(p) for p, t in picks):
         nudge = ("≈ = estimated from entry requirements and how selective the school is "
                  "(no class GPA published).\n\n" + nudge)
-    if profile.gpa is None:
+    if profile.budget_label:
+        body += f"\n\nCross-currency estimates use ECB rates from {catalog.FX_DATE}."
+    if profile.gpa is None and not profile.original_grade:
         nudge += " Send your GPA and I'll sort these into reach/target/safety."
     return [f"{head}\n\n{body}", nudge]
 
 
-def format_program(p: Program) -> str:
+def format_program(p: Program, fees: dict | None = None) -> str:
     rows = [f"{p.school} — {p.name}", f"📍 {', '.join(x for x in [p.city, p.country] if x)}"]
     if p.class_size or p.avg_gpa or p.avg_gre_q:
         prof = [p.class_size and f"class of {p.class_size}", p.avg_gpa and f"avg GPA {p.avg_gpa:g}",
@@ -94,7 +103,10 @@ def format_program(p: Program) -> str:
     if p.avg_gpa is None:
         typical, basis = catalog.typical_gpa(p)
         rows.append(f"🎯 typical admit ≈ GPA {typical:.1f} (estimated from {basis}; not published)")
-    if p.tuition_usd or p.tuition_original:
+    if fees and p.slug in fees:
+        cost, currency = fees[p.slug]
+        rows.append(f"💰 tuition {currency} {cost:,.0f}")
+    elif p.tuition_usd or p.tuition_original:
         rows.append(f"💰 tuition {p.tuition_original or _money(p.tuition_usd)}")
     dl = [f"{d.get('round')}: {d.get('date')}" for d in p.deadlines if d.get("date")]
     if dl:
@@ -108,6 +120,8 @@ def format_program(p: Program) -> str:
         rows.append("💼 " + " · ".join(x for x in job if x))
     if p.url:
         rows.append(f"🔗 {p.url}")
+    if settings.workspace_url:
+        rows.append(f"Open in Shortlist: {settings.workspace_url}/?program={p.slug}")
     return "\n".join(rows)
 
 
@@ -116,7 +130,7 @@ def format_program(p: Program) -> str:
 def _next_question(profile: Profile) -> str | None:
     if not profile.target_field:
         return "What do you want to study? (e.g. CS, data science, finance, public health)"
-    if not (profile.gpa or profile.undergrad_major):
+    if not profile.ready:
         return "What was your undergrad major and GPA?"
     return None
 
@@ -131,46 +145,82 @@ def _gap_message(profile: Profile) -> str:
     )
 
 
-def _show_shortlist(uid: str, profile: Profile, more: bool = False) -> Reply:
+def _save(uid: str, data: dict, shared: sharing.Linked | None) -> None:
+    if shared:
+        shared.save(data)
+    else:
+        store.save_profile(uid, data)
+
+
+def _show_shortlist(uid: str, profile: Profile, more: bool = False, shared: sharing.Linked | None = None) -> Reply:
     exclude = set(profile.shown) if more else set()
-    picks = catalog.shortlist(profile, exclude=exclude)
+    fees = shared.fees if shared else None
+    picks = catalog.shortlist(profile, exclude=exclude, fees=fees)
     if not picks:
         if more and profile.shown:
             return Reply(["That's everything I have that fits. Change a filter (countries, budget) to widen it."])
+        if shared and shared.defaults:
+            profile.shortlist = []
+            _save(uid, profile.to_dict(), shared)
+            return Reply([f"No matching programs for {profile.summary()}. Check your Shortlist filters."])
         return Reply([_gap_message(profile)])
     profile.shortlist = [p.slug for p, _ in picks]
     profile.shown = sorted(set(profile.shown) | set(profile.shortlist))
-    store.save_profile(uid, profile.to_dict())
-    return Reply(format_shortlist(profile, picks))
+    _save(uid, profile.to_dict(), shared)
+    return Reply(format_shortlist(profile, picks, fees))
 
 
-async def respond(uid: str, text: str) -> Reply:
-    user = store.get_user(uid)
-    profile = Profile.from_dict(json.loads(user["profile"]) if user else {})
+async def respond(uid: str, text: str, *, shared: sharing.Linked | None = None) -> Reply:
     cmd = text.strip().lower()
+    refresh = cmd in {"start", "shortlist", "选校", "推荐", "hi", "hello", "hey", "你好"}
+    if shared:
+        if "preferences" in shared.fields and cmd not in {"help", "?", "reset", "restart", "start over"}:
+            if not await shared.load_preferences():
+                return Reply(["Could not read your latest preferences. Check Shortlist settings and retry START."])
+        values = {**shared.fields, **shared.defaults, **shared.chat}
+        if refresh:
+            # Restore populated App values on START. Keep chat answers to missing questions.
+            values.update({k: v for k, v in shared.defaults.items() if v not in (None, [])})
+            if shared.defaults.get("original_grade"):
+                values["gpa"] = None
+            if shared.defaults:
+                values["shown"] = []
+        profile = Profile.from_dict(values)
+    else:
+        user = store.get_user(uid)
+        profile = Profile.from_dict(json.loads(user["profile"]) if user else {})
 
     # 1. commands
+    if shared and refresh:
+        if q := _next_question(profile):
+            if shared.defaults:
+                profile.shortlist = []
+                _save(uid, profile.to_dict(), shared)
+            return Reply([q])
+        return _show_shortlist(uid, profile, shared=shared)
     if cmd in {"start", "hi", "hello", "hey", "你好"} and not profile.target_field:
         return Reply([WELCOME])
     if cmd in {"help", "?"}:
-        return Reply([HELP])
+        return Reply([HELP + ("\n• CV for your summary, UNLINK to revoke sharing" if shared else "")])
     if cmd in {"reset", "restart", "start over"}:
-        store.save_profile(uid, {})
+        _save(uid, {}, shared)
+        if shared:
+            return Reply(["Chat reset. Send START to use shared defaults or UNLINK to revoke sharing."])
         return Reply(["Fresh start. " + WELCOME])
     if re.fullmatch(r"[1-9]", cmd) and profile.shortlist:
         i = int(cmd) - 1
         if i < len(profile.shortlist) and (p := catalog.by_slug(profile.shortlist[i])):
-            return Reply([format_program(p), "Want reminders for this one? Reply REMIND."])
+            return Reply([format_program(p, shared.fees if shared else None), "Want reminders for this one? Reply REMIND."])
     if cmd in {"more", "more options", "next"}:
-        return _show_shortlist(uid, profile, more=True)
+        return _show_shortlist(uid, profile, more=True, shared=shared)
     if cmd in {"remind", "remind me", "reminders"}:
         return _remind(uid, profile)
 
     # 2. understand
     updates = extract(text)
     history = [{"role": "assistant" if t["role"] == "advisor" else "user", "content": t["text"]}
-               for t in store.recent_turns(uid, 6)]
-    llm_out = await llm.chat_json(
+               for t in ([] if shared else store.recent_turns(uid, 6))]
+    llm_out = None if shared else await llm.chat_json(
         SYSTEM_PROMPT + f"\nCurrent profile: {profile.summary() or 'empty'}",
         history + [{"role": "user", "content": text}],
     )
@@ -187,22 +237,22 @@ async def respond(uid: str, text: str) -> Reply:
 
     adding = bool(re.search(r"(?i)\b(also|too|as well|add|plus)\b|另外|也", text))
     changed = profile.merge(updates, add_countries=adding)
-    store.save_profile(uid, profile.to_dict())
+    _save(uid, profile.to_dict(), shared)
 
     # 3. act
     if intent == "remind":
         return _remind(uid, profile)
     if intent == "more":
-        return _show_shortlist(uid, profile, more=True)
+        return _show_shortlist(uid, profile, more=True, shared=shared)
     if intent == "program_question" or (profile.shortlist and _mentions_shortlist(profile, text)):
         ref = (llm_out or {}).get("program") or text
         p = _from_shortlist(profile, ref) or catalog.find_by_name(ref) or catalog.find_by_name(text)
         if p:
-            return Reply([format_program(p)])
+            return Reply([format_program(p, shared.fees if shared else None)])
     if changed or intent in {"profile", "shortlist"}:
         if q := _next_question(profile):
             return Reply([("Got it. " if changed else "") + q])
-        return _show_shortlist(uid, profile)
+        return _show_shortlist(uid, profile, shared=shared)
     if llm_out and llm_out.get("answer"):
         return Reply([llm_out["answer"]])
     if q := _next_question(profile):

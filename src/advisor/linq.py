@@ -57,7 +57,8 @@ def parse_inbound(event: dict) -> dict | None:
     ).strip()
     if not (sender and chat.get("id") and text):
         return None
-    return {"event_id": event.get("event_id"), "chat_id": chat["id"], "sender": sender, "text": text}
+    return {"event_id": event.get("event_id"), "chat_id": chat["id"], "sender": sender, "text": text,
+            "direct": chat.get("is_group") is False}
 
 
 class LinqClient:
@@ -80,7 +81,7 @@ class LinqClient:
             f"/chats/{chat_id}/messages", json={"message": {"parts": [{"type": "text", "value": text}]}}
         )
         if r.status_code >= 400:
-            log.error("send failed %s: %s", r.status_code, r.text[:300])
+            log.error("send failed %s", r.status_code)
             return False
         return True
 
