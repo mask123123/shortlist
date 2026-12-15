@@ -1,0 +1,63 @@
+.ob-shell .ob-automatic {
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  background: var(--ob-hover);
+  border: 1px solid var(--ob-line);
+  border-radius: 14px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+.ob-automatic-status,
+.ob-automatic-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.ob-automatic-status svg {
+  color: var(--ob-blue);
+  flex-shrink: 0;
+}
+.ob-shell .ob-automatic p {
+  margin: 5px 0;
+}
+.ob-automatic summary {
+  color: var(--ob-blue);
+  cursor: pointer;
+  width: fit-content;
+}
+.ob-automatic ul {
+  list-style: none;
+  padding: 0;
+  margin: 8px 0;
+}
+.ob-automatic li {
+  display: grid;
+  grid-template-columns: minmax(70px, 24%) minmax(0, 1fr);
+  gap: 10px;
+  padding: 5px 0;
+  font-size: 13px;
+  border-top: 1px solid var(--ob-line);
+}
+.ob-automatic li span {
+  color: var(--ob-note);
+}
+.ob-automatic-controls {
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-top: 10px;
+}
+.ob-shell .ob-automatic-controls button {
+  font-size: 13px;
+  min-height: 28px;
+}
+@media (max-width: 520px) {
+  .ob-shell .ob-automatic {
+    padding: 12px;
+  }
+  .ob-shell .ob-automatic-controls button {
+    min-height: 36px;
+  }
+  .ob-automatic-controls {
+    gap: 4px 14px;
+  }
+}

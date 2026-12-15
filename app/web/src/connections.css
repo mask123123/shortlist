@@ -1,0 +1,38 @@
+.connections {
+  max-width: 780px;
+}
+.connections h2 {
+  margin: 0;
+}
+.connections .connection-row {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+.connections small {
+  display: block;
+}
+.connections summary {
+  margin-top: 16px;
+  cursor: pointer;
+  color: var(--muted);
+}
+.connections .connection-check {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 7px 0;
+}
+.connections .connection-check input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--blue);
+}
+.connections .connection-token {
+  width: 100%;
+  font-family: ui-monospace, monospace;
+  font-size: 14px;
+  margin-bottom: 16px;
+}
+.connections code {
+  overflow-wrap: anywhere;
+}

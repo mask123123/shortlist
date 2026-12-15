@@ -1,0 +1,180 @@
+.filing-controls,
+.filing-options,
+.filing-preview,
+.filing-review,
+.filing-offers,
+.filing-drafts {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.filing-controls {
+  margin: 12px 0;
+  gap: 8px;
+}
+.filing-bar .search {
+  flex-basis: 165px;
+}
+.filing-controls :is(button, label),
+.filing-review button,
+.filing-offers button {
+  font-size: 14px;
+}
+.filing-controls select,
+.filing-options select,
+.filing-review select,
+.filing-offers select {
+  min-width: 0;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  color: var(--ink);
+  background: var(--panel);
+  min-height: 37px;
+  padding: 6px 10px;
+  font-size: 14px;
+}
+.filing-controls select {
+  flex: 1 1 160px;
+}
+.filing-options {
+  margin-top: 18px;
+  display: grid;
+  gap: 13px;
+}
+.filing-options label {
+  display: grid;
+  gap: 5px;
+  color: var(--muted);
+  font-size: 13px;
+  min-width: 0;
+}
+.filing-options .link,
+.filing-offers .link {
+  font-size: 14px;
+  white-space: normal;
+  text-align: left;
+}
+.filing-review > p,
+.filing-offers > p,
+.filing-preview > p,
+.filing-drafts > p,
+.filing-source {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin: 6px 0 12px;
+}
+.filing-review > .row,
+.filing-preview > .row {
+  justify-content: flex-end;
+  margin-top: 15px;
+}
+.filing-review .error {
+  color: #b44232;
+}
+.filing-choices {
+  max-height: 43vh;
+  overflow-y: auto;
+  margin-top: 13px;
+  padding-right: 5px;
+}
+.filing-choices > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 1px;
+  border-bottom: 1px solid var(--line);
+}
+.filing-choices label {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+  flex: 1 1 180px;
+  font-size: 14px;
+}
+.filing-choices input {
+  accent-color: var(--blue);
+  margin: 4px 0;
+  flex: none;
+}
+.filing-choices small {
+  display: block;
+  margin-top: 4px;
+}
+.filing-choices select {
+  flex: 0 1 165px;
+}
+.filing-preview img,
+.filing-preview pre {
+  max-height: 54vh;
+  margin: 10px 0;
+  max-width: 100%;
+  display: block;
+  overflow: auto;
+  border-radius: 10px;
+  background: var(--panel2);
+}
+.filing-preview pre {
+  font: inherit;
+  line-height: 1.8;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: 15px;
+}
+.filing-offers,
+.filing-drafts {
+  margin: 20px 0 24px;
+}
+.filing-offers h2,
+.filing-drafts h2 {
+  margin-bottom: 6px;
+}
+.filing-offers article {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.filing-offers article > .row > svg {
+  color: var(--blue);
+}
+.filing-offers article > .link {
+  justify-self: start;
+}
+.filing-offers article button {
+  flex-shrink: 0;
+}
+.filing-offers strong {
+  font-size: 16px;
+}
+.filing-offers select {
+  flex: 1 1 220px;
+}
+.filing-source {
+  background: var(--soft);
+  padding: 9px 12px;
+  border-radius: 10px;
+  color: var(--ink);
+}
+.filing-drafts .editor-item b {
+  white-space: nowrap;
+}
+.doc-preview {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}
+
+.filing-pdf {
+  max-height: 54vh;
+  overflow: auto;
+  margin-top: 10px;
+}
+.filing-pdf canvas {
+  display: block;
+  max-width: 100%;
+  margin: auto;
+}

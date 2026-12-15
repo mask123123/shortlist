@@ -171,25 +171,50 @@ def is_estimate(p: Program) -> bool:
     return p.avg_gpa is None
 
 
-def candidates(profile: Profile) -> list[Program]:
+# EUR reference snapshot, for tuition estimates only.
+# https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+FX_DATE = "2026-12-14"
+RATES = {"EUR": 1, "USD": 1.0754, "HKD": 8.4236, "SGD": 1.3968, "CNY": 7.1966,
+         "GBP": 0.83538, "CAD": 1.5507, "AUD": 1.6583}
+
+
+def to_usd(amount: float, currency: str) -> float:
+    return amount * (RATES["USD"] / RATES[currency])
+
+
+def tuition_usd(p: Program, fees: dict | None) -> float | None:
+    if fees and p.slug in fees:
+        return to_usd(*fees[p.slug])
+    return p.tuition_usd
+
+
+def candidates(profile: Profile, fees: dict | None = None) -> list[Program]:
+    targets = profile.target_fields or ([profile.target_field] if profile.target_field else [])
     out = []
     for p in all_programs():
-        if profile.target_field and p.field != profile.target_field:
+        if targets and p.field not in targets:
             continue
         if profile.countries and p.country not in profile.countries:
             continue
-        if profile.budget_usd and p.tuition_usd and p.tuition_usd > profile.budget_usd * 1.1:
+        cost = tuition_usd(p, fees)
+        if profile.budget_usd is not None and cost is not None and cost > profile.budget_usd:
             continue
         out.append(p)
     return out
 
 
-def shortlist(profile: Profile, k: int = 5, exclude: set[str] | None = None) -> list[tuple[Program, str]]:
+def shortlist(profile: Profile, k: int = 5, exclude: set[str] | None = None,
+              fees: dict | None = None) -> list[tuple[Program, str]]:
     """A balanced list: reach, target and safety, closest deadlines first within each tier."""
     exclude = exclude or set()
-    pool = [(p, tier(profile, p)) for p in candidates(profile) if p.slug not in exclude]
+    pool = [(p, tier(profile, p)) for p in candidates(profile, fees) if p.slug not in exclude]
     far = date(2100, 1, 1)
     pool.sort(key=lambda x: (TIER_ORDER[x[1]], (x[0].next_deadline() or ("", far))[1]))
+    # Unknown totals can only fill remaining slots, never displace a known fit.
+    unpriced = []
+    if profile.budget_usd is not None:
+        unpriced = [item for item in pool if tuition_usd(item[0], fees) is None]
+        pool = [item for item in pool if tuition_usd(item[0], fees) is not None]
     quota = {"Reach": 2, "Target": 2, "Safety": 1, "Fit unknown": k}
     picked: list[tuple[Program, str]] = []
     for item in pool:
@@ -201,7 +226,7 @@ def shortlist(profile: Profile, k: int = 5, exclude: set[str] | None = None) -> 
             break
         if item not in picked:
             picked.append(item)
-    return sorted(picked, key=lambda x: TIER_ORDER[x[1]])
+    return sorted(picked, key=lambda x: TIER_ORDER[x[1]]) + unpriced[:k - len(picked)]
 
 
 @lru_cache(maxsize=1)

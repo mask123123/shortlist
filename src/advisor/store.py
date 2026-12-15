@@ -15,6 +15,9 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS pairing_codes (
     uid TEXT PRIMARY KEY, digest TEXT UNIQUE NOT NULL, expires INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS workspace_links (
+    handle TEXT PRIMARY KEY, uid TEXT UNIQUE NOT NULL
+);
 CREATE TABLE IF NOT EXISTS shared_profiles (
     uid TEXT PRIMARY KEY, sealed BLOB NOT NULL, granted_at INTEGER NOT NULL
 );

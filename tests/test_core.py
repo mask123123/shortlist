@@ -392,3 +392,145 @@ def test_sharing_off_without_configuration():
     client = TestClient(main.app)
     assert client.get("/api/sharing").json() == {"phone":None}
     assert client.post("/api/sharing", json={}).status_code == 503
+
+
+def test_workspace_progress_is_opt_in_and_private(monkeypatch):
+    client, receive = _private_client(monkeypatch)
+    code = receive("LINK", "pair").splitlines()[-1]
+    row = {"slug": "cmu-mscf", "stage": "preparing"}
+    def grant(rows):
+        return client.post("/api/sharing", json={"code":code, "consent":True, "fields":{"applications":rows}})
+
+    for rows in ([], [row]*6, [dict(row, slug="unknown")], [dict(row, stage="private")], [dict(row, notes="secret")]):
+        assert grant(rows).status_code == 400
+    assert grant([row]).is_success
+    assert not receive("STATUS", "group-status", group=True)
+    assert "Carnegie Mellon" in receive("STATUS", "progress")
+    assert "准备中" in receive("进度", "progress-zh")
+    assert "Carnegie Mellon" not in receive("STATUS", "stranger", "+15550001111")
+    assert "revoked" in receive("UNLINK", "unlink")
+    assert "Carnegie Mellon" not in receive("STATUS", "after")
+    assert not client.get("/api/turns").json()["turns"]
+
+
+def test_workspace_handoff_only_contains_public_slug(monkeypatch):
+    from dataclasses import replace
+    config = replace(settings, workspace_url="https://workspace.example")
+    monkeypatch.setattr(main, "settings", config)
+    monkeypatch.setattr(brain, "settings", config)
+    home = TestClient(main.app).get("/").text
+    assert 'href="https://workspace.example/"' in home and 'href="/workspace/"' in home
+    detail = brain.format_program(catalog.by_slug("cmu-mscf"))
+    assert "https://workspace.example/?program=cmu-mscf" in detail
+
+
+def test_live_scope_is_service_only_and_revocable(monkeypatch):
+    import httpx
+
+    client, receive = _private_client(monkeypatch)
+    monkeypatch.setenv("WORKSPACE_BRIDGE_KEY", "k"*64)
+    monkeypatch.setenv("WORKSPACE_API_ORIGIN", "http://127.0.0.1:18378")
+    headers = {"X-Workspace-Key":"k"*64, "X-Workspace-Handle":"a"*64}
+    scope = {"owner":1, "items":{"23":"fixture-date"}}
+    grant = {"code":receive("LINK","link").splitlines()[-1], "consent":True, "live":scope,
+             "fields":{"applications":[{"slug":"cmu-mscf","stage":"draft"}]}}
+    assert client.post("/api/sharing", json=grant).status_code == 403
+    assert client.post("/api/sharing", json=grant, headers=headers).is_success
+    assert client.get("/api/sharing").json() == {"phone":"test"}
+    assert client.get("/api/sharing", headers=headers).json()["live"]
+    assert not client.get("/api/sharing", headers={**headers,"X-Workspace-Handle":"b"*64}).json()["linked"]
+    assert client.delete("/api/sharing").status_code == 403
+
+    async def query(transport, request):
+        assert request.url.path == "/api/v1/internal/progress"
+        assert json.loads(request.content) == scope
+        assert request.headers["x-workspace-handle"] == headers["X-Workspace-Handle"]
+        return httpx.Response(200, json=[{"slug":"cmu-mscf","stage":"interview"},
+                                         {"slug":"princeton-mfin","stage":"offer"}])
+
+    monkeypatch.setattr(httpx.AsyncHTTPTransport, "handle_async_request", query)
+    update = receive("STATUS", "check")
+    assert "Interview" in update and "Princeton" not in update
+    assert client.delete("/api/sharing",headers=headers).is_success
+    assert "No shared" in receive("STATUS","post-disconnect")
+    assert not client.get("/api/turns").json()["turns"]
+
+
+def test_local_channel_is_loopback_only_and_cannot_pair_another_account(monkeypatch):
+    from dataclasses import replace
+    from advisor import sharing
+
+    monkeypatch.setattr(sharing, "settings", replace(settings, linq_api_key="", share_key="cd"*32))
+    monkeypatch.setenv("WORKSPACE_BRIDGE_KEY", "k"*64)
+    headers = {"X-Workspace-Key":"k"*64, "X-Workspace-Handle":"a"*64}
+    other = {**headers, "X-Workspace-Handle":"b"*64}
+    client = TestClient(main.app, client=("127.0.0.1", 1234))
+    endpoint = "/api/sharing/local?command=LINK"
+    assert client.post(endpoint, headers=headers).status_code == 404
+    monkeypatch.setenv("SHORTLIST_LOCAL_PAIRING", "1")
+    assert TestClient(main.app).post(endpoint, headers=headers).status_code == 404
+    assert client.post(endpoint).status_code == 404
+    code = client.post(endpoint, headers=headers).json()["code"]
+    grant = {"code": code, "consent": True, "fields": {"target_field":"Finance","gpa":3.7}}
+    assert client.post("/api/sharing", json=grant).status_code == 503
+    assert client.post("/api/sharing", json=grant, headers=other).status_code == 403
+    assert client.post("/api/sharing", json=grant, headers=headers).is_success
+    assert client.post("/api/sharing/local?command=START", headers=other).status_code == 409
+    assert "Finance" in client.post("/api/sharing/local?command=START", headers=headers).json()["reply"]
+    assert not client.get("/api/turns").json()["turns"]
+    assert not store.db().execute("SELECT * FROM users").fetchall()
+    assert client.delete("/api/sharing", headers=headers).is_success
+
+
+def test_live_preferences_refresh_and_never_widen_budget(monkeypatch):
+    import httpx
+    client, receive = _private_client(monkeypatch)
+    monkeypatch.setenv("WORKSPACE_BRIDGE_KEY", "k"*64)
+    monkeypatch.setenv("WORKSPACE_API_ORIGIN", "http://127.0.0.1:18378")
+    headers = {"X-Workspace-Key":"k"*64, "X-Workspace-Handle":"a"*64}
+    prefs = {"owner":1, "keys":["countries","budget","fields","grades","intake","english"]}
+    grant = {"code":receive("LINK","pair").splitlines()[-1], "consent":True,
+             "preferences":prefs, "fields":{}}
+    assert client.post("/api/sharing", json=grant).status_code == 403
+    assert client.post("/api/sharing", json=grant, headers=headers).is_success
+    info = {"fields":["Business Analytics"], "countries":["Hong Kong"], "budget":400000,
+            "budget_currency":"HKD", "gpa":88, "gpa_scale":100, "ielts":7.5, "intake":"2027 Fall"}
+    fees = {"hkust-msba":[415000,"HKD"], "hku-msc-ba":[468000,"HKD"], "polyu-msc-ba":[399000,"HKD"]}
+    async def query(transport, request):
+        assert request.url.path == "/api/v1/internal/preferences"
+        assert json.loads(request.content) == prefs
+        return httpx.Response(200, json={"profile":info, "fees":fees})
+    monkeypatch.setattr(httpx.AsyncHTTPTransport,"handle_async_request",query)
+    reply = receive("START","first")
+    assert "Your shortlist" in reply and "88/100" in reply and "IELTS 7.5" in reply
+    assert "HKD 400,000" in reply and "2027 Fall" in reply and "399,000" in reply
+    assert "415,000" not in reply and "GPA?" not in reply and "unverified" in reply
+    info["budget"] = 420000
+    assert "415,000" in receive("START","changed")
+    info.update(countries=["Singapore"],fields=["Business Analytics","Finance"])
+    reply = receive("选校","third")
+    assert "Singapore" in reply and "Hong Kong" not in reply and "Finance" in reply
+    from advisor import sharing
+    linked = sharing.read(user_id("+15551234567"))
+    assert not set(linked.chat).intersection({"countries", "budget_usd", "gpa", "english_test", "intake"})
+    info.pop("budget")
+    info.pop("budget_currency")
+    info.update(countries=["Hong Kong"], fields=["Business Analytics"])
+    reply = receive("你好", "greeting")
+    assert "468,000" in reply and "420,000" not in reply and "Your shortlist" in reply
+    info.update(budget=400000, budget_currency="XYZ")
+    assert "Could not read" in receive("START", "unsupported-currency")
+    info.update(budget_currency="CNY", budget=355000)
+    reply = receive("START", "foreign")
+    assert "CNY 355,000" in reply and "415,000" in reply and "468,000" not in reply and "ECB" in reply
+    info.update(countries=["Unknown Region"])
+    assert "No matching" in receive("START", "unknown-region")
+    info.update(countries=["UK"], fields=[])
+    reply = receive("START", "missing")
+    assert "study?" in reply and "GPA" not in reply and "budget" not in reply
+    async def offline(transport, request):
+        raise httpx.ConnectError("unavailable")
+    monkeypatch.setattr(httpx.AsyncHTTPTransport, "handle_async_request", offline)
+    assert "Could not read" in receive("START", "offline")
+    assert not client.get("/api/turns").json()["turns"]
+    assert "revoked" in receive("UNLINK","end")

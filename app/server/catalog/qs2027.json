@@ -1,0 +1,920 @@
+[
+  {
+    "rank": 1,
+    "name": "Massachusetts Institute of Technology (MIT)",
+    "zh": "麻省理工学院",
+    "country": "United States",
+    "domain": "mit.edu",
+    "url": "https://web.mit.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 2,
+    "name": "Imperial College London",
+    "zh": "帝国理工学院",
+    "country": "United Kingdom",
+    "domain": "imperial.ac.uk",
+    "url": "https://www.imperial.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 2,
+    "name": "Stanford University",
+    "zh": "斯坦福大学",
+    "country": "United States",
+    "domain": "stanford.edu",
+    "url": "https://stanford.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 4,
+    "name": "University of Oxford",
+    "zh": "牛津大学",
+    "country": "United Kingdom",
+    "domain": "ox.ac.uk",
+    "url": "https://www.ox.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 5,
+    "name": "Harvard University",
+    "zh": "哈佛大学",
+    "country": "United States",
+    "domain": "harvard.edu",
+    "url": "https://www.harvard.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 6,
+    "name": "University of Cambridge",
+    "zh": "剑桥大学",
+    "country": "United Kingdom",
+    "domain": "cam.ac.uk",
+    "url": "https://www.cam.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 7,
+    "name": "California Institute of Technology (Caltech)",
+    "zh": "加州理工学院",
+    "country": "United States",
+    "domain": "caltech.edu",
+    "url": "https://www.caltech.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 8,
+    "name": "ETH Zurich",
+    "zh": "苏黎世联邦理工学院",
+    "country": "Switzerland",
+    "domain": "ethz.ch",
+    "url": "https://ethz.ch/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 8,
+    "name": "University College London",
+    "zh": "伦敦大学学院",
+    "country": "United Kingdom",
+    "domain": "ucl.ac.uk",
+    "url": "https://www.ucl.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 10,
+    "name": "National University of Singapore",
+    "zh": "新加坡国立大学",
+    "country": "Singapore",
+    "domain": "nus.edu.sg",
+    "url": "https://www.nus.edu.sg/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 11,
+    "name": "The University of Hong Kong",
+    "zh": "香港大学",
+    "country": "Hong Kong",
+    "domain": "hku.hk",
+    "url": "https://www.hku.hk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 12,
+    "name": "Nanyang Technological University",
+    "zh": "南洋理工大学",
+    "country": "Singapore",
+    "domain": "ntu.edu.sg",
+    "url": "https://www.ntu.edu.sg/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 13,
+    "name": "Peking University",
+    "zh": "北京大学",
+    "country": "China",
+    "domain": "pku.edu.cn",
+    "url": "https://www.pku.edu.cn/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 14,
+    "name": "Tsinghua University",
+    "zh": "清华大学",
+    "country": "China",
+    "domain": "tsinghua.edu.cn",
+    "url": "https://www.tsinghua.edu.cn/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 15,
+    "name": "University of Pennsylvania",
+    "zh": "宾夕法尼亚大学",
+    "country": "United States",
+    "domain": "upenn.edu",
+    "url": "https://www.upenn.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 16,
+    "name": "Cornell University",
+    "zh": "康奈尔大学",
+    "country": "United States",
+    "domain": "cornell.edu",
+    "url": "https://www.cornell.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 16,
+    "name": "Yale University",
+    "zh": "耶鲁大学",
+    "country": "United States",
+    "domain": "yale.edu",
+    "url": "https://www.yale.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 18,
+    "name": "The Chinese University of Hong Kong",
+    "zh": "香港中文大学",
+    "country": "Hong Kong",
+    "domain": "cuhk.edu.hk",
+    "url": "https://www.cuhk.edu.hk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 19,
+    "name": "The University of New South Wales (UNSW Sydney)",
+    "zh": "新南威尔士大学",
+    "country": "Australia",
+    "domain": "unsw.edu.au",
+    "url": "https://www.unsw.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 20,
+    "name": "Johns Hopkins University",
+    "zh": "约翰霍普金斯大学",
+    "country": "United States",
+    "domain": "jhu.edu",
+    "url": "https://www.jhu.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 20,
+    "name": "University of California, Berkeley (UCB)",
+    "zh": "加州大学伯克利分校",
+    "country": "United States",
+    "domain": "berkeley.edu",
+    "url": "https://www.berkeley.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 22,
+    "name": "EPFL – École polytechnique fédérale de Lausanne",
+    "zh": "洛桑联邦理工学院",
+    "country": "Switzerland",
+    "domain": "epfl.ch",
+    "url": "https://www.epfl.ch/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 22,
+    "name": "The University of Melbourne",
+    "zh": "墨尔本大学",
+    "country": "Australia",
+    "domain": "unimelb.edu.au",
+    "url": "https://www.unimelb.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 24,
+    "name": "University of Chicago",
+    "zh": "芝加哥大学",
+    "country": "United States",
+    "domain": "uchicago.edu",
+    "url": "https://www.uchicago.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 25,
+    "name": "Technical University of Munich",
+    "zh": "慕尼黑工业大学",
+    "country": "Germany",
+    "domain": "tum.de",
+    "url": "https://www.tum.de/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 26,
+    "name": "Fudan University",
+    "zh": "复旦大学",
+    "country": "China",
+    "domain": "fudan.edu.cn",
+    "url": "https://www.fudan.edu.cn/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 27,
+    "name": "Princeton University",
+    "zh": "普林斯顿大学",
+    "country": "United States",
+    "domain": "princeton.edu",
+    "url": "https://www.princeton.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 28,
+    "name": "The University of Sydney",
+    "zh": "悉尼大学",
+    "country": "Australia",
+    "domain": "sydney.edu.au",
+    "url": "https://www.sydney.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 29,
+    "name": "Australian National University (ANU)",
+    "zh": "澳大利亚国立大学",
+    "country": "Australia",
+    "domain": "anu.edu.au",
+    "url": "https://www.anu.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 30,
+    "name": "McGill University",
+    "zh": "麦吉尔大学",
+    "country": "Canada",
+    "domain": "mcgill.ca",
+    "url": "https://www.mcgill.ca/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 31,
+    "name": "Monash University",
+    "zh": "莫纳什大学",
+    "country": "Australia",
+    "domain": "monash.edu",
+    "url": "https://www.monash.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 32,
+    "name": "University of Toronto",
+    "zh": "多伦多大学",
+    "country": "Canada",
+    "domain": "utoronto.ca",
+    "url": "https://www.utoronto.ca/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 33,
+    "name": "The Hong Kong University of Science and Technology",
+    "zh": "香港科技大学",
+    "country": "Hong Kong",
+    "domain": "hkust.edu.hk",
+    "url": "https://hkust.edu.hk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 34,
+    "name": "Université PSL",
+    "zh": "巴黎文理研究大学",
+    "country": "France",
+    "domain": "psl.eu",
+    "url": "https://www.psl.eu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 35,
+    "name": "The University of Edinburgh",
+    "zh": "爱丁堡大学",
+    "country": "United Kingdom",
+    "domain": "ed.ac.uk",
+    "url": "https://www.ed.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 36,
+    "name": "Shanghai Jiao Tong University",
+    "zh": "上海交通大学",
+    "country": "China",
+    "domain": "sjtu.edu.cn",
+    "url": "https://www.sjtu.edu.cn/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 37,
+    "name": "King's College London",
+    "zh": "伦敦国王学院",
+    "country": "United Kingdom",
+    "domain": "kcl.ac.uk",
+    "url": "https://www.kcl.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 38,
+    "name": "Seoul National University",
+    "zh": "首尔大学",
+    "country": "South Korea",
+    "domain": "snu.ac.kr",
+    "url": "https://www.snu.ac.kr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 39,
+    "name": "The University of Tokyo",
+    "zh": "东京大学",
+    "country": "Japan",
+    "domain": "u-tokyo.ac.jp",
+    "url": "https://www.u-tokyo.ac.jp/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 40,
+    "name": "The University of Manchester",
+    "zh": "曼彻斯特大学",
+    "country": "United Kingdom",
+    "domain": "manchester.ac.uk",
+    "url": "https://www.manchester.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 40,
+    "name": "The University of Queensland",
+    "zh": "昆士兰大学",
+    "country": "Australia",
+    "domain": "uq.edu.au",
+    "url": "https://www.uq.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 42,
+    "name": "Yonsei University",
+    "zh": "延世大学",
+    "country": "South Korea",
+    "domain": "yonsei.ac.kr",
+    "url": "https://www.yonsei.ac.kr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 43,
+    "name": "Columbia University",
+    "zh": "哥伦比亚大学",
+    "country": "United States",
+    "domain": "columbia.edu",
+    "url": "https://www.columbia.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 43,
+    "name": "Institut Polytechnique de Paris",
+    "zh": "巴黎理工学院 (IPP)",
+    "country": "France",
+    "domain": "ip-paris.fr",
+    "url": "https://www.ip-paris.fr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 45,
+    "name": "Northwestern University",
+    "zh": "西北大学",
+    "country": "United States",
+    "domain": "northwestern.edu",
+    "url": "https://www.northwestern.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 45,
+    "name": "University of British Columbia",
+    "zh": "英属哥伦比亚大学",
+    "country": "Canada",
+    "domain": "ubc.ca",
+    "url": "https://www.ubc.ca/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 47,
+    "name": "Zhejiang University",
+    "zh": "浙江大学",
+    "country": "China",
+    "domain": "zju.edu.cn",
+    "url": "https://www.zju.edu.cn/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 48,
+    "name": "Delft University of Technology",
+    "zh": "代尔夫特理工大学",
+    "country": "Netherlands",
+    "domain": "tudelft.nl",
+    "url": "https://www.tudelft.nl/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 49,
+    "name": "University of California, Los Angeles (UCLA)",
+    "zh": "加州大学洛杉矶分校",
+    "country": "United States",
+    "domain": "ucla.edu",
+    "url": "https://www.ucla.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 50,
+    "name": "The Hong Kong Polytechnic University",
+    "zh": "香港理工大学",
+    "country": "Hong Kong",
+    "domain": "polyu.edu.hk",
+    "url": "https://www.polyu.edu.hk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 51,
+    "name": "University of Michigan-Ann Arbor",
+    "zh": "密歇根大学安娜堡分校",
+    "country": "United States",
+    "domain": "umich.edu",
+    "url": "https://umich.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 52,
+    "name": "City University of Hong Kong",
+    "zh": "香港城市大学",
+    "country": "Hong Kong",
+    "domain": "cityu.edu.hk",
+    "url": "https://www.cityu.edu.hk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 52,
+    "name": "Korea University",
+    "zh": "高丽大学",
+    "country": "South Korea",
+    "domain": "korea.ac.kr",
+    "url": "https://www.korea.ac.kr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 54,
+    "name": "National Taiwan University",
+    "zh": "台湾大学",
+    "country": "Taiwan",
+    "domain": "ntu.edu.tw",
+    "url": "https://www.ntu.edu.tw/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 55,
+    "name": "Carnegie Mellon University",
+    "zh": "卡内基梅隆大学",
+    "country": "United States",
+    "domain": "cmu.edu",
+    "url": "https://www.cmu.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 56,
+    "name": "Universiti Malaya (UM)",
+    "zh": "马来亚大学",
+    "country": "Malaysia",
+    "domain": "um.edu.my",
+    "url": "https://www.um.edu.my/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 57,
+    "name": "University of Bristol",
+    "zh": "布里斯托大学",
+    "country": "United Kingdom",
+    "domain": "bristol.ac.uk",
+    "url": "https://www.bristol.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 58,
+    "name": "New York University (NYU)",
+    "zh": "纽约大学",
+    "country": "United States",
+    "domain": "nyu.edu",
+    "url": "https://www.nyu.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 59,
+    "name": "KU Leuven",
+    "zh": "鲁汶大学（荷语）",
+    "country": "Belgium",
+    "domain": "kuleuven.be",
+    "url": "https://www.kuleuven.be/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 60,
+    "name": "University of Amsterdam",
+    "zh": "阿姆斯特丹大学",
+    "country": "Netherlands",
+    "domain": "uva.nl",
+    "url": "https://www.uva.nl/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 61,
+    "name": "Ludwig-Maximilians-Universität München",
+    "zh": "慕尼黑大学",
+    "country": "Germany",
+    "domain": "lmu.de",
+    "url": "https://www.lmu.de/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 62,
+    "name": "The London School of Economics and Political Science (LSE)",
+    "zh": "伦敦政治经济学院",
+    "country": "United Kingdom",
+    "domain": "lse.ac.uk",
+    "url": "https://www.lse.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 63,
+    "name": "King Fahd University of Petroleum and Minerals",
+    "zh": "法赫德国王石油与矿产大学",
+    "country": "Saudi Arabia",
+    "domain": "kfupm.edu.sa",
+    "url": "https://www.kfupm.edu.sa/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 64,
+    "name": "Kyoto University",
+    "zh": "京都大学",
+    "country": "Japan",
+    "domain": "kyoto-u.ac.jp",
+    "url": "https://www.kyoto-u.ac.jp/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 65,
+    "name": "Korea Advanced Institute of Science and Technology",
+    "zh": "韩国科学技术院",
+    "country": "South Korea",
+    "domain": "kaist.ac.kr",
+    "url": "https://www.kaist.ac.kr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 66,
+    "name": "Brown University",
+    "zh": "布朗大学",
+    "country": "United States",
+    "domain": "brown.edu",
+    "url": "https://www.brown.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 67,
+    "name": "The University of Auckland",
+    "zh": "奥克兰大学（新西兰）",
+    "country": "New Zealand",
+    "domain": "auckland.ac.nz",
+    "url": "https://www.auckland.ac.nz/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 68,
+    "name": "University of Warwick",
+    "zh": "华威大学",
+    "country": "United Kingdom",
+    "domain": "warwick.ac.uk",
+    "url": "https://warwick.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 68,
+    "name": "University of Birmingham",
+    "zh": "伯明翰大学",
+    "country": "United Kingdom",
+    "domain": "birmingham.ac.uk",
+    "url": "https://www.birmingham.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 70,
+    "name": "Duke University",
+    "zh": "杜克大学",
+    "country": "United States",
+    "domain": "duke.edu",
+    "url": "https://www.duke.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 71,
+    "name": "Lund University",
+    "zh": "隆德大学",
+    "country": "Sweden",
+    "domain": "lu.se",
+    "url": "https://www.lu.se/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 72,
+    "name": "University of Texas at Austin",
+    "zh": "德克萨斯大学奥斯汀分校",
+    "country": "United States",
+    "domain": "utexas.edu",
+    "url": "https://www.utexas.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 73,
+    "name": "Sorbonne University",
+    "zh": "索邦大学",
+    "country": "France",
+    "domain": "sorbonne-universite.fr",
+    "url": "https://www.sorbonne-universite.fr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 74,
+    "name": "University of Illinois Urbana-Champaign",
+    "zh": "伊利诺伊大学香槟分校",
+    "country": "United States",
+    "domain": "illinois.edu",
+    "url": "https://illinois.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 75,
+    "name": "Trinity College Dublin, The University of Dublin",
+    "zh": "都柏林圣三一学院",
+    "country": "Ireland",
+    "domain": "tcd.ie",
+    "url": "https://www.tcd.ie/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 76,
+    "name": "Université Paris-Saclay",
+    "zh": "巴黎萨克雷大学",
+    "country": "France",
+    "domain": "universite-paris-saclay.fr",
+    "url": "https://www.universite-paris-saclay.fr/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 77,
+    "name": "The University of Western Australia",
+    "zh": "西澳大学",
+    "country": "Australia",
+    "domain": "uwa.edu.au",
+    "url": "https://www.uwa.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 77,
+    "name": "University of Leeds",
+    "zh": "利兹大学",
+    "country": "United Kingdom",
+    "domain": "leeds.ac.uk",
+    "url": "https://www.leeds.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 79,
+    "name": "Adelaide University",
+    "zh": "阿德莱德大学",
+    "country": "Australia",
+    "domain": "adelaide.edu.au",
+    "url": "https://adelaide.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 80,
+    "name": "University of Glasgow",
+    "zh": "格拉斯哥大学",
+    "country": "United Kingdom",
+    "domain": "gla.ac.uk",
+    "url": "https://www.gla.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 81,
+    "name": "University of California, San Diego (UCSD)",
+    "zh": "加州大学圣地亚哥分校",
+    "country": "United States",
+    "domain": "ucsd.edu",
+    "url": "https://ucsd.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 82,
+    "name": "KTH Royal Institute of Technology",
+    "zh": "皇家理工学院",
+    "country": "Sweden",
+    "domain": "kth.se",
+    "url": "https://www.kth.se/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 82,
+    "name": "The University of Sheffield",
+    "zh": "谢菲尔德大学",
+    "country": "United Kingdom",
+    "domain": "sheffield.ac.uk",
+    "url": "https://sheffield.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 84,
+    "name": "Universidad de Buenos Aires (UBA)",
+    "zh": "布宜诺斯艾利斯大学",
+    "country": "Argentina",
+    "domain": "uba.ar",
+    "url": "https://www.uba.ar/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 85,
+    "name": "Durham University",
+    "zh": "杜伦大学",
+    "country": "United Kingdom",
+    "domain": "durham.ac.uk",
+    "url": "https://www.durham.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 86,
+    "name": "Universität Heidelberg",
+    "zh": "海德堡大学",
+    "country": "Germany",
+    "domain": "uni-heidelberg.de",
+    "url": "https://www.uni-heidelberg.de/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 87,
+    "name": "Politecnico di Milano",
+    "zh": "米兰理工大学",
+    "country": "Italy",
+    "domain": "polimi.it",
+    "url": "https://www.polimi.it/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 87,
+    "name": "The University of Technology Sydney (UTS)",
+    "zh": "悉尼科技大学",
+    "country": "Australia",
+    "domain": "uts.edu.au",
+    "url": "https://www.uts.edu.au/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 87,
+    "name": "Uppsala University",
+    "zh": "乌普萨拉大学",
+    "country": "Sweden",
+    "domain": "uu.se",
+    "url": "https://www.uu.se/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 90,
+    "name": "Nanjing University",
+    "zh": "南京大学",
+    "country": "China",
+    "domain": "nju.edu.cn",
+    "url": "https://www.nju.edu.cn/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 90,
+    "name": "University of Copenhagen",
+    "zh": "哥本哈根大学",
+    "country": "Denmark",
+    "domain": "ku.dk",
+    "url": "https://www.ku.dk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 92,
+    "name": "Pennsylvania State University",
+    "zh": "宾夕法尼亚州立大学",
+    "country": "United States",
+    "domain": "psu.edu",
+    "url": "https://www.psu.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 92,
+    "name": "University of Washington",
+    "zh": "华盛顿大学",
+    "country": "United States",
+    "domain": "washington.edu",
+    "url": "https://www.washington.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 94,
+    "name": "Boston University",
+    "zh": "波士顿大学",
+    "country": "United States",
+    "domain": "bu.edu",
+    "url": "https://www.bu.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 95,
+    "name": "The University of Osaka",
+    "zh": "大阪大学",
+    "country": "Japan",
+    "domain": "osaka-u.ac.jp",
+    "url": "https://www.osaka-u.ac.jp/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 96,
+    "name": "University of Alberta",
+    "zh": "阿尔伯塔大学",
+    "country": "Canada",
+    "domain": "ualberta.ca",
+    "url": "https://www.ualberta.ca/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 97,
+    "name": "Institute of Science Tokyo",
+    "zh": "东京科学大学",
+    "country": "Japan",
+    "domain": "isct.ac.jp",
+    "url": "https://www.isct.ac.jp/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 97,
+    "name": "University of Nottingham",
+    "zh": "诺丁汉大学",
+    "country": "United Kingdom",
+    "domain": "nottingham.ac.uk",
+    "url": "https://www.nottingham.ac.uk/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 98,
+    "name": "Freie Universität Berlin",
+    "zh": "柏林自由大学",
+    "country": "Germany",
+    "domain": "fu-berlin.de",
+    "url": "https://www.fu-berlin.de/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 98,
+    "name": "University of Zurich",
+    "zh": "苏黎世大学",
+    "country": "Switzerland",
+    "domain": "uzh.ch",
+    "url": "https://www.uzh.ch/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 100,
+    "name": "Purdue University",
+    "zh": "普渡大学",
+    "country": "United States",
+    "domain": "purdue.edu",
+    "url": "https://www.purdue.edu/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  },
+  {
+    "rank": 100,
+    "name": "University College Dublin",
+    "zh": "都柏林大学学院",
+    "country": "Ireland",
+    "domain": "ucd.ie",
+    "url": "https://www.ucd.ie/",
+    "source": "https://www.topuniversities.com/qs-top-uni-wur"
+  }
+]

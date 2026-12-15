@@ -17,7 +17,7 @@ import secrets
 import time
 from html import escape
 from pathlib import Path
-from typing import Annotated
+from typing import Annotated, Literal
 
 from fastapi import BackgroundTasks, FastAPI, Header, HTTPException, Request
 from fastapi.responses import HTMLResponse, JSONResponse
@@ -46,6 +46,24 @@ def is_opt_out(text: str) -> bool:
     return t in OPT_OUT or t.upper() in OPT_OUT or t.lower().replace("-", " ").replace("  ", " ") == "opt out"
 
 
+@app.post("/api/sharing/local")
+async def local_pairing(request: Request, command: Literal["LINK", "STATUS", "进度", "START"]):
+    """Loopback-only test channel. Never send, mirror, or count a Linq message."""
+    handle = sharing.workspace_handle(request)
+    if not (sharing.local_mode() and handle and request.client and request.client.host == "127.0.0.1"):
+        raise HTTPException(404)
+    uid = "local_" + handle
+    if command == "LINK":
+        return {"code": sharing.issue(uid)}
+    shared = sharing.read(uid)
+    if not shared:
+        raise HTTPException(409)
+    reply = await sharing.private_command(uid, command, shared)
+    if reply is None:
+        reply = (await brain.respond(uid, command, shared=shared)).bubbles[0]
+    return {"reply": reply}
+
+
 # ---- pages --------------------------------------------------------------
 
 @app.get("/", response_class=HTMLResponse)
@@ -54,6 +72,11 @@ def home() -> str:
     phone = settings.linq_phone or "+10000000000"
     slug = escape(settings.ms_project_slug)
     script = f'<script defer src="https://app.merryshipmas.com/u.js" data-project="{slug}"></script>' if slug else ""
+    if settings.workspace_url:
+        html = html.replace('href="/workspace/"', f'href="{escape(settings.workspace_url)}/"')
+        demo = ('<a class="workspace" href="/workspace/"><span lang="en">Try without an account →</span>'
+                '<span lang="zh">免登录体验 →</span></a>')
+        html = html.replace('<footer lang="en">', demo + '<footer lang="en">')
     return (html.replace("{{PHONE}}", phone)
                 .replace("{{PHONE_PRETTY}}", settings.linq_phone or "number coming soon")
                 .replace("{{PHONE_ZH}}", settings.linq_phone or "（号码待开通）")
@@ -121,7 +144,7 @@ async def handle_inbound(msg: dict) -> None:
     text = msg["text"]
     shared = sharing.read(uid)
     if not msg.get("direct") and not is_opt_out(text) and (
-        shared or text.strip().upper() in {"LINK", "CV", "RESUME", "简历"} or sharing.contains_code(text)
+        shared or text.strip().upper() in {"LINK", "UNLINK", "STATUS", "进度", "CV", "RESUME", "简历"} or sharing.contains_code(text)
     ):
         return  # A missing group flag is insufficient for private replies.
     store.upsert_user(uid, "linq", msg["chat_id"])
@@ -135,7 +158,7 @@ async def handle_inbound(msg: dict) -> None:
     store.set_opted_out(uid, False)  # any other inbound resumes the chat
 
     client = LinqClient()
-    private_reply = sharing.private_command(uid, text, shared)
+    private_reply = await sharing.private_command(uid, text, shared)
     if private_reply is not None or shared is not None:
         # No pairing codes, shared data, or linked conversations in public turns or LLM history.
         bubbles = [private_reply] if private_reply else (await brain.respond(uid, text, shared=shared)).bubbles

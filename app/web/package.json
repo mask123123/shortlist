@@ -1,0 +1,32 @@
+{
+  "name": "shortlist-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "postinstall": "node -e \"require('fs').mkdirSync('public',{recursive:true}); require('fs').copyFileSync('node_modules/pdfjs-dist/build/pdf.worker.min.mjs','public/pdf.worker.min.mjs')\"",
+    "dev": "next dev --webpack --hostname 127.0.0.1",
+    "build": "next build --webpack",
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "docx": "9.16.2",
+    "fflate": "0.8.4",
+    "idb": "8.0.4",
+    "lucide-react": "1.91.0",
+    "next": "16.5.1",
+    "pdfjs-dist": "6.5.438",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "react-markdown": "10.1.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.0",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "prettier": "3.10.3",
+    "typescript": "5.9.3"
+  }
+}

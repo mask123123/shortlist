@@ -1,0 +1,106 @@
+.portal-note {
+  background: var(--soft);
+  border-radius: 13px;
+  padding: 13px 16px;
+  font-size: 14px;
+}
+.portal-note > svg {
+  color: var(--blue);
+}
+.portal-controls {
+  padding: 20px 0 12px;
+  border-bottom: 1px solid var(--line);
+  gap: 18px;
+}
+.portal-controls .seg {
+  margin: 0;
+  flex: 0 0 256px;
+}
+.portal-program {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  gap: 17px;
+  align-items: center;
+  padding: 17px 0;
+  border-bottom: 1px solid var(--line);
+}
+.portal-actions {
+  gap: 20px;
+}
+.portal-start small {
+  display: block;
+}
+.portal-start label {
+  margin-top: 18px;
+}
+.portal-start input[type='url'] {
+  width: 100%;
+  font-weight: 400;
+}
+.portal-start .hint {
+  margin-top: 3px;
+  overflow-wrap: anywhere;
+}
+.portal-start ol {
+  font-size: 14px;
+  padding-left: 1.25em;
+  margin: 15px 0 20px;
+}
+.portal-start li + li {
+  margin-top: 7px;
+}
+.portal-start .portal-repeat {
+  display: flex;
+  gap: 8px;
+  color: var(--orange);
+  font-weight: 450;
+  background: var(--panel2);
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+  cursor: pointer;
+}
+.portal-start input[type='checkbox'] {
+  align-self: start;
+  flex: none;
+  margin: 3px 0 0;
+  width: 16px;
+  height: 16px;
+}
+.portal-start [role='alert'] {
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 700px) {
+  .portal-controls {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+  .portal-controls .seg {
+    flex: auto;
+  }
+  .portal-note {
+    flex-wrap: wrap;
+  }
+  .portal-note .grow {
+    flex-basis: 80%;
+  }
+  .portal-note .link {
+    margin-left: 30px;
+  }
+  .portal-program {
+    grid-template-columns: 52px minmax(0, 1fr);
+    gap: 9px;
+    align-items: start;
+  }
+  .portal-actions {
+    grid-column: 2;
+    flex-wrap: wrap;
+    gap: 13px;
+  }
+  .portal-actions .secondary {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+}
