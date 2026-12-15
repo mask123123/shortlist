@@ -99,3 +99,26 @@ test('a stalled upload is cancelled and its partial content cannot be sent', asy
   assert.equal(cancelled, true)
   assert.equal(stream.locked, false)
 })
+
+test('only a single Railway edge IP is signed, independently of other visitor headers', async () => {
+  const { createHmac } = await import('node:crypto')
+  const { authProxyHeaders } = await import('../src/upstream.ts')
+  const key = 'w'.repeat(64)
+  const request = new Headers({
+    'x-forwarded-for': '192.0.2.8',
+    'x-shortlist-client-ip': '192.0.2.9',
+    'x-shortlist-ip-signature': 'fake',
+  })
+  assert.equal(authProxyHeaders(request, key), null)
+  for (const ip of ['invalid', '192.0.2.1, 192.0.2.2', 'fe80::1%eth0']) {
+    request.set('x-real-ip', ip)
+    assert.equal(authProxyHeaders(request, key), null)
+  }
+  for (const ip of ['192.0.2.1', '2001:db8::1']) {
+    request.set('x-real-ip', ip)
+    assert.deepEqual(authProxyHeaders(request, key), {
+      'x-shortlist-client-ip': ip,
+      'x-shortlist-ip-signature': createHmac('sha256', key).update(ip).digest('hex'),
+    })
+  }
+})

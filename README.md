@@ -7,7 +7,7 @@ Built for Merry Shipmas 2026 (Linq · One Text Away).
 ## Deploying the signed-in app
 
 Follow the [Railway setup and verification guide](deploy/railway.md) to connect the public advisor,
-Next.js workspace, private API and PostgreSQL. Merging the repository does not create Railway services.
+Next.js workspace, private API, daily scheduler and PostgreSQL. Merging the repository does not create Railway services.
 
 ## Shortlist web app · local beta
 

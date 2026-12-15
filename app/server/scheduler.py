@@ -4,6 +4,7 @@ import argparse
 import asyncio
 from datetime import datetime, time
 import logging
+import os
 import time as clock
 from typing import Literal
 
@@ -231,7 +232,10 @@ def main():
     parser = argparse.ArgumentParser(description="按香港时间执行已开启的每日简报和收藏提醒。")
     parser.add_argument("--once", action="store_true", help="只检查一次到期计划。")
     args = parser.parse_args()
-    engine = database_engine(database_url())
+    url = database_url()
+    if os.getenv("RAILWAY_ENVIRONMENT_ID") and not url.startswith("postgresql+psycopg://"):
+        raise SystemExit("Set DATABASE_URL to the API's PostgreSQL database before starting the worker.")
+    engine = database_engine(url)
     try:
         while True:
             result = safe_sweep(engine)

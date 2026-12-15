@@ -1,5 +1,5 @@
 import type { NextRequest } from 'next/server'
-import { boundedBody, UpstreamGate } from '../../../../upstream'
+import { authProxyHeaders, boundedBody, UpstreamGate } from '../../../../upstream'
 
 const upstream = new UpstreamGate()
 const imports = new UpstreamGate(6, 48)
@@ -22,6 +22,13 @@ async function proxy(req: NextRequest) {
   target.pathname = path
   target.search = req.nextUrl.search
   const headers = new Headers()
+  const limited = /^\/api\/v1\/auth\/(login|register|password)$/.test(path)
+  if (process.env.RAILWAY_ENVIRONMENT_ID && req.method === 'POST' && limited) {
+    const key = process.env.AUTH_PROXY_KEY
+    const verified = key && key.length >= 32 && authProxyHeaders(req.headers, key)
+    if (!verified) return new Response(null, { status: 503 })
+    for (const [name, value] of Object.entries(verified)) headers.set(name, value)
+  }
   const desktopToken = process.env.SHORTLIST_DESKTOP_TOKEN
   if (desktopToken) {
     if (req.headers.get('x-shortlist-desktop') !== desktopToken)

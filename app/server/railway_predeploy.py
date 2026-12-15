@@ -15,6 +15,9 @@ def check_environment():
         raise SystemExit("Set COOKIE_SECURE=true for the HTTPS workspace.")
     if len(os.getenv("WORKSPACE_BRIDGE_KEY", "")) < 32:
         raise SystemExit("Set WORKSPACE_BRIDGE_KEY on the API and advisor.")
+    proxy_key = os.getenv("AUTH_PROXY_KEY", "")
+    if len(proxy_key) < 32 or proxy_key == os.getenv("WORKSPACE_BRIDGE_KEY"):
+        raise SystemExit("Set a separate AUTH_PROXY_KEY on the Web and API services.")
     for key in ("ALLOWED_ORIGINS", "ADVISOR_PUBLIC_URL", "ADVISOR_ORIGIN"):
         raw = os.getenv(key, "")
         for value in raw.split(",") if key == "ALLOWED_ORIGINS" else [raw]:

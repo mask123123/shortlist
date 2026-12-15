@@ -1,3 +1,16 @@
+import { createHmac } from 'node:crypto'
+import { isIP } from 'node:net'
+
+// Only call behind the Railway public edge, which replaces X-Real-IP.
+export function authProxyHeaders(headers: Headers, key: string) {
+  const ip = headers.get('x-real-ip')
+  if (!ip || !isIP(ip) || ip.includes('%')) return null
+  return {
+    'x-shortlist-client-ip': ip,
+    'x-shortlist-ip-signature': createHmac('sha256', key).update(ip).digest('hex'),
+  }
+}
+
 /** Limit simultaneous upstream dispatches per Web process. No request data is queued here. */
 export class UpstreamGate {
   private active = 0
