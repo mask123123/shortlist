@@ -886,3 +886,22 @@ def test_advisor_pulls_only_consented_preferences(client, monkeypatch):
     assert pull()["fees"]["hkust-msba"] == [415000,"HKD"]
     assert client.put("profile", json={"countries":["UK"],"budget":None}).is_success
     assert pull()["profile"] == {"countries":["UK"]}
+
+
+def test_sharing_uses_private_transport_and_public_link(client, monkeypatch):
+    import httpx
+
+    monkeypatch.setenv("ADVISOR_ORIGIN", "http://advisor.railway.internal:8000")
+    monkeypatch.setenv("ADVISOR_PUBLIC_URL", "https://advisor.example.com/")
+    monkeypatch.setenv("WORKSPACE_BRIDGE_KEY", "x" * 64)
+
+    def status(transport, request):
+        assert str(request.url) == "http://advisor.railway.internal:8000/api/sharing"
+        assert request.headers["x-workspace-key"] == "x" * 64
+        return httpx.Response(200, json={"phone": None, "can_sync": True})
+
+    monkeypatch.setattr(httpx.HTTPTransport, "handle_request", status)
+    signup(client)
+    result = client.get("sharing")
+    assert result.json()["url"] == "https://advisor.example.com"
+    assert ".internal" not in result.text

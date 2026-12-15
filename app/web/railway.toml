@@ -1,0 +1,10 @@
+# Service root /app/web, config file /app/web/railway.toml.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+watchPatterns = ["/app/web/**"]
+
+[deploy]
+# Goes through Next.js to the private API and the migrated users table.
+healthcheckPath = "/api/v1/health"
+healthcheckTimeout = 120

@@ -1,0 +1,11 @@
+# Separate always-on worker. Reuse the API image and its migrated PostgreSQL database.
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "app/server/Dockerfile"
+watchPatterns = ["/app/server/**", "/data/programs.db", "/deploy/serve.py", "/.dockerignore"]
+
+[deploy]
+startCommand = "python -m scheduler"
+sleepApplication = false
+numReplicas = 1
+restartPolicyType = "ALWAYS"

@@ -80,7 +80,9 @@ def advisor(user, method="GET", payload=None, command=None):
                 field = "code" if command == "LINK" else "reply"
                 return {field: result[field]}
             if method == "GET":
-                return {"local": result.get("local", False), "phone": result["phone"], "url": origin, "linked": result.get("linked", False),
+                public_url = os.getenv("ADVISOR_PUBLIC_URL", origin).rstrip("/")
+                return {"local": result.get("local", False), "phone": result["phone"], "url": public_url,
+                        "linked": result.get("linked", False),
                         "live": result.get("live", False), "can_sync": result.get("can_sync", False),
                         "preferences": result.get("preferences", []),
                         "programs": result.get("programs", [])}

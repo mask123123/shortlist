@@ -1,10 +1,12 @@
 """Invitation-gated sign-up and revocable opaque browser sessions."""
 
 import hashlib
+import hmac
 import os
 import secrets
 from collections import deque
 from datetime import timedelta
+from ipaddress import ip_address
 from threading import Lock
 from time import monotonic, time
 from typing import Annotated
@@ -68,9 +70,22 @@ class AuthLimiter:
 
 
 def limit(request: Request):
-    request.state.auth_attempt = request.app.state.limiter.check(
-        request.client.host if request.client else "local"
-    )
+    address = request.client.host if request.client else "local"
+    key = os.getenv("AUTH_PROXY_KEY", "")
+    if key or os.getenv("RAILWAY_ENVIRONMENT_ID"):
+        if len(key) < 32:
+            raise HTTPException(503, "认证代理未配置")
+        raw = request.headers.get("x-shortlist-client-ip", "")
+        signature = request.headers.get("x-shortlist-ip-signature", "")
+        expected = hmac.digest(key.encode(), raw.encode(), "sha256").hex()
+        if not secrets.compare_digest(signature.encode(), expected.encode()) or "%" in raw:
+            raise HTTPException(403, "无法验证访客地址")
+        try:
+            ip = ip_address(raw)
+        except ValueError:
+            raise HTTPException(403, "无法验证访客地址") from None
+        address = str(getattr(ip, "ipv4_mapped", None) or ip)
+    request.state.auth_attempt = request.app.state.limiter.check(address)
 
 
 def digest(token):
@@ -169,7 +184,6 @@ def logout(request: Request, response: Response, db: DB):
 
 def signed_invite(key, email, expiry):
     """An email-scoped invitation. The code carries no email address or shared registration key."""
-    import hmac
 
     if len(key) < 32:
         raise ValueError("Set a separate signing key of at least 32 characters")

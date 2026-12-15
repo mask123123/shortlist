@@ -54,3 +54,42 @@ def test_success_refunds_only_its_own_reservation(client):
     with pytest.raises(HTTPException) as err:
         limit.check("shared")
     assert err.value.status_code == 429
+
+
+def test_railway_auth_limit_is_per_verified_visitor(client, monkeypatch):
+    import hmac
+
+    key = secrets.token_hex(32)
+    monkeypatch.setenv("AUTH_PROXY_KEY", key)
+
+    def visitor(ip):
+        signature = hmac.digest(key.encode(), ip.encode(), "sha256").hex()
+        return {"x-shortlist-client-ip": ip, "x-shortlist-ip-signature": signature}
+
+    a = visitor("192.0.2.10")
+    b = visitor("2001:db8::1")
+    user = credentials(client)
+    assert client.post("auth/register", headers=b, json=user).is_success
+    login = {"email": user["email"], "password": user["password"]}
+    for _ in range(15):
+        bad = {**user, "invite_code": "no"}
+        assert client.post("auth/register", headers=a, json=bad).status_code == 403
+    assert client.post("auth/login", headers=a, json=login).status_code == 429
+    assert client.post("auth/password", headers=a, json={}).status_code == 429
+    mapped = visitor("::ffff:192.0.2.10")
+    assert client.post("auth/register", headers=mapped, json=user).status_code == 429
+    assert client.post("auth/login", headers=b, json=login).is_success
+    change = {"current": user["password"], "replacement": secrets.token_hex(16)}
+    assert client.post("auth/password", headers=b, json=change).is_success
+    assert client.post("auth/register", headers=b, json=credentials(client, "second")).is_success
+
+
+def test_auth_proxy_rejects_unverified_addresses(client, monkeypatch):
+    monkeypatch.setenv("AUTH_PROXY_KEY", secrets.token_hex(32))
+    for headers in (
+        {},
+        {"x-real-ip": "192.0.2.1", "x-forwarded-for": "192.0.2.2"},
+        {"x-shortlist-client-ip": "192.0.2.3", "x-shortlist-ip-signature": "0" * 64},
+    ):
+        assert client.post("auth/register", headers=headers, json=credentials(client)).status_code == 403
+    assert not client.app.state.limiter.attempts
