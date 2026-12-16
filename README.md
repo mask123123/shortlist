@@ -92,6 +92,13 @@ API key. Only an end-to-end message test verifies delivery and access to the cor
 Follow the [Railway setup and verification guide](deploy/railway.md) to connect the public advisor,
 Next.js workspace, private API, daily scheduler and PostgreSQL. Merging the repository does not create Railway services.
 
+## Shortlist clients
+
+The [Mac app](app/desktop/README.md) connected build uses the same local service as the browser.
+The [iOS and Android client](app/mobile/README.md) uses the same Web origin and account for
+shortlists, tasks and application tracking. Manage sharing in the Mac or Web settings.
+The advisor reads only the authorized preferences and application stages on request.
+
 ## Shortlist web app · local beta
 
 The signed-in workspace lives in `app/web` and `app/server`. It shares the advisor's program IDs

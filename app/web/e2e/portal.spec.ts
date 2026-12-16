@@ -28,7 +28,11 @@ const record = {
   documents: [],
 }
 const report = (page: Page) => page.evaluate(() => (window as any).events)
-async function setup(page: Page, baseURL: string | undefined, mode: 'Mac' | 'web' | 'old' = 'Mac') {
+async function setup(
+  page: Page,
+  baseURL: string | undefined,
+  mode: 'Mac' | 'web' | 'old' | 'limited' = 'Mac',
+) {
   const origin = new URL(baseURL || 'about:blank')
   if (!['localhost', '127.0.0.1'].includes(origin.hostname)) throw Error('Use a loopback origin')
   const failures: string[] = []
@@ -60,7 +64,8 @@ async function setup(page: Page, baseURL: string | undefined, mode: 'Mac' | 'web
       Object.defineProperty(window, 'shortlist', {
         value: {
           openPortal: async (url: string) => events.push(['read', url]),
-          ...(mode === 'Mac'
+          ...(mode === 'limited' ? { supportedPrograms: ['other-masters'] } : {}),
+          ...(mode === 'Mac' || mode === 'limited'
             ? {
                 startApplication: async (options: unknown) => events.push(['start', options]),
                 closeApplication: async () => events.push(['close']),
@@ -84,6 +89,7 @@ async function setup(page: Page, baseURL: string | undefined, mode: 'Mac' | 'web
       await data.hold
       return send(data.profile)
     }
+    if (path === '/essays') return send([{ id: 1, type: 'PS', title: 'Draft', content: 'Example PS' }])
     if (path === '/programs') return send([project, other])
     if (path === '/applications') return send(data.records)
     if (path === '/coaching')
@@ -211,4 +217,16 @@ test('Web 与旧版客户端均保留各自的官网入口，不显示辅助网�
   expect(await report(old)).toEqual([['read', project.url]])
   expect(state.failures).toEqual([])
   await old.close()
+})
+
+test('Mac 未适配项目仅演示预填，核对文书时不启动真实学校窗口', async ({ page, baseURL }) => {
+  const { failures } = await setup(page, baseURL, 'limited')
+  await expect(button(page, '辅助网申')).toHaveCount(0)
+  await expect(button(page, '只读官网')).toHaveCount(0)
+  await button(page, '演示预填').click()
+  await button(page, '核对表单').click()
+  await expect(page.getByRole('dialog', { name: '演示核对' })).toBeVisible()
+  await expect(page.locator('textarea[aria-label="PS / SOP"]')).toHaveValue('Example PS')
+  expect(await report(page)).toEqual([])
+  expect(failures).toEqual([])
 })
