@@ -1,9 +1,0 @@
-# Existing public advisor. Keep its custom domain, secrets and /data volume.
-[build]
-builder = "DOCKERFILE"
-dockerfilePath = "Dockerfile"
-watchPatterns = ["/src/advisor/**", "/data/programs.db", "/pyproject.toml", "/uv.lock", "/scripts/linq_subscribe.py", "/deploy/serve.py", "/Dockerfile", "/.dockerignore", "/railway.toml"]
-
-[deploy]
-healthcheckPath = "/api/health"
-healthcheckTimeout = 120
