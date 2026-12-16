@@ -76,15 +76,20 @@ def all_programs() -> tuple[Program, ...]:
             slug=r["slug"], school=r["school"], name=r["program_name"],
             field=r["field"] or "", country=r["country"] or "", city=r["city"], url=r["official_url"],
             duration_months=r["duration_months"], avg_gpa=r["avg_gpa"], avg_gre_q=r["avg_gre_quant"],
-            acceptance_rate=r["acceptance_rate"], class_size=r["class_size"],
+            acceptance_rate=_share(r["acceptance_rate"]), class_size=r["class_size"],
             tuition_usd=r["tuition_total_usd"], tuition_original=r["tuition_original"],
             deadlines=json.loads(r["deadlines"] or "[]"), test_policy=r["gre_gmat_policy"],
             requirements=r["prerequisites"],
             english_policy=r["english_test_policy"], median_salary=r["median_base_salary_usd"],
-            mean_salary=r["mean_base_salary_usd"], employed_rate=r["employed"],
+            mean_salary=r["mean_base_salary_usd"], employed_rate=_share(r["employed"]),
         )
         for r in rows
     )
+
+
+def _share(value: float | None) -> float | None:
+    """Rates are fractions; some pages were recorded as percentages (96.0 means 96%)."""
+    return value / 100 if value is not None and value > 1 else value
 
 
 def by_slug(slug: str) -> Program | None:
