@@ -1,6 +1,6 @@
 # Shortlist — team handoff
 
-Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-15, day 4**
+Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-16, day 5**
 of the build week (site at **v5**). Keep this file current: add to the log at the bottom whenever you ship.
 
 ---
@@ -181,7 +181,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (50 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (52 tests, all passing).
 
 ---
 
@@ -194,7 +194,7 @@ git clone https://github.com/mask123123/shortlist && cd shortlist
 # install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
 uv sync
 cp .env.example .env      # then fill in values from the project owner (shared securely)
-uv run pytest -q          # 50 passed
+uv run pytest -q          # 52 passed
 uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
 ```
 
@@ -241,9 +241,13 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
   greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
 - **Ship form**: after shipping, the page jumps to a "vN shipped!" view; use **Ship vN** on the project page for
   the next one. Versions are numbered automatically (v6 next).
-- **Railway services**: only `shortlist` (the advisor) and `Postgres` exist so far. The signed-in `web`, `api` and
-  `scheduler` services from PR #5/#6 are **not created yet**; follow `deploy/railway.md` to add them.
-  A README-only merge (like PR #8) does not trigger a new advisor deploy.
+- **Railway services** (Dec 16): `shortlist` (the advisor, public companion page), `web` (signed-in app,
+  `web-production-03a264fa.up.railway.app`), `api` (private), `scheduler` and `Postgres`. The advisor homepage links
+  to the signed-in web app and keeps "Try without an account" → `/workspace/`. **`/` and the START button must stay
+  open with no login**: a login wall in front of them is a Linq disqualifier.
+  Each service only redeploys when its watch paths change; a README-only merge (like PR #8) deploys nothing.
+- **Deadline reminders** run inside the advisor every 6 h (PR #11) when `RAILWAY_ENVIRONMENT_NAME=production`.
+  Local runs stay quiet unless `REMINDER_LOOP=1`; `REMINDER_LOOP=0` turns it off.
 - **Redaction**: names and links are hidden only in *user* messages. Bot messages keep official links, and only phone
   numbers with 10+ digits are masked, so dates survive.
 - **GPA parsing**: regex alternation order matters ("88/100" was once read as 0.32). Tests cover it.
@@ -307,30 +311,43 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
   verified Railway visitor. The advisor redeployed at `bb9e307`; the web/api/scheduler services are not created yet.
 - PR #8 (`3fba21e`): README rewritten around the Web, Mac, mobile and iMessage surfaces, with the service diagram
   and the pairing flow. README only; the Mac and mobile source is in PR #7, still open.
-- Tests: 50 passing.
 - **Site update v5 posted** (Dec 15, not linked to feedback): "New bilingual guest workspace at /workspace/: compare
   programs, start a statement draft, keep a passphrase-encrypted profile in your browser, and optionally share it
   with the iMessage advisor."
 - Submit page check: given 2/2, received 1/2, linked 0/1; "What Feedback taught you" and the Nebius code
   repository field are both missing.
 
+**Day 5, Dec 16:**
+- @gong merged PR #7 (Mac and mobile clients) and PR #9 (architecture README), and deployed the `web`, `api` and
+  `scheduler` services. The homepage still opens without login.
+- Competition audit against the rules and both playbooks: no disqualifiers found. Plan in `../比赛适配方案.md`.
+- PR #10 (`7f4ee11`): linked iMessage users now count as real users (the telemetry ping used to be skipped for them).
+- PR #11 (`a530938`): deadline reminders now send from the advisor itself; before this, REMIND confirmed reminders
+  that never went out because no cron existed. Deployed and checked live; tests: 52 passing.
+- Submit page saved as a draft (not submitted): Nebius code repository, a new "What it does" that describes the
+  product, and "How judges can test it". Linq proof already had the companion page, `+14152946302` and the repo.
+- **Second review received** (@dexing, on v5, "Mostly" completed the task). Gate now: given 2/2, received 2/2,
+  linked 0/1. Their points:
+  - Waterloo came back at ~$53k against a $50k budget with no over-budget flag;
+  - "tuition unverified · check budget" made budget fit impossible to judge, and budget fit is the core pitch;
+  - the page promises 5 programs but they got 4 with no explanation;
+  - suggestion: flag or filter over-budget results, and show tuition with its currency and source in the details.
+
 ---
 
 ## 8. Next steps (pick from the top)
 
-1. **Unblock submission:** get 1 more review from a builder outside the team, ship a fix that answers a reviewer
-   and pick that review in the ship form, fill "What Feedback taught you", and paste the repo URL into
-   "Nebius · Code repository".
-2. **Deploy the signed-in app** (web, api, scheduler) per `deploy/railway.md`, then merge PR #7 (Mac and mobile
-   clients) so the README's `app/desktop/` and `app/mobile/` paths exist on `main`.
-3. **Daily reminders cron** (check whether it is already set up): `POST /api/jobs/reminders` with `Authorization: Bearer $JOBS_TOKEN` once a day (Railway
-   cron service or any external scheduler). Without it, REMIND never sends.
-4. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
+1. **Unblock submission: v6 = fix @dexing's review.** Flag over-budget results, make unknown tuition clear,
+   and explain when fewer than 5 programs match. Ship v6 from that review ("Ship v6 with this feedback" in the
+   Feedback inbox), then fill "What Feedback taught you" (≥40 chars). That is the last gate.
+2. **Real users** (20% of the score): get students who are actually applying to text START. Testers and
+   other builders don't count. Never simulate senders.
+3. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
    it yet. Add a short course list to program details (`brain.format_program`).
    Small bug seen while testing: "I want to study in the US" is parsed as undergrad_major "In The Us".
    Each is a CSV + extract + review. Ship one version per field.
-5. Fix the 14 outdated program URLs (find the current official pages).
-6. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
-7. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
-8. Demo: 60-second screen recording of a real iMessage conversation + the companion page badges.
-9. Submission: description, live link, repo URL (for Nebius), prior-work note, real user count.
+4. Fix the 14 outdated program URLs (find the current official pages).
+5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
+6. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
+7. Demo: 60-second screen recording of a real iMessage conversation + the companion page badges.
+8. Submission: description, live link and repo URL are saved in the draft. Before the deadline, pin a known-good version for judges, then submit together (both of us agree first).
