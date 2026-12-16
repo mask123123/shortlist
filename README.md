@@ -7,6 +7,7 @@ programs, save a PS or SOP and review an application form. If you choose to link
 the advisor can use your saved preferences and check the progress of selected applications.
 
 [Public advisor](https://shortlist-production-646f479d.up.railway.app/) ·
+[Sign in to Shortlist](https://web-production-03a264fa.up.railway.app/) ·
 [Try the guest workspace](https://shortlist-production-646f479d.up.railway.app/workspace/) ·
 [Local setup](#shortlist-web-app--local-beta) · [Railway deployment](deploy/railway.md)
 
@@ -29,23 +30,7 @@ Changing a tracking stage never submits a form.
 
 ## How the services connect
 
-```mermaid
-flowchart TD
-    Browser[Web browser] --> Web[Next.js workspace]
-    Mac[Connected Mac app] --> Web
-    Mobile[iOS and Android] --> Web
-    Web -->|/api/v1| API[Workspace API · FastAPI]
-    API --> Records[(PostgreSQL)]
-    Scheduler[Daily scheduler] --> Records
-    Messages[iMessage] <--> Linq[Linq]
-    Linq <-->|Webhook and replies| Advisor[FastAPI advisor]
-    Advisor --> State[(Advisor SQLite)]
-    API <-->|Consent and scoped reads| Advisor
-    API --> Catalog[(Program catalog)]
-    Advisor --> Catalog
-    Advisor -->|Unlinked chat| Nebius[Nebius Token Factory]
-    API -->|Writing feedback| Nebius
-```
+[![Shortlist architecture. Web, Mac and mobile share a workspace. The iMessage advisor reads approved preferences and progress after pairing.](docs/architecture.svg)](docs/architecture.svg)
 
 The diagram shows the production design. The local launcher uses SQLite for workspace records.
 Each service reads the program catalog by stable program ID. A shared catalog does not link identities.
@@ -74,7 +59,7 @@ account on each device. Local test accounts, files and pairing codes do not migr
 | Client | Select the service |
 | --- | --- |
 | Browser | Open the deployed Web origin and sign in. |
-| Mac | The local connected build defaults to `http://127.0.0.1:18377/`. Quit the app first, then use the launch example below for a single session. |
+| Mac | The hosted build opens the selected Web origin and can prepare a LINK message after confirmation. The local build defaults to `http://127.0.0.1:18377/`. Quit first to override the Web origin for a single session as shown below. |
 | iOS / Android | Set `EXPO_PUBLIC_API_ORIGIN` to the same Web origin before bundling. Use HTTPS on physical devices. |
 
 ```sh
