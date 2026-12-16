@@ -6,15 +6,17 @@
   GET  /api/turns          last 5 turns, redacted (public mirror)
   POST /api/brain          try the advisor from the web, no phone needed
   GET  /api/runtime        live model / latency badge (Nebius proof)
-  POST /api/jobs/reminders daily deadline reminders (token-protected)
+  POST /api/jobs/reminders deadline reminders on demand (token-protected); the app also runs them every 6 h
 """
 from __future__ import annotations
 
 import asyncio
 import json
 import logging
+import os
 import secrets
 import time
+from contextlib import asynccontextmanager
 from html import escape
 from pathlib import Path
 from typing import Annotated, Literal
@@ -33,7 +35,33 @@ from .profile import Profile
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(name)s %(levelname)s %(message)s")
 log = logging.getLogger("advisor")
 
-app = FastAPI(title="Shortlist", docs_url=None, redoc_url=None)
+REMINDER_EVERY_S = 6 * 3600  # reminders.run() is idempotent per deadline and window, so repeats are safe
+
+
+async def _reminder_loop() -> None:
+    """Send due deadline reminders without needing an external cron service."""
+    while True:
+        try:
+            sent = await reminders.run()
+            if sent:
+                log.info("deadline reminders sent: %d", sent)
+        except Exception:  # noqa: BLE001 - a failed run must not stop later runs
+            log.exception("deadline reminder run failed")
+        await asyncio.sleep(REMINDER_EVERY_S)
+
+
+@asynccontextmanager
+async def lifespan(_app: FastAPI):
+    # Only the deployed advisor texts reminders; a local run with real Linq keys stays quiet unless REMINDER_LOOP=1.
+    flag = os.environ.get("REMINDER_LOOP", "")
+    on = flag == "1" or (flag != "0" and os.environ.get("RAILWAY_ENVIRONMENT_NAME") == "production")
+    task = asyncio.create_task(_reminder_loop()) if settings.linq_enabled and on else None
+    yield
+    if task:
+        task.cancel()
+
+
+app = FastAPI(title="Shortlist", docs_url=None, redoc_url=None, lifespan=lifespan)
 app.include_router(sharing.router)
 STATIC = Path(__file__).parent / "static"
 
