@@ -1,3 +1,4 @@
+import asyncio
 import base64
 import hashlib
 import hmac
@@ -5,6 +6,7 @@ import json
 import time
 from datetime import date
 
+import pytest
 from fastapi.testclient import TestClient
 
 from advisor import brain, catalog, main, reminders, store
@@ -534,3 +536,23 @@ def test_live_preferences_refresh_and_never_widen_budget(monkeypatch):
     assert "Could not read" in receive("START", "offline")
     assert not client.get("/api/turns").json()["turns"]
     assert "revoked" in receive("UNLINK","end")
+
+
+async def test_reminder_loop_runs_without_external_cron(monkeypatch):
+    calls = []
+
+    async def run():
+        calls.append(1)
+        if len(calls) == 1:
+            raise RuntimeError("one failed run")
+        return 2
+
+    async def sleep(_seconds):
+        if len(calls) >= 2:
+            raise asyncio.CancelledError
+
+    monkeypatch.setattr(main.reminders, "run", run)
+    monkeypatch.setattr(main.asyncio, "sleep", sleep)
+    with pytest.raises(asyncio.CancelledError):
+        await main._reminder_loop()
+    assert len(calls) == 2  # a failed run does not stop the next one
