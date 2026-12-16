@@ -636,3 +636,10 @@ async def test_shortlist_points_to_courses():
     store.upsert_user("u_v7", "web")
     bubbles = (await brain.respond("u_v7", "data science in the US, econ major, GPA 3.5, budget $90k")).bubbles
     assert "for courses, fees and deadlines" in bubbles[-1]
+
+
+def test_rates_recorded_as_percentages_are_read_as_shares():
+    assert catalog.by_slug("bu-ms-ba").employed_rate == 0.96
+    assert all(p.employed_rate is None or 0 <= p.employed_rate <= 1 for p in catalog.all_programs())
+    assert all(p.acceptance_rate is None or 0 <= p.acceptance_rate <= 1 for p in catalog.all_programs())
+    assert "96% employed" in brain.format_program(catalog.by_slug("bu-ms-ba"))
