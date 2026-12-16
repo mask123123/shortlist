@@ -2,7 +2,13 @@
 
 合并代码后，现有顾问服务可以继续独立运行。首次上线登录工作台需要在同一个 Railway 项目和环境里创建 Web、API、scheduler 和 PostgreSQL 服务，并配置下面的变量。保留已有顾问的域名和 Linq webhook。登录工作台准备好后再切换首页入口。
 
-## 服务和构建目录
+## 当前生产环境（2026-12-16）
+
+- 顾问 `shortlist` 和登录工作台 `web` 跟踪 `main`。顾问监听 `8080`，工作台监听 `3000`。PostgreSQL 独立运行。
+- `api` 和 `scheduler` 跟踪 `deploy/shortlist-backend`。首次部署时 Railway 选用了根目录的顾问镜像，导致工作台健康检查返回 404。为此，部署分支用 `app/server/Dockerfile` 的副本作为根 Dockerfile，并移除了根 `railway.toml`。**请勿把部署分支合并回 main**，以免替换顾问镜像。
+- 发布后端或目录更新时，先将已审核的 `main` 改动同步到部署分支，保留上述两处差异，核对两个后端服务的 Dockerfile 路径都指向 `/app/server/Dockerfile`。在 Railway 中核对 API 的部署前命令和健康检查，以及 scheduler 的启动命令（见下文）。确认 API 迁移成功、Web 健康检查通过，再检查定时任务记录。只推送 `main` 不会更新这两个服务。
+
+## 新环境的服务和构建目录
 
 先创建空服务并配置变量和域名，再连接同一仓库的 `main` 分支。下面用 `advisor` 表示已有顾问服务，按实际名称替换变量引用，无需重命名。Railway 的 [Config File Path 从仓库根目录开始](https://docs.railway.com/guides/monorepo)，与 Root Directory 分开设置。
 
