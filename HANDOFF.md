@@ -368,8 +368,8 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 2. **Real users** (20% of the score): get students who are actually applying to text START. Testers and
    other builders don't count. Never simulate senders.
 3. **Program lookup by name** (good v8): "tell me about Boston University MS in Business Analytics" matches a UK
-   program instead of `bu-ms-ba` (`catalog.find_by_name`). Replying with a list number works. Another small bug: "I want to study in the US" is parsed as undergrad_major "In The Us".
-   Each is a CSV + extract + review. Ship one version per field.
+   program instead of `bu-ms-ba` (`catalog.find_by_name`). Replying with a list number works. Another small bug:
+   "I want to study in the US" is parsed as undergrad_major "In The Us".
 4. Fix the 14 outdated program URLs (find the current official pages).
 5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
 6. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
