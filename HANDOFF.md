@@ -1,7 +1,7 @@
 # Shortlist — team handoff
 
 Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-16, day 5**
-of the build week (site at **v6**; all submission gates done, not yet submitted). Keep this file current: add to the log at the bottom whenever you ship.
+of the build week (site at **v7**; all submission gates done, not yet submitted). Keep this file current: add to the log at the bottom whenever you ship.
 
 ---
 
@@ -182,7 +182,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (56 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (60 tests, all passing).
 
 ---
 
@@ -195,7 +195,7 @@ git clone https://github.com/mask123123/shortlist && cd shortlist
 # install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
 uv sync
 cp .env.example .env      # then fill in values from the project owner (shared securely)
-uv run pytest -q          # 56 passed
+uv run pytest -q          # 60 passed
 uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
 ```
 
@@ -241,7 +241,7 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Challenges page project dropdown** (top left) can show an empty draft called "New project". Power-up buttons are
   greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
 - **Ship form**: after shipping, the page jumps to a "vN shipped!" view; use **Ship vN** on the project page for
-  the next one. Versions are numbered automatically (v7 next).
+  the next one. Versions are numbered automatically (v8 next).
 - **Railway services** (Dec 16): `shortlist` (the advisor, public companion page), `web` (signed-in app,
   `web-production-03a264fa.up.railway.app`), `api` (private), `scheduler` and `Postgres`. The advisor homepage links
   to the signed-in web app and keeps "Try without an account" → `/workspace/`. **`/` and the START button must stay
@@ -349,6 +349,15 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - Submit page: "What Feedback taught you" filled (415 chars) and saved as a draft; it shows **All checked**, and
   the judges' version follows v6. The project card description (140-char limit) now reads: "Text START in iMessage
   to get a reach/target/safety list of master's programs with real deadlines, tuition and official links. No login."
+- PR #13 (`10bb494`), **v7**: program details now show what you'd study. The `curriculum` table (782 programs, each
+  with a source URL) feeds a 📚 block: credits and structure, up to 3 core courses, 3 electives and the capstone,
+  with "+N more" and the course page link when it differs from the program link. Programs with no sourced course
+  list say "course list not on file yet". The shortlist nudge, HELP and the companion page (EN/ZH) point to courses.
+- PR #14 (`8d63df0`): 16 of 41 employment rates were stored as percentages (96.0), so details showed
+  "9600% employed". The loader now reads rates above 1 as percentages. Tests: 60 passing.
+- **Site update v7 posted** (Dec 16, not linked to a review): "Program details now show what you would study:
+  credits, structure, core courses, electives and capstone from the official curriculum page (782 programs). Fixed
+  rates shown as 9600% employed."
 
 ---
 
@@ -358,9 +367,8 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
    version for judges first. It only counts once the email receipt arrives.
 2. **Real users** (20% of the score): get students who are actually applying to text START. Testers and
    other builders don't count. Never simulate senders.
-3. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
-   it yet. Add a short course list to program details (`brain.format_program`).
-   Small bug seen while testing: "I want to study in the US" is parsed as undergrad_major "In The Us".
+3. **Program lookup by name** (good v8): "tell me about Boston University MS in Business Analytics" matches a UK
+   program instead of `bu-ms-ba` (`catalog.find_by_name`). Replying with a list number works. Another small bug: "I want to study in the US" is parsed as undergrad_major "In The Us".
    Each is a CSV + extract + review. Ship one version per field.
 4. Fix the 14 outdated program URLs (find the current official pages).
 5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
