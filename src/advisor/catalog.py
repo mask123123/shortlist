@@ -248,6 +248,41 @@ def shortlist(profile: Profile, k: int = 5, exclude: set[str] | None = None,
     return sorted(picked, key=lambda x: TIER_ORDER[x[1]]) + unpriced[:k - len(picked)]
 
 
+@dataclass(frozen=True)
+class Curriculum:
+    credits: str | None
+    structure: str | None
+    core: tuple[str, ...]
+    electives: tuple[str, ...]
+    capstone: tuple[str, ...]
+    source_url: str
+
+
+@lru_cache(maxsize=1)
+def _curricula() -> dict[str, Curriculum]:
+    """Course lists taken from each program's official curriculum page (only rows with a source)."""
+    with closing(sqlite3.connect(f"file:{settings.catalog_db}?mode=ro", uri=True)) as con:
+        rows = con.execute("""
+            SELECT p.slug, c.total_credits, c.structure, c.courses, c.source_url
+            FROM curriculum c JOIN programs p ON p.id = c.program_id
+            WHERE c.source_url IS NOT NULL AND c.source_url != ''
+        """).fetchall()
+    out = {}
+    for slug, credits, structure, courses, url in rows:
+        items = [c for c in json.loads(courses or "[]") if (c.get("name") or "").strip()]
+        def names(kind):
+            return tuple(c["name"].strip() for c in items if c.get("type") == kind)
+        core = names("core") or tuple(c["name"].strip() for c in items if c.get("type") not in {"elective", "capstone"})
+        out[slug] = Curriculum((credits or "").strip() or None, (structure or "").strip() or None,
+                               core, names("elective"), names("capstone"), url)
+    return out
+
+
+def curriculum(slug: str) -> Curriculum | None:
+    c = _curricula().get(slug)
+    return c if c and (c.credits or c.structure or c.core or c.electives or c.capstone) else None
+
+
 @lru_cache(maxsize=1)
 def _program_sources() -> dict[str, dict]:
     """Keep the workspace's supporting evidence separate from the text advisor."""
