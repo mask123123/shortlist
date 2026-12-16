@@ -26,7 +26,7 @@ WELCOME = (
 HELP = (
     "Things you can text me:\n"
     "• your background (field, GPA, GRE, countries, budget)\n"
-    "• a number (1-5) for details on a program\n"
+    "• a number (1-5) for a program's courses, fees and deadlines\n"
     "• MORE for more options\n"
     "• REMIND to get deadline reminders\n"
     "• LINK to share from Shortlist, STATUS to check progress\n"
@@ -119,7 +119,8 @@ def format_shortlist(profile: Profile, picks: list[tuple[Program, str]], fees: d
                      "Add a country or raise the budget to see more.")
     if notes:
         body += "\n\n" + "\n".join(notes)
-    nudge = "Reply 1-%d for details, MORE for other options, or REMIND for deadline texts." % len(picks)
+    nudge = ("Reply 1-%d for courses, fees and deadlines, MORE for other options, or REMIND for deadline texts."
+             % len(picks))
     if any(t != "Fit unknown" and catalog.is_estimate(p) for p, t in picks):
         nudge = ("≈ = estimated from entry requirements and how selective the school is "
                  "(no class GPA published).\n\n" + nudge)
@@ -128,6 +129,33 @@ def format_shortlist(profile: Profile, picks: list[tuple[Program, str]], fees: d
     if profile.gpa is None and not profile.original_grade:
         nudge += " Send your GPA and I'll sort these into reach/target/safety."
     return [f"{head}\n\n{body}", nudge]
+
+
+def _short(text: str, limit: int) -> str:
+    return text if len(text) <= limit else text[:limit - 1].rstrip(" ,;") + "…"
+
+
+def _course_list(names: tuple[str, ...], shown: int) -> str:
+    listed = ", ".join(_short(n, 44) for n in names[:shown])
+    return listed + (f" (+{len(names) - shown} more)" if len(names) > shown else "")
+
+
+def _course_rows(p: Program, shown: int = 3) -> list[str]:
+    """What you'd study, from the official curriculum page. Nothing is shown without a source."""
+    c = catalog.curriculum(p.slug)
+    if not c:
+        return ["📚 course list not on file yet: see the program page"]
+    head = " · ".join(x for x in [c.credits and _short(c.credits, 60), c.structure and _short(c.structure, 120)] if x)
+    rows = [f"📚 {head}"] if head else []
+    if c.core:
+        rows.append(f"   core: {_course_list(c.core, shown)}")
+    if c.electives:
+        rows.append(f"   electives: {_course_list(c.electives, 3)}")
+    if c.capstone:
+        rows.append(f"   capstone: {_course_list(c.capstone, 1)}")
+    if rows and c.source_url != p.url:
+        rows.append(f"   courses from {c.source_url}")
+    return rows
 
 
 def format_program(p: Program, fees: dict | None = None) -> str:
@@ -155,6 +183,7 @@ def format_program(p: Program, fees: dict | None = None) -> str:
         rows.append("📅 " + "; ".join(dl))
     if p.test_policy:
         rows.append(f"📝 tests: {p.test_policy[:120]}")
+    rows.extend(_course_rows(p))
     if p.employed_rate or p.median_salary or p.mean_salary:
         job = [p.employed_rate and f"{p.employed_rate:.0%} employed",
                (p.median_salary and f"median base {_money(p.median_salary)}")

@@ -612,3 +612,27 @@ async def test_model_answers_never_quote_fees(monkeypatch):
     reply = (await brain.respond("u_money", "is waterloo cheap?")).bubbles[0]
     assert "53" not in reply
     assert brain._states_money("costs CAD 30,000") and not brain._states_money("Apply by Jan 15 with 3 letters")
+
+
+# ---- v7: courses in program details ----
+
+def test_curriculum_comes_only_from_sourced_rows():
+    c = catalog.curriculum("duke-mids")
+    assert c and c.credits == "42 credits" and c.source_url.startswith("https://")
+    assert "Modeling and Representation of Data (IDS 702)" in c.core and c.capstone
+    assert catalog.curriculum("no-such-program") is None
+
+
+def test_program_details_show_courses():
+    detail = brain.format_program(catalog.by_slug("utaustin-msba"))
+    assert "📚" in detail and "core: " in detail and "electives: " in detail and "capstone: " in detail
+    assert "(+" in detail  # long lists are cut, with a count of the rest
+    assert all(len(line) <= 220 for line in detail.splitlines())
+    without = brain.format_program(catalog.by_slug("cmu-mscf"))
+    assert "course list not on file" in without and "core:" not in without  # no course page, no course claims
+
+
+async def test_shortlist_points_to_courses():
+    store.upsert_user("u_v7", "web")
+    bubbles = (await brain.respond("u_v7", "data science in the US, econ major, GPA 3.5, budget $90k")).bubbles
+    assert "for courses, fees and deadlines" in bubbles[-1]
