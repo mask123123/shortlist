@@ -302,7 +302,12 @@ def _private_client(monkeypatch):
 
     monkeypatch.setattr(main.LinqClient, "send_bubbles", send)
     monkeypatch.setattr(main.LinqClient, "typing", unexpected)
-    monkeypatch.setattr(main.telemetry, "ping_user", unexpected)
+    pinged = []
+
+    async def ping(sender):
+        pinged.append(sender)
+
+    monkeypatch.setattr(main.telemetry, "ping_user", ping)
     monkeypatch.setattr(brain.llm, "chat_json", unexpected)
     client = TestClient(main.app)
 
@@ -315,7 +320,17 @@ def _private_client(monkeypatch):
         assert client.post("/webhooks/linq", content=body, headers=sign(body)).status_code == 200
         return "\n".join(sent)
 
+    receive.pinged = pinged
     return client, receive
+
+
+def test_linked_users_still_count_as_real_users(monkeypatch):
+    client, receive = _private_client(monkeypatch)
+    receive("LINK", "group", group=True)
+    assert receive.pinged == []  # ignored group messages are not users
+    receive("LINK", "pair")
+    receive("STATUS", "status")
+    assert receive.pinged == ["+15551234567", "+15551234567"]  # every real direct inbound, hashed downstream
 
 
 def test_linked_data_never_enters_public_chat(monkeypatch):

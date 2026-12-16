@@ -156,6 +156,8 @@ async def handle_inbound(msg: dict) -> None:
             store.add_turn(uid, "user", text, redact(text))
         return  # Linq blocks sends to opted-out recipients; stay silent.
     store.set_opted_out(uid, False)  # any other inbound resumes the chat
+    # Every real direct inbound counts as a user, linked or not. Only the hashed sender id leaves the server.
+    asyncio.create_task(telemetry.ping_user(msg["sender"]))
 
     client = LinqClient()
     private_reply = await sharing.private_command(uid, text, shared)
@@ -164,7 +166,6 @@ async def handle_inbound(msg: dict) -> None:
         bubbles = [private_reply] if private_reply else (await brain.respond(uid, text, shared=shared)).bubbles
         await client.send_bubbles(msg["chat_id"], bubbles)
         return
-    asyncio.create_task(telemetry.ping_user(msg["sender"]))
     await client.typing(msg["chat_id"])
     store.add_turn(uid, "user", text, redact(text))
     before = (store.last_llm_call() or {}).get("id")
