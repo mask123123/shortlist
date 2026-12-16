@@ -64,24 +64,61 @@ def _deadline(p: Program) -> str:
     return f"{nd[1]:%b %-d, %Y} ({nd[0]})" if nd else "check site"
 
 
+def _fee_text(p: Program, limit: int = 48) -> str:
+    """The first fee the official page states, shortened for one iMessage line."""
+    text = re.split(r"[;\n]", p.tuition_original or "")[0].strip()
+    return text if len(text) <= limit else text[:limit - 1].rstrip(" ,") + "…"
+
+
 def _line(i: int, p: Program, tier: str, fees: dict | None, budgeted: bool) -> str:
     facts = [f"next deadline {_deadline(p)}"]
     if fees and p.slug in fees:
         cost, currency = fees[p.slug]
         facts.append(f"tuition {currency} {cost:,.0f}")
     elif p.tuition_usd:
-        facts.append(f"tuition ~USD {p.tuition_usd:,.0f}")
+        facts.append(f"tuition ~USD {p.tuition_usd:,.0f}" + (" ✓ in budget" if budgeted else ""))
+    elif p.tuition_original:
+        facts.append(f"fee {_fee_text(p)}" + (" (no total, budget not checked)" if budgeted else ""))
     elif budgeted:
-        facts.append("tuition unverified · check budget")
+        facts.append("tuition not published · budget not checked")
     if p.avg_gpa:
         facts.append(f"avg GPA {p.avg_gpa:g}")
     mark = "≈" if tier != "Fit unknown" and catalog.is_estimate(p) else ""
     return f"{i}. {p.school} — {p.name} [{mark}{tier}]\n   " + " · ".join(facts)
 
 
-def format_shortlist(profile: Profile, picks: list[tuple[Program, str]], fees: dict | None = None) -> list[str]:
+def _priced(p: Program, fees: dict | None) -> bool:
+    return catalog.tuition_usd(p, fees) is not None
+
+
+def format_shortlist(profile: Profile, picks: list[tuple[Program, str]], fees: dict | None = None,
+                     more: bool = False, k: int = 5) -> list[str]:
     head = f"Your shortlist ({profile.summary()}):" if profile.summary() else "Your shortlist:"
-    body = "\n".join(_line(i + 1, p, t, fees, profile.budget_usd is not None) for i, (p, t) in enumerate(picks))
+    budgeted = profile.budget_usd is not None
+    body = "\n".join(_line(i + 1, p, t, fees, budgeted) for i, (p, t) in enumerate(picks))
+    notes = []
+    if budgeted:
+        fit = sum(_priced(p, fees) for p, _ in picks)
+        if fit == len(picks):
+            notes.append(f"💰 All {fit} are within your budget on the published tuition. Pricier ones are left out.")
+        elif fit == 0:
+            notes.append("💰 None of these publish a tuition total I can check against your budget, "
+                         "so look at their fee pages first. Programs over budget are left out.")
+        else:
+            notes.append(f"💰 {fit} of {len(picks)} are within your budget on the published tuition. The other "
+                         f"{len(picks) - fit} " + ("publishes no total I can check, so it comes last."
+                                                    if len(picks) - fit == 1 else
+                                                    "publish no total I can check, so they come last.")
+                         + " Over-budget ones are left out.")
+    if len(picks) < k:
+        where = f" in {'/'.join(profile.countries)}" if profile.countries else ""
+        field = "/".join(profile.target_fields) or profile.target_field or ""
+        notes.append("That's the last of them." if more else
+                     f"Only {len(picks)} {field} program{'s' if len(picks) != 1 else ''}{where} "
+                     f"{'match' if len(picks) != 1 else 'matches'} in my verified catalog, not {k}. "
+                     "Add a country or raise the budget to see more.")
+    if notes:
+        body += "\n\n" + "\n".join(notes)
     nudge = "Reply 1-%d for details, MORE for other options, or REMIND for deadline texts." % len(picks)
     if any(t != "Fit unknown" and catalog.is_estimate(p) for p, t in picks):
         nudge = ("≈ = estimated from entry requirements and how selective the school is "
@@ -105,9 +142,14 @@ def format_program(p: Program, fees: dict | None = None) -> str:
         rows.append(f"🎯 typical admit ≈ GPA {typical:.1f} (estimated from {basis}; not published)")
     if fees and p.slug in fees:
         cost, currency = fees[p.slug]
-        rows.append(f"💰 tuition {currency} {cost:,.0f}")
-    elif p.tuition_usd or p.tuition_original:
-        rows.append(f"💰 tuition {p.tuition_original or _money(p.tuition_usd)}")
+        rows.append(f"💰 tuition {currency} {cost:,.0f} (from your saved Shortlist fees)")
+    elif p.tuition_original:
+        total = f" · ≈ USD {p.tuition_usd:,.0f} total" if p.tuition_usd else " · no total to compare with a budget"
+        rows.append(f"💰 tuition {p.tuition_original} (official page){total}")
+    elif p.tuition_usd:
+        rows.append(f"💰 tuition ≈ USD {p.tuition_usd:,.0f} total (official page)")
+    else:
+        rows.append("💰 tuition not published on the program page: check the school's fees page")
     dl = [f"{d.get('round')}: {d.get('date')}" for d in p.deadlines if d.get("date")]
     if dl:
         rows.append("📅 " + "; ".join(dl))
@@ -126,6 +168,14 @@ def format_program(p: Program, fees: dict | None = None) -> str:
 
 
 # ---- the turn -----------------------------------------------------------
+
+_MONEY = re.compile(r"(?i)(?:[$£€¥]|\b(?:usd|cad|gbp|hkd|sgd|aud|eur|rmb|cny)\b)\s?\d|\d[\d,.]*\s?(?:k\b|usd|cad|gbp|dollars|pounds)")
+
+
+def _states_money(text: str) -> bool:
+    """Model text must not quote fees: tuition only ever comes from the catalog."""
+    return bool(_MONEY.search(text))
+
 
 def _next_question(profile: Profile) -> str | None:
     if not profile.target_field:
@@ -167,7 +217,7 @@ def _show_shortlist(uid: str, profile: Profile, more: bool = False, shared: shar
     profile.shortlist = [p.slug for p, _ in picks]
     profile.shown = sorted(set(profile.shown) | set(profile.shortlist))
     _save(uid, profile.to_dict(), shared)
-    return Reply(format_shortlist(profile, picks, fees))
+    return Reply(format_shortlist(profile, picks, fees, more=more))
 
 
 async def respond(uid: str, text: str, *, shared: sharing.Linked | None = None) -> Reply:
@@ -253,7 +303,7 @@ async def respond(uid: str, text: str, *, shared: sharing.Linked | None = None) 
         if q := _next_question(profile):
             return Reply([("Got it. " if changed else "") + q])
         return _show_shortlist(uid, profile, shared=shared)
-    if llm_out and llm_out.get("answer"):
+    if llm_out and llm_out.get("answer") and not _states_money(llm_out["answer"]):
         return Reply([llm_out["answer"]])
     if q := _next_question(profile):
         return Reply([q])

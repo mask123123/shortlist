@@ -188,6 +188,25 @@ def tuition_usd(p: Program, fees: dict | None) -> float | None:
     return p.tuition_usd
 
 
+_FEE = re.compile(r"(HK\$|S\$|A\$|C\$|US\$|(?:AUD|CAD|SGD|HKD|USD|GBP|EUR|CNY|RMB)\s*\$?|£|€|¥|\$)\s*(\d[\d,]*(?:\.\d+)?)")
+_SYMBOL = {"HK$": "HKD", "S$": "SGD", "A$": "AUD", "C$": "CAD", "US$": "USD", "£": "GBP", "€": "EUR",
+           "¥": "CNY", "RMB": "CNY"}
+_DOLLAR = {"USA": "USD", "Australia": "AUD", "Canada": "CAD", "Singapore": "SGD", "Hong Kong": "HKD"}
+
+
+def fee_floor_usd(p: Program) -> float | None:
+    """The smallest fee the official page states, in USD. The full tuition can only be higher,
+    so a floor above the budget means the program is over budget even without a published total."""
+    amounts = []
+    for symbol, number in _FEE.findall(p.tuition_original or ""):
+        code = symbol.replace("$", "").strip() or symbol
+        currency = _SYMBOL.get(symbol) or _SYMBOL.get(code) or (code if code in RATES else _DOLLAR.get(p.country))
+        value = float(number.replace(",", ""))
+        if currency in RATES and value >= 100:
+            amounts.append(to_usd(value, currency))
+    return min(amounts) if amounts else None
+
+
 def candidates(profile: Profile, fees: dict | None = None) -> list[Program]:
     targets = profile.target_fields or ([profile.target_field] if profile.target_field else [])
     out = []
@@ -197,7 +216,7 @@ def candidates(profile: Profile, fees: dict | None = None) -> list[Program]:
         if profile.countries and p.country not in profile.countries:
             continue
         cost = tuition_usd(p, fees)
-        if profile.budget_usd is not None and cost is not None and cost > profile.budget_usd:
+        if profile.budget_usd is not None and (cost if cost is not None else fee_floor_usd(p) or 0) > profile.budget_usd:
             continue
         out.append(p)
     return out

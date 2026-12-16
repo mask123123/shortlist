@@ -521,7 +521,7 @@ def test_live_preferences_refresh_and_never_widen_budget(monkeypatch):
     reply = receive("START","first")
     assert "Your shortlist" in reply and "88/100" in reply and "IELTS 7.5" in reply
     assert "HKD 400,000" in reply and "2027 Fall" in reply and "399,000" in reply
-    assert "415,000" not in reply and "GPA?" not in reply and "unverified" in reply
+    assert "415,000" not in reply and "GPA?" not in reply and "budget not checked" in reply
     info["budget"] = 420000
     assert "415,000" in receive("START","changed")
     info.update(countries=["Singapore"],fields=["Business Analytics","Finance"])
@@ -571,3 +571,44 @@ async def test_reminder_loop_runs_without_external_cron(monkeypatch):
     with pytest.raises(asyncio.CancelledError):
         await main._reminder_loop()
     assert len(calls) == 2  # a failed run does not stop the next one
+
+
+# ---- v6: review by @dexing (over-budget results, unknown tuition, fewer than 5) ----
+
+def test_shortlist_never_shows_a_program_over_budget():
+    from advisor.profile import Profile
+    for field, country, budget in [("Data Science", "UK", 45000), ("Computer Science", "USA", 50000),
+                                   ("Finance", "Australia", 30000), ("Business Analytics", "Hong Kong", 40000)]:
+        profile = Profile(target_field=field, countries=[country], gpa=3.5, budget_usd=budget)
+        for p, _ in catalog.shortlist(profile, k=50):
+            cost = p.tuition_usd if p.tuition_usd is not None else catalog.fee_floor_usd(p)
+            assert cost is None or cost <= budget, (p.slug, cost)
+
+
+def test_fee_floor_reads_official_fee_text():
+    from types import SimpleNamespace as P
+    assert round(catalog.fee_floor_usd(P(tuition_original="£40,730/年", country="UK"))) == 52432
+    assert catalog.fee_floor_usd(P(tuition_original="AUD $60,952/年", country="Australia")) < 60952
+    assert catalog.fee_floor_usd(P(tuition_original="Range: $26,140–$31,480", country="USA")) == 26140
+    assert catalog.fee_floor_usd(P(tuition_original="NZ$40,000", country="New Zealand")) is None
+    assert catalog.fee_floor_usd(P(tuition_original="Per-credit rate; 42 credits", country="USA")) is None
+
+
+async def test_shortlist_explains_budget_check_and_short_lists():
+    store.upsert_user("u_v6", "web")
+    reply = "\n".join((await brain.respond("u_v6", "computer science in Canada, CS major, GPA 3.4, budget $50k")).bubbles)
+    assert "unverified" not in reply and "budget not checked" in reply
+    assert "None of these publish a tuition total" in reply
+    assert "Only 4 Computer Science programs in Canada match" in reply and "not 5" in reply
+    detail = (await brain.respond("u_v6", "1")).bubbles[0]
+    assert "💰 tuition not published on the program page" in detail
+
+
+async def test_model_answers_never_quote_fees(monkeypatch):
+    async def fake(system, messages):
+        return {"profile": {}, "intent": "general_question", "answer": "Waterloo is about $53k, a good pick."}
+    monkeypatch.setattr(brain.llm, "chat_json", fake)
+    store.upsert_user("u_money", "web")
+    reply = (await brain.respond("u_money", "is waterloo cheap?")).bubbles[0]
+    assert "53" not in reply
+    assert brain._states_money("costs CAD 30,000") and not brain._states_money("Apply by Jan 15 with 3 letters")
