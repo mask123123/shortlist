@@ -1,4 +1,5 @@
 import verify from './verify.cjs'
+import { serviceUrl } from '../src/policy.cjs'
 import { packager } from '@electron/packager'
 import fs from 'node:fs'
 import path from 'node:path'
@@ -25,8 +26,20 @@ for (const file of read('scripts/resources.json').shell) {
     throw Error('Unexpected file ' + file)
   fs.copyFileSync(source, path.join(stage, 'src', file))
 }
-// Local testing build uses the same Web, API and advisor processes as the browser.
-const launcher = connected ? { root: path.resolve(root, '../..'), node: process.execPath } : undefined
+// A hosted build contains public origins only. The local build can launch its own checkout.
+function publicOrigin(raw) {
+  const url = new URL(serviceUrl(raw))
+  if (url.protocol !== 'https:' || url.pathname !== '/') throw Error('Expected an HTTPS origin')
+  return url.origin
+}
+const launcher = !connected
+  ? undefined
+  : process.env.SHORTLIST_WEB_ORIGIN
+    ? {
+        origin: publicOrigin(process.env.SHORTLIST_WEB_ORIGIN),
+        advisor: publicOrigin(process.env.SHORTLIST_ADVISOR_ORIGIN),
+      }
+    : { root: path.resolve(root, '../..'), node: process.execPath }
 if (connected)
   fs.copyFileSync(path.resolve(root, '../server/catalog/leads.json'), path.join(stage, 'src/leads.json'))
 fs.writeFileSync(

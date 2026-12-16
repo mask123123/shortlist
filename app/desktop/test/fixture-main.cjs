@@ -11,6 +11,7 @@ shell.openExternal = async (url) => {
   globalThis.fixture.opened.push(url)
 }
 launch('http://127.0.0.1:' + Number(process.env.SHORTLIST_TEST_PORT) + '/', {
+  advisor: 'https://advisor.example',
   schoolSession(ses) {
     // Intercept HTTPS entirely in-process. No university receives a test request.
     ses.protocol.handle('https', (request) => {

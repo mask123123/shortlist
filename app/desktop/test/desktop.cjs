@@ -111,6 +111,34 @@ async function run() {
     await sleep(120)
     assert.deepEqual((await state()).opened, ['https://www.hku.hk/catalog'])
     console.log('PASS application menu, foreign navigation denied and explicit external confirmation')
+    const pairing = 'sms:+12025550123?&body=LINK'
+    const clickPair = async (url) => {
+      await page.evaluate((href) => {
+        const link = document.createElement('a')
+        link.href = href
+        link.target = '_blank'
+        link.click()
+      }, url)
+      await sleep(120)
+    }
+    await instance.evaluate(() => {
+      globalThis.fixture.accept = false
+    })
+    await clickPair(pairing)
+    assert.equal((await state()).prompts.at(-1), pairing)
+    assert.deepEqual((await state()).opened, ['https://www.hku.hk/catalog'])
+    await instance.evaluate(() => {
+      globalThis.fixture.accept = true
+    })
+    const count = (await state()).prompts.length
+    await clickPair(pairing + '&other=1')
+    await clickPair(pairing.replace('LINK', 'START'))
+    await clickPair('https://advisor.example.invalid/')
+    assert.equal((await state()).prompts.length, count)
+    await clickPair(pairing)
+    await clickPair('https://advisor.example/')
+    assert.deepEqual((await state()).opened.slice(1), [pairing, 'https://advisor.example/'])
+    console.log('PASS hosted advisor and LINK require confirmation and reject unrelated links')
     for (const url of ['https://fakehku.hk', 'https://www.hku.hk/payment', 'http://www.hku.hk/']) {
       assert.ok(
         await page.evaluate(async (url) => {

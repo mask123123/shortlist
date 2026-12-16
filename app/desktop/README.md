@@ -16,6 +16,18 @@ open "dist/connected/Shortlist-darwin-$(node -p process.arch)/Shortlist.app"
 - 用与 Web 相同的账号登录。登录会话、语言和本机材料原件按客户端保存。服务器保存的档案、申请、文书版本和任务共用，切换客户端后可用 ⌘R 刷新。先保存编辑中的内容。
 - 在「设置 → iMessage 顾问」管理共享。仅在本机模式下可用 START 和 STATUS 按钮模拟顾问查询。真实收发需单独配置 Linq 和服务端配对。顾问不会自动取得文书或附件。
 
+## 线上联调版
+
+在 `app/desktop` 安装依赖后，用受信任的工作台和公开顾问地址替换下方示例，重新打包。两个地址都必须是 HTTPS 根地址。此版本直接打开线上工作台，不启动本机服务，也不迁移本机账号或文件。
+
+```sh
+SHORTLIST_WEB_ORIGIN=https://workspace.example.org \
+SHORTLIST_ADVISOR_ORIGIN=https://advisor.example.org \
+npm run package:connected
+```
+
+在「设置 → iMessage 顾问」确认打开「信息」，核对收件人后亲自发送 `LINK`。十分钟内回到工作台输入配对码，再选择允许共享的资料和进度。
+
 ## 申请流程
 
 在「选校」把项目加入申请，保存关联的 PS 或 SOP 后，进入「网申浏览器 → 演示预填 → 核对表单」。演示只在工作台内运行，核对页会列出缺项。

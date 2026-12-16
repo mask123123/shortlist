@@ -110,17 +110,20 @@ function launch(target, hooks = {}) {
   }
 
   async function external(url) {
-    const advisor = origin === 'http://127.0.0.1:18377' && url === 'http://127.0.0.1:8017/'
-    const address = advisor ? new URL(url) : schoolUrl(url) || directoryUrl(url)
+    const advisor =
+      (origin === 'http://127.0.0.1:18377' && url === 'http://127.0.0.1:8017/') ||
+      (hooks.advisor && url === hooks.advisor + '/')
+    const pairing = hooks.advisor && /^sms:\+[1-9]\d{6,14}\?&body=LINK$/.test(url)
+    const address = advisor || pairing ? new URL(url) : schoolUrl(url) || directoryUrl(url)
     if (!address || confirming || !main || !appPage(main.webContents.getURL())) return
     confirming = true
     try {
       const answer = await dialog.showMessageBox(main, {
         type: 'question',
         title: 'Shortlist',
-        message: t(advisor ? '在默认浏览器中打开本机顾问？' : '在默认浏览器中访问学校官网吗？'),
+        message: t(pairing ? '在信息中准备 LINK？请核对号码后自行发送。' : advisor ? '在默认浏览器中打开顾问？' : '在默认浏览器中访问学校官网吗？'),
         detail: address.href,
-        buttons: [t('取消'), t(advisor ? '打开顾问' : '打开官网')],
+        buttons: [t('取消'), t(pairing ? '打开信息' : advisor ? '打开顾问' : '打开官网')],
         defaultId: 0,
         cancelId: 0,
         noLink: true,

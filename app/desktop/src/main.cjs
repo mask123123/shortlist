@@ -54,6 +54,7 @@ async function boot() {
   app.on('second-instance', () => BrowserWindow.getAllWindows()[0]?.show())
   await app.whenReady()
   const { launcher } = require('../package.json')
+  if (launcher?.origin) return launch(serviceUrl(launcher.origin), { advisor: launcher.advisor })
   if (launcher) return connectLocal(launcher)
   const language = createLanguage(app)
   const service = { ...services(app), language }
