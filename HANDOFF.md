@@ -1,7 +1,7 @@
 # Shortlist — team handoff
 
 Everything a teammate (or their coding agent) needs to pick up the work. Last updated **2026-12-16, day 5**
-of the build week (site at **v5**). Keep this file current: add to the log at the bottom whenever you ship.
+of the build week (site at **v6**; all submission gates done, not yet submitted). Keep this file current: add to the log at the bottom whenever you ship.
 
 ---
 
@@ -29,7 +29,8 @@ of the build week (site at **v5**). Keep this file current: add to the log at th
 - Help channels are on Alook (the event community, linked in the site header), e.g. `#help-nebius`.
 
 ### Gates still open before we can submit
-The submit page (Project → **Final submission**) says "Not yet. Feedback first." and **3 / 7** done.
+The submit page (Project → **Final submission**) now says **"All checked"** (Dec 16, after v6). The table below
+is the Dec 15 status, kept for history. **Submit is now possible: only press it when both of us agree.**
 Status as of 2026-12-15:
 
 | Requirement | Status |
@@ -181,7 +182,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (52 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (56 tests, all passing).
 
 ---
 
@@ -194,7 +195,7 @@ git clone https://github.com/mask123123/shortlist && cd shortlist
 # install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
 uv sync
 cp .env.example .env      # then fill in values from the project owner (shared securely)
-uv run pytest -q          # 52 passed
+uv run pytest -q          # 56 passed
 uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
 ```
 
@@ -240,7 +241,7 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Challenges page project dropdown** (top left) can show an empty draft called "New project". Power-up buttons are
   greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
 - **Ship form**: after shipping, the page jumps to a "vN shipped!" view; use **Ship vN** on the project page for
-  the next one. Versions are numbered automatically (v6 next).
+  the next one. Versions are numbered automatically (v7 next).
 - **Railway services** (Dec 16): `shortlist` (the advisor, public companion page), `web` (signed-in app,
   `web-production-03a264fa.up.railway.app`), `api` (private), `scheduler` and `Postgres`. The advisor homepage links
   to the signed-in web app and keeps "Try without an account" → `/workspace/`. **`/` and the START button must stay
@@ -254,7 +255,7 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Railway CLI** `railway volume add` crashed (CLI bug). The volume was added in the web UI instead.
 - Local Docker isn't needed. Railway builds the Dockerfile.
 - Health check after a deploy: `curl -s https://shortlist-production-646f479d.up.railway.app/api/health` should show
-  `"linq":true`, the model name, and `"programs":80`.
+  `"linq":true`, the model name, and `"programs":974`.
 
 ## 7. Log of what was done
 
@@ -327,19 +328,34 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - Submit page saved as a draft (not submitted): Nebius code repository, a new "What it does" that describes the
   product, and "How judges can test it". Linq proof already had the companion page, `+14152946302` and the repo.
 - **Second review received** (@dexing, on v5, "Mostly" completed the task). Gate now: given 2/2, received 2/2,
-  linked 0/1. Their points:
+  linked 0/1. Their points (all fixed in v6, below):
   - Waterloo came back at ~$53k against a $50k budget with no over-budget flag;
   - "tuition unverified · check budget" made budget fit impossible to judge, and budget fit is the core pitch;
   - the page promises 5 programs but they got 4 with no explanation;
   - suggestion: flag or filter over-budget results, and show tuition with its currency and source in the details.
+- PR #12 (`6d91e3a`), **v6**: Waterloo isn't in the catalog and never showed up when the flow was replayed on
+  production, so it most likely came from a free-form model answer quoting a fee. Changes:
+  - model answers that quote money are now dropped;
+  - programs whose smallest official fee already tops the budget are left out (`catalog.fee_floor_usd`;
+    214 programs publish a fee but no total);
+  - every line says ✓ in budget, fee only, or not published, with a one-line budget summary;
+  - lists with fewer than 5 matches explain why, and the companion page says "up to 5";
+  - program details always show a tuition row.
+
+  Tests: 56 passing.
+- **Site update v6 posted**, linked to @dexing's review: "Budget check is now honest: programs whose official fee
+  alone tops your budget are left out, each line says in budget / fee only / not published, and fewer than 5
+  matches are explained." Gate now 2/2/1.
+- Submit page: "What Feedback taught you" filled (415 chars) and saved as a draft; it shows **All checked**, and
+  the judges' version follows v6. The project card description (140-char limit) now reads: "Text START in iMessage
+  to get a reach/target/safety list of master's programs with real deadlines, tuition and official links. No login."
 
 ---
 
 ## 8. Next steps (pick from the top)
 
-1. **Unblock submission: v6 = fix @dexing's review.** Flag over-budget results, make unknown tuition clear,
-   and explain when fewer than 5 programs match. Ship v6 from that review ("Ship v6 with this feedback" in the
-   Feedback inbox), then fill "What Feedback taught you" (≥40 chars). That is the last gate.
+1. **Final submit** before Sun Dec 20, 07:59 GMT (15:59 Beijing), once both of us agree. Pin a known-good
+   version for judges first. It only counts once the email receipt arrives.
 2. **Real users** (20% of the score): get students who are actually applying to text START. Testers and
    other builders don't count. Never simulate senders.
 3. **Use the curriculum table in replies:** it is in `data/programs.db` (782 programs) but the bot does not show
