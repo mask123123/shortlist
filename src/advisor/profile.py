@@ -183,7 +183,14 @@ def extract(text: str) -> dict:
     if m:
         out["intake"] = f"{m.group(1).title().replace('Autumn', 'Fall')} {m.group(2)}"
 
-    m = re.search(r"(?:major(?:ed)? in|studying|study|my major is|undergrad in|bachelor'?s? in)\s+([a-z &]{2,40})", t)
-    if m:
-        out["undergrad_major"] = m.group(1).strip().title()
+    for m in re.finditer(r"(?:major(?:ed)? in|studying|studied|study|my major is|undergrad in|bachelor'?s? in)"
+                         r"\s+([a-z &]{2,40})", t):
+        if re.search(r"\bto\s*$", t[:m.start()]):  # "want to study X" is the target, not the major
+            continue
+        # "studied economics in China" -> "economics"; "study in the US" names no major at all
+        major = re.split(r"(?:^|\s)(?:in|at|abroad|with|for|from|but|so|and i|because|next|this|my)\b",
+                         m.group(1))[0].strip(" &")
+        if major:
+            out["undergrad_major"] = major.title()
+            break
     return out

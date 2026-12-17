@@ -643,3 +643,67 @@ def test_rates_recorded_as_percentages_are_read_as_shares():
     assert all(p.employed_rate is None or 0 <= p.employed_rate <= 1 for p in catalog.all_programs())
     assert all(p.acceptance_rate is None or 0 <= p.acceptance_rate <= 1 for p in catalog.all_programs())
     assert "96% employed" in brain.format_program(catalog.by_slug("bu-ms-ba"))
+
+
+@pytest.mark.parametrize("text,slug", [
+    ("tell me about Boston University MS in Business Analytics", "bu-ms-ba"),
+    ("tell me about BU business analytics", "bu-ms-ba"),
+    ("tell me about CMU MSCF", "cmu-mscf"),
+    ("tell me about MSCF", "cmu-mscf"),
+    ("HKU MSc in Finance", "hku-mfin"),
+    ("is LSE finance any good", "lse-msc-finance"),
+    ("LSE finance and private equity", "lse-msc-fin-pe"),
+    ("UBC data science", "ubc-mds"),
+    ("how about nyu stern msba", "nyu-msba"),
+    ("what about Boston College finance", "bc-msf"),
+])
+def test_find_by_name_picks_the_named_school(text, slug):
+    assert catalog.find_by_name(text).slug == slug
+
+
+@pytest.mark.parametrize("text", [
+    "tell me about Columbia MS Data Science",  # Columbia has no such program on file: not UBC's, not its CS
+    "harvard data science",
+    "tell me about BU",  # "me" must not match bu-ms-me
+    "I want to study data science in the US",
+    "is the hong kong one good",
+])
+def test_find_by_name_says_nothing_rather_than_guess(text):
+    assert catalog.find_by_name(text) is None
+
+
+def test_school_aliases_do_not_spill_into_other_schools():
+    assert catalog.find_school("HKU finance") == ["The University of Hong Kong", "University of Hong Kong"]
+    assert catalog.find_school("penn state data science") == ["Pennsylvania State University"]
+    assert catalog.find_school("tell me about Columbia") == ["Columbia University"]
+    assert catalog.find_school("any new programs with science") == []
+
+
+async def test_named_school_without_that_program_lists_what_it_has(monkeypatch):
+    async def fake(*_a, **_k):
+        return {"intent": "program_question", "program": "Columbia MS Data Science", "profile": {}}
+    monkeypatch.setattr(brain.llm, "chat_json", fake)
+    store.upsert_user("u_v8", "web")
+    reply = (await brain.respond("u_v8", "tell me about Columbia MS Data Science")).bubbles[0]
+    assert reply.startswith("I couldn't match that to one program at Columbia University")
+    listed = reply.split("\n")[1:-1]
+    assert listed[0] == "• MS in Computer Science"  # closest to what was asked comes first
+    assert len(listed) == 7 and listed[-1].startswith("+")  # 6 shown, then a count of the rest
+    assert not any("Data Science" in line for line in listed)  # never claims a program it doesn't have
+
+
+@pytest.mark.parametrize("text,major", [
+    ("I want to study in the US", None),
+    ("I want to study data science in the US", None),
+    ("I studied economics in China", "Economics"),
+    ("my major is statistics and i have gpa 3.7", "Statistics"),
+    ("I want to study finance, I majored in physics", "Physics"),
+])
+def test_major_is_not_the_destination(text, major):
+    assert extract(text).get("undergrad_major") == major
+
+
+async def test_asking_about_a_named_program_works_without_the_model():
+    store.upsert_user("u_v8b", "web")
+    reply = (await brain.respond("u_v8b", "tell me about Boston University MS in Business Analytics")).bubbles[0]
+    assert "Boston University" in reply and "MS in Business Analytics" in reply
