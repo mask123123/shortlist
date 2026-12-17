@@ -100,16 +100,156 @@ def fields_covered() -> list[str]:
     return sorted({p.field for p in all_programs() if p.field})
 
 
-def find_by_name(text: str) -> Program | None:
-    """Best-effort lookup for 'tell me about CMU MSCF'."""
-    t = text.lower()
-    best, best_score = None, 0
+# Words that say nothing about which school or program is meant.
+_GENERIC = {"university", "universitat", "universität", "université", "universite", "of", "the", "college", "institute",
+            "school", "and", "in", "at", "de", "di", "technology", "business", "management", "for", "&"}
+# School-name words that are also everyday or field words: "science" must not name HKUST, nor "new" NYU.
+_WEAK = {"science", "sciences", "economics", "political", "engineering", "petroleum", "minerals", "new", "city",
+         "state", "national", "royal", "technical", "polytechnic", "chinese", "southern", "western", "north"}
+_DEGREE = {"ms", "msc", "ma", "mphil", "meng", "master", "masters", "master's", "of", "in", "and", "the", "for", "&",
+           "a", "an", "with", "program", "programme", "degree"}
+# Short names people text instead of the school's full name.
+SCHOOL_ALIASES: dict[str, tuple[str, ...]] = {
+    "cmu": ("Carnegie Mellon",), "mit": ("MIT",), "sloan": ("MIT",), "lse": ("London School of Economics",),
+    "ucl": ("University College London",), "kcl": ("King's College London",), "lbs": ("London Business School",),
+    "nyu": ("New York University",), "bu": ("Boston University",), "bc": ("Boston College",),
+    "hku": ("University of Hong Kong",), "hkust": ("Hong Kong University of Science",),
+    "cuhk": ("Chinese University of Hong Kong",), "polyu": ("Hong Kong Polytechnic",), "cityu": ("City University of Hong Kong",),
+    "nus": ("National University of Singapore",), "ntu": ("Nanyang",), "ubc": ("University of British Columbia",),
+    "uiuc": ("University of Illinois",), "ucla": ("UCLA", "University of California, Los Angeles"),
+    "ucsd": ("UC San Diego", "University of California, San Diego"), "usc": ("University of Southern California",),
+    "upenn": ("University of Pennsylvania",), "penn state": ("Pennsylvania State",),
+    "penn": ("University of Pennsylvania",),
+    "jhu": ("Johns Hopkins",), "gatech": ("Georgia Institute",), "georgia tech": ("Georgia Institute",),
+    "uchicago": ("University of Chicago",), "umich": ("University of Michigan",), "eth": ("ETH Zurich",),
+    "tum": ("Technical University of Munich",), "lmu": ("Ludwig-Maximilians",), "anu": ("Australian National",),
+    "unsw": ("UNSW",), "uts": ("University of Technology Sydney",), "uq": ("University of Queensland",), "ucd": ("University College Dublin",),
+    "tcd": ("Trinity College Dublin",), "ut austin": ("University of Texas at Austin",), "wustl": ("Washington University in St",),
+    "caltech": ("California Institute",), "tu delft": ("Delft",), "rsm": ("Rotterdam",), "hsg": ("University of St. Gallen",),
+}
+
+
+def _tokens(s: str) -> list[str]:
+    return re.findall(r"[a-zà-ÿ0-9']+|&", s.lower())
+
+
+def _school_tokens(school: str) -> set[str]:
+    core = re.sub(r"\s*\(.*?\)|,.*$", "", school)  # "Baruch College, CUNY" -> "Baruch College"
+    return {w for w in _tokens(core) if w not in _GENERIC}
+
+
+def _bare(school: str) -> str:
+    return school[4:] if school.startswith("The ") else school
+
+
+@lru_cache(maxsize=1)
+def _school_index() -> tuple[dict[str, set[str]], dict[str, int]]:
+    schools = {p.school: _school_tokens(p.school) for p in all_programs()}
+    df: dict[str, int] = {}
+    for toks in {frozenset(t) for t in schools.values()}:
+        for w in toks:
+            df[w] = df.get(w, 0) + 1
+    return schools, df
+
+
+def find_school(text: str) -> list[str]:
+    """Schools the text names, best match first group only: 'Boston University' -> ['Boston University'],
+    'NYU' -> every NYU entry. Empty when no school is named."""
+    words = set(_tokens(text))
+    low = " " + " ".join(_tokens(text)) + " "
+    schools, df = _school_index()
+    hits: set[str] = set()
+    for alias in sorted(SCHOOL_ALIASES, key=len, reverse=True):  # "penn state" before "penn"
+        if f" {alias} " in low:
+            low = low.replace(f" {alias} ", " | ")
+            hits |= {s for s in schools if any(_bare(s).startswith(part) for part in SCHOOL_ALIASES[alias])}
+    if hits:
+        return sorted(hits)
+    best, best_key = [], (0.0, 0.0, 0)
+    for school, toks in schools.items():
+        matched = toks & words - _WEAK
+        if not matched:
+            continue
+        generic = {w for w in _tokens(school) if w in _GENERIC and w not in {"of", "the", "and", "in", "at"}}
+        key = (round(sum(1 / df[w] for w in matched), 3), round(len(matched) / len(toks), 3), len(generic & words))
+        if key > best_key:
+            best, best_key = [school], key
+        elif key == best_key:
+            best.append(school)
+    # A word shared by many schools ("london", "hong") alone does not name one.
+    return best if best_key[0] >= 0.5 else []
+
+
+def _program_tokens(p: Program) -> set[str]:
+    slug = " ".join(p.slug.split("-")[1:])  # "lse-msc-finance": "lse" names the school, not the program
+    return {w for w in _tokens(f"{p.name} {slug}") if w not in _DEGREE} - set(_tokens(p.school))
+
+
+@lru_cache(maxsize=1)
+def _program_vocab() -> tuple[frozenset[str], frozenset[str]]:
+    """All program-name words, and the common ones (in more than 1 in 12 programs: "science", "finance")."""
+    df: dict[str, int] = {}
     for p in all_programs():
-        words = {w for w in (p.school + " " + p.name + " " + p.slug.replace("-", " ")).lower().split() if len(w) > 2}
-        score = sum(1 for w in words if w in t)
-        if score > best_score:
-            best, best_score = p, score
-    return best if best_score >= 2 else None
+        for w in _program_tokens(p):
+            df[w] = df.get(w, 0) + 1
+    return frozenset(df), frozenset(w for w, n in df.items() if n * 12 > len(all_programs()))
+
+
+def _code_words(p: Program) -> set[str]:
+    """Program codes from the slug and name: 'cmu-mscf' / '(MSCF)' -> {'mscf'}."""
+    slug = p.slug.split("-")[1:]
+    paren = re.findall(r"\(([A-Za-z-]{3,})\)", p.name)
+    return {w.lower() for w in slug + [x.replace("-", "") for x in paren] if len(w) >= 3}
+
+
+def _best_program(pool: list[Program], words: set[str]) -> tuple[Program | None, int]:
+    best, best_key = None, (0, 0.0)
+    tie = False
+    vocab, common = _program_vocab()
+    for p in pool:
+        toks = _program_tokens(p)
+        matched = toks & words
+        # One common word alone ("science") only counts if the text names no other program word:
+        # "Columbia data science" must not become Columbia's MS in Computer Science.
+        sure = len(matched) > 1 or matched - common or not (words & vocab) - toks
+        hits = len(matched) if matched and sure else 0
+        key = (hits, hits / len(toks) if toks else 0.0)
+        if key > best_key:
+            best, best_key, tie = p, key, False
+        elif key == best_key and hits:
+            tie = True
+    return (None, 0) if tie else (best, best_key[0])
+
+
+# Chat words that also turn up in program names or slugs ("me" in bu-ms-me): never part of a program's name.
+_CHAT = {"tell", "me", "about", "more", "is", "it", "any", "good", "one", "what", "how", "which", "show", "details",
+         "detail", "info", "please", "can", "you", "i", "my", "do", "does", "like", "think", "was", "that", "this",
+         "those", "there", "their", "its", "to", "on", "or", "be", "are", "us", "we", "your", "they", "worth",
+         "best", "better", "programs", "school", "options", "option", "apply", "applying", "want", "get", "into"}
+
+
+def find_by_name(text: str) -> Program | None:
+    """'tell me about Boston University MS in Business Analytics' -> bu-ms-ba. Finds the school first, then the
+    program at that school; None rather than a program at another school."""
+    words = set(_tokens(text)) - _DEGREE - _CHAT
+    schools = find_school(text)
+    if schools:
+        pool = [p for p in all_programs() if p.school in schools]
+        named = set().union(*(_tokens(s) for s in schools), *(a.split() for a in SCHOOL_ALIASES))
+        rest = words - named
+        best, hits = _best_program(pool, rest)
+        if best and hits:
+            return best
+        # A school with one program: "tell me about Harvard" is that program, "Harvard data science" is not.
+        return pool[0] if len(pool) == 1 and not rest & _program_vocab()[0] else None
+    # No school named: only a program code ("MSCF") is enough, and only if one school uses it.
+    codes = {w for w in words if len({p.school for p in all_programs() if w in _code_words(p)}) == 1}
+    pool = [p for p in all_programs() if _code_words(p) & codes]
+    return pool[0] if len(pool) == 1 else None
+
+
+def programs_at(schools: list[str]) -> list[Program]:
+    return [p for p in all_programs() if p.school in schools]
 
 
 # ---- matching -----------------------------------------------------------

@@ -231,6 +231,21 @@ def _save(uid: str, data: dict, shared: sharing.Linked | None) -> None:
         store.save_profile(uid, data)
 
 
+def format_school(schools: list[str], profile: Profile, asked: str = "", shown: int = 6) -> str:
+    """'Columbia MS Data Science' when the catalog has no such program: say so, and list what it does have,
+    closest to what was asked first."""
+    want = _words(asked)
+    progs = catalog.programs_at(schools)
+    progs.sort(key=lambda p: (-len(want & _words(p.name)), p.field != profile.target_field, p.name))
+    name = min(schools, key=len).removeprefix("The ")
+    lines = [f"I couldn't match that to one program at {name}. In my verified catalog I have {len(progs)} there:"]
+    lines += [f"• {p.name}" for p in progs[:shown]]
+    if len(progs) > shown:
+        lines.append(f"+{len(progs) - shown} more")
+    lines.append(f'Ask about one by name, e.g. "tell me about {name} {progs[0].name}".')
+    return "\n".join(lines)
+
+
 def _show_shortlist(uid: str, profile: Profile, more: bool = False, shared: sharing.Linked | None = None) -> Reply:
     exclude = set(profile.shown) if more else set()
     fees = shared.fees if shared else None
@@ -323,11 +338,14 @@ async def respond(uid: str, text: str, *, shared: sharing.Linked | None = None) 
         return _remind(uid, profile)
     if intent == "more":
         return _show_shortlist(uid, profile, more=True, shared=shared)
-    if intent == "program_question" or (profile.shortlist and _mentions_shortlist(profile, text)):
+    if intent == "program_question" or (profile.shortlist and _mentions_shortlist(profile, text)) or \
+            (_ASKS_ABOUT.search(text) and catalog.find_by_name(text)):
         ref = (llm_out or {}).get("program") or text
         p = _from_shortlist(profile, ref) or catalog.find_by_name(ref) or catalog.find_by_name(text)
         if p:
             return Reply([format_program(p, shared.fees if shared else None)])
+        if schools := catalog.find_school(ref) or catalog.find_school(text):
+            return Reply([format_school(schools, profile, f"{ref} {text}")])
     if changed or intent in {"profile", "shortlist"}:
         if q := _next_question(profile):
             return Reply([("Got it. " if changed else "") + q])
@@ -358,9 +376,11 @@ def _from_shortlist(profile: Profile, ref: str) -> Program | None:
     return best
 
 
+_ASKS_ABOUT = re.compile(r"(?i)\b(tell me|more about|details?|what about|how about)\b")
+
+
 def _mentions_shortlist(profile: Profile, text: str) -> bool:
-    return bool(re.search(r"(?i)\b(tell me|more about|details?|what about|how about)\b", text)) and \
-        _from_shortlist(profile, text) is not None
+    return bool(_ASKS_ABOUT.search(text)) and _from_shortlist(profile, text) is not None
 
 
 def _remind(uid: str, profile: Profile) -> Reply:
