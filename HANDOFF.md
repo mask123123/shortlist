@@ -241,7 +241,7 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Challenges page project dropdown** (top left) can show an empty draft called "New project". Power-up buttons are
   greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
 - **Ship form**: after shipping, the page jumps to a "vN shipped!" view; use **Ship vN** on the project page for
-  the next one. Versions are numbered automatically (v9 next).
+  the next one. Versions are numbered automatically (v10 next).
 - **Railway services** (Dec 16): `shortlist` (the advisor, public companion page), `web` (signed-in app,
   `web-production-03a264fa.up.railway.app`), `api` (private), `scheduler` and `Postgres`. The advisor homepage links
   to the signed-in web app and keeps "Try without an account" → `/workspace/`. **`/` and the START button must stay
@@ -369,13 +369,17 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Site update v8 posted** (Dec 17, 09:08, not linked to a review; the field allows 200 characters): "Ask about a
   program by name and Shortlist finds the right school first ("BU MS in Business Analytics", "CMU MSCF"). If it
   isn't in the catalog, it lists that school's programs instead of guessing."
-- PR #16 (`6f5da9b`, Dec 17, v9 code, site update not posted yet): web chat -> iMessage handoff. Once the web chat
+- PR #16 (`6f5da9b`, Dec 17): web chat -> iMessage handoff. Once the web chat
   has a list, `/api/brain` returns `handoff` and the page shows "📲 Keep this list in iMessage" (sms link with
   `START <8-char code>`). The iMessage webhook claims the code (`handoff.py`, table `handoff_codes`: digest only,
   single use, 24 h) and copies the web profile, then replies "Picked up your list from the web ✅" + the shortlist.
   The code never lands in turns/mirror/LLM history ("START (list from the web)"). Web REMIND now points to the
   button (web users have no phone). Why: only iMessage users count as real users, and the last iMessage turn was
-  Dec 12. Verified live on web; the iMessage leg still needs one real tap from a phone. Tests: 87 passing.
+  Dec 12. Verified live end to end: a real phone tap at 15:44 UTC got "Picked up your list…" + the list, the
+  mirror shows "START (list from the web)", and the users ping returned 200. Tests: 87 passing.
+- **Site update v9 posted** (Dec 17, 15:45, not linked to a review): "Tried Shortlist in the web chat? One tap on
+  "Keep this list in iMessage" moves your list to iMessage with a one-time code, so deadline reminders can reach
+  you."
 
 ---
 
