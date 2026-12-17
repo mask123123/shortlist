@@ -768,10 +768,10 @@ async def test_web_list_moves_to_imessage_once(monkeypatch):
     assert "expired or was already used" in sent[0][0]
 
 
-async def test_handoff_code_needs_a_direct_chat(monkeypatch):
+async def test_handoff_works_without_a_group_flag(monkeypatch):
     from advisor import handoff
     store.upsert_user("web_x", "web")
-    store.save_profile("web_x", {"target_field": "Finance", "shortlist": ["cmu-mscf"]})
+    store.save_profile("web_x", {"target_field": "Quantitative Finance", "countries": ["USA"], "gpa": 3.8})
     code = handoff.issue("web_x")
     sent = []
 
@@ -784,10 +784,11 @@ async def test_handoff_code_needs_a_direct_chat(monkeypatch):
     monkeypatch.setattr(main.LinqClient, "send_bubbles", fake_send)
     monkeypatch.setattr(main.LinqClient, "typing", nothing)
     monkeypatch.setattr(main.telemetry, "ping_user", nothing)
-    await main.handle_inbound({"event_id": "g1", "chat_id": "g", "sender": "+15550003333", "direct": False,
-                               "text": f"START {code}"})
-    assert "one-to-one chat" in sent[0][0]
-    assert handoff.claim(code) == "web_x"  # the code was not spent in the group
+    event = inbound(f"START {code}"); del event["data"]["chat"]["is_group"]  # some events omit the flag
+    await main.handle_inbound(parse_inbound(event))
+    assert sent[0][0].startswith("Picked up your list from the web")
+    group = inbound(f"START {code}"); group["data"]["chat"]["is_group"] = True
+    assert parse_inbound(group) is None  # group chats never reach the handoff
 
 
 async def test_web_remind_points_to_imessage():

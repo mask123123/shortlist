@@ -198,9 +198,9 @@ async def handle_inbound(msg: dict) -> None:
     before = (store.last_llm_call() or {}).get("id")
     if code := handoff.code_in(text):
         # A one-time code from the web chat: never kept in turns, the mirror or model history.
+        # Group chats never get here (parse_inbound drops them); the list holds no contact details.
         store.add_turn(uid, "user", handoff.hide(text), handoff.hide(text))
-        reply = brain.resume_from_web(uid, handoff.claim(code)) if msg.get("direct") else \
-            brain.Reply(["To move your list from the web, text that code in a one-to-one chat with me."])
+        reply = brain.resume_from_web(uid, handoff.claim(code))
     else:
         store.add_turn(uid, "user", text, redact(text))
         reply = await brain.respond(uid, text)
