@@ -182,7 +182,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (83 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (87 tests, all passing).
 
 ---
 
@@ -195,7 +195,7 @@ git clone https://github.com/mask123123/shortlist && cd shortlist
 # install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
 uv sync
 cp .env.example .env      # then fill in values from the project owner (shared securely)
-uv run pytest -q          # 83 passed
+uv run pytest -q          # 87 passed
 uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
 ```
 
@@ -369,6 +369,13 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Site update v8 posted** (Dec 17, 09:08, not linked to a review; the field allows 200 characters): "Ask about a
   program by name and Shortlist finds the right school first ("BU MS in Business Analytics", "CMU MSCF"). If it
   isn't in the catalog, it lists that school's programs instead of guessing."
+- PR #16 (`6f5da9b`, Dec 17, v9 code, site update not posted yet): web chat -> iMessage handoff. Once the web chat
+  has a list, `/api/brain` returns `handoff` and the page shows "📲 Keep this list in iMessage" (sms link with
+  `START <8-char code>`). The iMessage webhook claims the code (`handoff.py`, table `handoff_codes`: digest only,
+  single use, 24 h) and copies the web profile, then replies "Picked up your list from the web ✅" + the shortlist.
+  The code never lands in turns/mirror/LLM history ("START (list from the web)"). Web REMIND now points to the
+  button (web users have no phone). Why: only iMessage users count as real users, and the last iMessage turn was
+  Dec 12. Verified live on web; the iMessage leg still needs one real tap from a phone. Tests: 87 passing.
 
 ---
 
