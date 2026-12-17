@@ -25,6 +25,8 @@
   .cta { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; padding:18px; border-radius:16px;
          background:var(--accent); color:#fff; font-size:20px; font-weight:700; text-decoration:none; box-shadow:0 8px 24px #1d4ed833; }
   .cta:active { transform:scale(.99); }
+  #handoff { margin-top:14px; }
+  #handoff .cta { font-size:17px; padding:14px; background:var(--ok); box-shadow:0 8px 24px #15803d33; }
   .num { text-align:center; color:var(--muted); font-size:14px; margin:8px 0 0; }
   section { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:20px; margin-top:20px; }
   h2 { font-size:15px; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:0 0 12px; }
@@ -85,6 +87,7 @@
       <input id="tryInput" autocomplete="off" placeholder="e.g. quant finance in the US, math major, GPA 3.7">
       <button><span lang="en">Send</span><span lang="zh">发送</span></button>
     </form>
+    <div id="handoff" hidden></div>
     <p class="meta" id="badge"></p>
   </section>
 
@@ -149,8 +152,22 @@ $("tryForm").addEventListener("submit", async (e) => {
   const data = await r.json();
   session = data.session; sessionStorage.setItem("sl_session", session);
   data.replies.forEach(t => $("try").append(bubble("advisor", t)));
+  showHandoff(data.handoff);
   showBadge(data.runtime);
 });
+
+// Once the web chat has a list: one tap opens Messages with "START <one-time code>" and the list moves over.
+function showHandoff(h) {
+  const box = $("handoff");
+  if (!h) return;
+  const span = (lang, text) => { const s = document.createElement("span"); s.lang = lang; s.textContent = text; return s; };
+  const link = document.createElement("a"); link.className = "cta"; link.href = h.sms;
+  link.append(span("en", "📲 Keep this list in iMessage"), span("zh", "📲 在 iMessage 里继续这份清单"));
+  const note = document.createElement("p"); note.className = "num";
+  note.append(span("en", `Get deadline texts. On a computer, text START ${h.code} to ${h.phone} (code works once, for 24 h).`),
+              span("zh", `可订阅截止日期提醒。在电脑上请用 iMessage 向 ${h.phone} 发送 START ${h.code}（一次性，24 小时内有效）。`));
+  box.replaceChildren(link, note); box.hidden = false;
+}
 
 const englishTitle = document.title, englishHint = $("tryInput").placeholder;
 function setLanguage(zh) {

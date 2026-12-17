@@ -26,7 +26,7 @@ from fastapi.responses import HTMLResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field, field_validator
 
-from . import brain, catalog, reminders, sharing, store, telemetry
+from . import brain, catalog, handoff, reminders, sharing, store, telemetry
 from .config import settings
 from .linq import LinqClient, parse_inbound, verify_webhook
 from .privacy import redact, user_id
@@ -195,9 +195,15 @@ async def handle_inbound(msg: dict) -> None:
         await client.send_bubbles(msg["chat_id"], bubbles)
         return
     await client.typing(msg["chat_id"])
-    store.add_turn(uid, "user", text, redact(text))
     before = (store.last_llm_call() or {}).get("id")
-    reply = await brain.respond(uid, text)
+    if code := handoff.code_in(text):
+        # A one-time code from the web chat: never kept in turns, the mirror or model history.
+        store.add_turn(uid, "user", handoff.hide(text), handoff.hide(text))
+        reply = brain.resume_from_web(uid, handoff.claim(code)) if msg.get("direct") else \
+            brain.Reply(["To move your list from the web, text that code in a one-to-one chat with me."])
+    else:
+        store.add_turn(uid, "user", text, redact(text))
+        reply = await brain.respond(uid, text)
     used_llm = (store.last_llm_call() or {}).get("id") != before
     sent = await client.send_bubbles(msg["chat_id"], reply.bubbles[:1])
     if sent and "received_at" in msg:
@@ -245,7 +251,17 @@ async def brain_api(body: BrainIn) -> JSONResponse:
     reply = await brain.respond(uid, body.text)
     for b in reply.bubbles:
         store.add_turn(uid, "advisor", b, redact(b, user=False))
-    return JSONResponse({"session": session, "replies": reply.bubbles, "runtime": store.last_llm_call()})
+    return JSONResponse({"session": session, "replies": reply.bubbles, "runtime": store.last_llm_call(),
+                         "handoff": _handoff(uid)})
+
+
+def _handoff(uid: str) -> dict | None:
+    """Once the web chat has a list, offer to move it to iMessage, where reminders can reach the student."""
+    user = store.get_user(uid)
+    if not (settings.linq_phone and user and json.loads(user["profile"]).get("shortlist")):
+        return None
+    code = handoff.issue(uid)
+    return {"code": code, "phone": settings.linq_phone, "sms": f"sms:{settings.linq_phone}?&body=START%20{code}"}
 
 
 @app.get("/api/runtime")

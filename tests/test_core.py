@@ -108,7 +108,7 @@ def test_shortlist_filters_and_tiers():
 
 async def test_two_message_flow_gives_shortlist():
     uid = "u_test"
-    store.upsert_user(uid, "web")
+    store.upsert_user(uid, "linq")
     first = await brain.respond(uid, "START")
     assert "Shortlist" in first.bubbles[0]
     second = await brain.respond(uid, "quant finance in the US, math major, GPA 3.8")
@@ -707,3 +707,91 @@ async def test_asking_about_a_named_program_works_without_the_model():
     store.upsert_user("u_v8b", "web")
     reply = (await brain.respond("u_v8b", "tell me about Boston University MS in Business Analytics")).bubbles[0]
     assert "Boston University" in reply and "MS in Business Analytics" in reply
+
+
+# ---- v9: web chat -> iMessage handoff ----
+
+def test_handoff_code_only_in_a_start_message():
+    from advisor import handoff
+    assert handoff.code_in("START k7m2qx9p") == "K7M2QX9P"
+    assert handoff.code_in("  start K7M2QX9P ") == "K7M2QX9P"
+    assert handoff.code_in("START") is None
+    assert handoff.code_in("START FINANCE") is None  # a word, not a code
+    assert handoff.code_in("START K7M2QX9P please") is None
+    assert handoff.code_in("START K0M2QX9P") is None  # 0 is never in a code
+    codes = [handoff.issue(f"web_{i}") for i in range(200)]
+    assert all(handoff.code_in(f"START {c}") == c for c in codes)  # every issued code is recognised
+
+
+async def test_web_list_moves_to_imessage_once(monkeypatch):
+    from dataclasses import replace
+    from advisor import handoff
+    monkeypatch.setattr(main, "settings", replace(settings, linq_phone="+14155550000"))
+    sent = []
+
+    async def fake_send(self, chat_id, bubbles):
+        sent.append(list(bubbles))
+        return bubbles
+
+    async def fake_typing(self, chat_id):
+        return None
+
+    async def no_ping(sender):
+        return None
+    monkeypatch.setattr(main.LinqClient, "send_bubbles", fake_send)
+    monkeypatch.setattr(main.LinqClient, "typing", fake_typing)
+    monkeypatch.setattr(main.telemetry, "ping_user", no_ping)
+
+    web = TestClient(main.app)
+    first = web.post("/api/brain", json={"text": "START"}).json()
+    assert first["handoff"] is None  # nothing to move yet
+    data = web.post("/api/brain", json={"text": "data science in the US, econ major, GPA 3.5, budget $90k",
+                                        "session": first["session"]}).json()
+    code = data["handoff"]["code"]
+    assert data["handoff"]["sms"] == f"sms:+14155550000?&body=START%20{code}"
+    web_list = json.loads(store.get_user("web_" + first["session"])["profile"])["shortlist"]
+
+    inbound = {"event_id": "h1", "chat_id": "c9", "sender": "+15550002222", "direct": True,
+               "text": f"START {code}", "received_at": time.monotonic()}
+    await main.handle_inbound(inbound)
+    bubbles = [b for batch in sent for b in batch]
+    assert bubbles[0].startswith("Picked up your list from the web ✅")
+    assert any(b.startswith("Your shortlist") for b in bubbles)
+    uid = user_id("+15550002222")
+    assert json.loads(store.get_user(uid)["profile"])["shortlist"] == web_list
+    mirror = json.dumps(web.get("/api/turns").json())
+    assert code not in mirror and "list from the web" in mirror
+    assert code not in json.dumps([dict(r) for r in store.db().execute("SELECT text FROM turns")])
+
+    sent.clear()  # single use
+    await main.handle_inbound({**inbound, "event_id": "h2"})
+    assert "expired or was already used" in sent[0][0]
+
+
+async def test_handoff_code_needs_a_direct_chat(monkeypatch):
+    from advisor import handoff
+    store.upsert_user("web_x", "web")
+    store.save_profile("web_x", {"target_field": "Finance", "shortlist": ["cmu-mscf"]})
+    code = handoff.issue("web_x")
+    sent = []
+
+    async def fake_send(self, chat_id, bubbles):
+        sent.append(list(bubbles))
+        return bubbles
+
+    async def nothing(*_a):
+        return None
+    monkeypatch.setattr(main.LinqClient, "send_bubbles", fake_send)
+    monkeypatch.setattr(main.LinqClient, "typing", nothing)
+    monkeypatch.setattr(main.telemetry, "ping_user", nothing)
+    await main.handle_inbound({"event_id": "g1", "chat_id": "g", "sender": "+15550003333", "direct": False,
+                               "text": f"START {code}"})
+    assert "one-to-one chat" in sent[0][0]
+    assert handoff.claim(code) == "web_x"  # the code was not spent in the group
+
+
+async def test_web_remind_points_to_imessage():
+    store.upsert_user("web_r", "web")
+    await brain.respond("web_r", "quant finance in the US, math major, GPA 3.8")
+    reply = (await brain.respond("web_r", "REMIND")).bubbles[0]
+    assert reply == brain.WEB_REMIND and not store.watchlist("web_r")

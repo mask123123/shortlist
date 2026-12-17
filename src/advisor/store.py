@@ -15,6 +15,9 @@ SCHEMA = """
 CREATE TABLE IF NOT EXISTS pairing_codes (
     uid TEXT PRIMARY KEY, digest TEXT UNIQUE NOT NULL, expires INTEGER NOT NULL
 );
+CREATE TABLE IF NOT EXISTS handoff_codes (    -- web chat -> iMessage, see handoff.py
+    uid TEXT PRIMARY KEY, digest TEXT UNIQUE NOT NULL, expires INTEGER NOT NULL
+);
 CREATE TABLE IF NOT EXISTS workspace_links (
     handle TEXT PRIMARY KEY, uid TEXT UNIQUE NOT NULL
 );
