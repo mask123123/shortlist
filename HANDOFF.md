@@ -241,7 +241,7 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Challenges page project dropdown** (top left) can show an empty draft called "New project". Power-up buttons are
   greyed out until it's set to **Shortlist**. Ignore the draft, don't fill it in.
 - **Ship form**: after shipping, the page jumps to a "vN shipped!" view; use **Ship vN** on the project page for
-  the next one. Versions are numbered automatically (v8 next).
+  the next one. Versions are numbered automatically (v9 next).
 - **Railway services** (Dec 16): `shortlist` (the advisor, public companion page), `web` (signed-in app,
   `web-production-03a264fa.up.railway.app`), `api` (private), `scheduler` and `Postgres`. The advisor homepage links
   to the signed-in web app and keeps "Try without an account" → `/workspace/`. **`/` and the START button must stay
@@ -358,7 +358,7 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Site update v7 posted** (Dec 16, not linked to a review): "Program details now show what you would study:
   credits, structure, core courses, electives and capstone from the official curriculum page (782 programs). Fixed
   rates shown as 9600% employed."
-- PR #15 (`ab53dd7`, Dec 17, v8 code, site update not posted yet): `catalog.find_by_name` finds the school first
+- PR #15 (`ab53dd7`, Dec 17): `catalog.find_by_name` finds the school first
   (full name or short name: BU, CMU, LSE, HKU, NYU…, table `SCHOOL_ALIASES`), then the program at that school, on
   whole words. A common word alone ("science") doesn't match when the text names another program word; with no
   school named only a program code used by one school matches ("MSCF"). It returns None rather than a program at
@@ -366,6 +366,9 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
   closest first (`brain.format_school`). "tell me about <program>" opens it even if the model mislabels the intent.
   "I want to study in the US" no longer sets the major. Verified live: BU MSBA opens `bu-ms-ba`, "Columbia MS Data
   Science" lists Columbia's programs. Tests: 83 passing.
+- **Site update v8 posted** (Dec 17, 09:08, not linked to a review; the field allows 200 characters): "Ask about a
+  program by name and Shortlist finds the right school first ("BU MS in Business Analytics", "CMU MSCF"). If it
+  isn't in the catalog, it lists that school's programs instead of guessing."
 
 ---
 
@@ -375,8 +378,8 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
    version for judges first. It only counts once the email receipt arrives.
 2. **Real users** (20% of the score): get students who are actually applying to text START. Testers and
    other builders don't count. Never simulate senders.
-3. **Post v8 on the site** (text needs the user's OK). Short names not in `SCHOOL_ALIASES` (e.g. "Wharton") only
-   match by the school's full name: add them as they come up.
+3. Short school names not in `SCHOOL_ALIASES` (e.g. "Wharton") only match by the school's full name: add them as
+   they come up.
 4. Fix the 14 outdated program URLs (find the current official pages).
 5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
 6. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
