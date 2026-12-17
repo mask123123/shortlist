@@ -383,7 +383,26 @@ def _mentions_shortlist(profile: Profile, text: str) -> bool:
     return bool(_ASKS_ABOUT.search(text)) and _from_shortlist(profile, text) is not None
 
 
+WEB_REMIND = ("Deadline texts need iMessage. Tap \"Keep this list in iMessage\" below: your list moves over and "
+              "you can reply REMIND there.")
+
+
+def resume_from_web(uid: str, web_uid: str | None) -> Reply:
+    """'START K7M2QX9P' from the web chat's handoff button: carry that profile into this iMessage chat."""
+    web = store.get_user(web_uid) if web_uid else None
+    data = json.loads(web["profile"]) if web else {}
+    if not data.get("target_field"):
+        return Reply(["That code has expired or was already used. Text START and I'll build your list here "
+                      "(takes one message)."])
+    profile = Profile.from_dict({**data, "shown": []})
+    reply = _show_shortlist(uid, profile)
+    return Reply(["Picked up your list from the web ✅ Same programs, now in iMessage. Reply REMIND and I'll text "
+                  "you 14 and 3 days before each deadline."] + reply.bubbles)
+
+
 def _remind(uid: str, profile: Profile) -> Reply:
+    if (user := store.get_user(uid)) and user["channel"] == "web":
+        return Reply([WEB_REMIND])
     if not profile.shortlist:
         return Reply(["Let's build your shortlist first, then I'll watch the deadlines. " + (_next_question(profile) or "")])
     store.watch(uid, profile.shortlist, reminders=True)
