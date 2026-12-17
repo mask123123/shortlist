@@ -182,7 +182,7 @@ iPhone ──iMessage──► Linq ──webhook──► Railway: FastAPI app 
 
 Other: `data/schema.sql`, `data/load_seed.py` (seeds → `programs.db`), `data/lists/*.csv` (program lists to
 ingest), `scripts/linq_subscribe.py` (creates the Linq webhook; writes the signing secret to `.env` and
-`var/webhook.env`, never prints it), `tests/` (60 tests, all passing).
+`var/webhook.env`, never prints it), `tests/` (83 tests, all passing).
 
 ---
 
@@ -195,7 +195,7 @@ git clone https://github.com/mask123123/shortlist && cd shortlist
 # install uv: https://docs.astral.sh/uv/  (Python 3.13 is fetched automatically)
 uv sync
 cp .env.example .env      # then fill in values from the project owner (shared securely)
-uv run pytest -q          # 60 passed
+uv run pytest -q          # 83 passed
 uv run uvicorn advisor.main:app --reload    # http://localhost:8000 → "Try it here"
 ```
 
@@ -358,6 +358,14 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
 - **Site update v7 posted** (Dec 16, not linked to a review): "Program details now show what you would study:
   credits, structure, core courses, electives and capstone from the official curriculum page (782 programs). Fixed
   rates shown as 9600% employed."
+- PR #15 (`ab53dd7`, Dec 17, v8 code, site update not posted yet): `catalog.find_by_name` finds the school first
+  (full name or short name: BU, CMU, LSE, HKU, NYU…, table `SCHOOL_ALIASES`), then the program at that school, on
+  whole words. A common word alone ("science") doesn't match when the text names another program word; with no
+  school named only a program code used by one school matches ("MSCF"). It returns None rather than a program at
+  another school. When the school is known but the program isn't on file, the reply lists up to 6 of its programs,
+  closest first (`brain.format_school`). "tell me about <program>" opens it even if the model mislabels the intent.
+  "I want to study in the US" no longer sets the major. Verified live: BU MSBA opens `bu-ms-ba`, "Columbia MS Data
+  Science" lists Columbia's programs. Tests: 83 passing.
 
 ---
 
@@ -367,9 +375,8 @@ Also add the field name and aliases to `FIELD_ALIASES` in `profile.py` if they'r
    version for judges first. It only counts once the email receipt arrives.
 2. **Real users** (20% of the score): get students who are actually applying to text START. Testers and
    other builders don't count. Never simulate senders.
-3. **Program lookup by name** (good v8): "tell me about Boston University MS in Business Analytics" matches a UK
-   program instead of `bu-ms-ba` (`catalog.find_by_name`). Replying with a list number works. Another small bug:
-   "I want to study in the US" is parsed as undergrad_major "In The Us".
+3. **Post v8 on the site** (text needs the user's OK). Short names not in `SCHOOL_ALIASES` (e.g. "Wharton") only
+   match by the school's full name: add them as they come up.
 4. Fix the 14 outdated program URLs (find the current official pages).
 5. Rule extractor misses phrasings like "math major". The LLM covers it, but rules-only mode doesn't.
 6. Live on-demand lookup for programs not in the catalog: needs a search API, keep it to official sites.
